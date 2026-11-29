@@ -1,40 +1,78 @@
 {
  "schema": 2,
  "source": "docs/deals.xml",
- "generated_at": "2026-11-28T12:37:52+08:00",
- "generated_date": "2026-11-28",
+ "generated_at": "2026-11-29T11:35:37+08:00",
+ "generated_date": "2026-11-29",
  "near_days": 3,
  "has_changes": true,
  "counts": {
-  "total": 256,
-  "new": 1,
-  "new_deals": 1,
-  "new_resources": 0,
-  "expiring": 17,
-  "expiring_new": 2,
+  "total": 257,
+  "new": 3,
+  "new_deals": 0,
+  "new_resources": 3,
+  "expiring": 18,
+  "expiring_new": 1,
   "failed_sources": 1
  },
- "new_deals": [
+ "new_deals": [],
+ "new_resources": [
   {
-   "key": "tokfbi:千问办公（qwenwork，阿里）",
-   "title": "千问办公（QwenWork，阿里）",
-   "detail": "11/26 11:00–12/2 23:59 MiniMax-M3.1-Flash 限免 0 积分、无需领取；同选择器内 Qwen4-Max、GLM-5.4 等其余模型仍按各自系数扣积分。",
-   "cat": "阿里·限时活动",
-   "link": "https://qwenwork.cn/",
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-sensenova-tokenplan/",
+   "title": "商汤 SenseNova Token Plan（公测免费 API）",
+   "detail": "公测期完全免费，6万积分/5小时",
+   "cat": "免费额度",
+   "link": "https://www.sensenova.cn/token-plan",
+   "link_source": "https://aitkradar.cn/deals/manual-sensenova-tokenplan/",
+   "link_vendor": "https://www.sensenova.cn/token-plan",
+   "src_name": "AI价格雷达",
+   "srcs": [
+    "aitkradar",
+    "tokentab",
+    "tokfbi"
+   ],
+   "deadline": "",
+   "kind": "res",
+   "days_left": null,
+   "is_new": true,
+   "notify": true
+  },
+  {
+   "key": "freehub:amdradeoncloudtokenfactory",
+   "title": "AMD Radeon Cloud Token Factory",
+   "detail": "",
+   "cat": "免费额度",
+   "link": "https://developer.amd.com.cn/radeon/tokenfactory",
+   "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
+   "link_vendor": "https://developer.amd.com.cn/radeon/tokenfactory",
+   "src_name": "FreeLLM-API-KeyHub",
+   "srcs": [
+    "freehub"
+   ],
+   "deadline": "",
+   "kind": "res",
+   "days_left": null,
+   "is_new": true,
+   "notify": true
+  },
+  {
+   "key": "tokfbi:articul8bivia（前1万名送10亿tokens）",
+   "title": "Articul8 Bivia（前 1 万名送 10 亿 tokens）",
+   "detail": "前 1 万名早期用户注册即送 10 亿 tokens、无需订阅；零输出决策模型，按输入 token 计费，OpenAI 兼容 API。",
+   "cat": "Articul8·注册赠送",
+   "link": "https://articul8.ai/bivia/",
    "link_source": "https://token-fbi.com/table/",
-   "link_vendor": "https://qwenwork.cn/",
+   "link_vendor": "https://articul8.ai/bivia/",
    "src_name": "Token FBI",
    "srcs": [
     "tokfbi"
    ],
-   "deadline": "2026-12-02",
-   "kind": "deal",
+   "deadline": "",
+   "kind": "res",
    "days_left": null,
    "is_new": true,
    "notify": true
   }
  ],
- "new_resources": [],
  "expiring": [
   {
    "key": "tokentab:autoclaw-week",
@@ -50,7 +88,7 @@
    ],
    "deadline": "2026-11-29",
    "kind": "deal",
-   "days_left": 1,
+   "days_left": 0,
    "is_new": false,
    "notify": false
   },
@@ -68,7 +106,7 @@
    ],
    "deadline": "2026-11-29",
    "kind": "deal",
-   "days_left": 1,
+   "days_left": 0,
    "is_new": false,
    "notify": false
   },
@@ -86,7 +124,7 @@
    ],
    "deadline": "2026-11-30",
    "kind": "deal",
-   "days_left": 2,
+   "days_left": 1,
    "is_new": false,
    "notify": false
   },
@@ -105,7 +143,7 @@
    ],
    "deadline": "2026-11-30",
    "kind": "deal",
-   "days_left": 2,
+   "days_left": 1,
    "is_new": false,
    "notify": false
   },
@@ -123,7 +161,7 @@
    ],
    "deadline": "2026-11-30",
    "kind": "deal",
-   "days_left": 2,
+   "days_left": 1,
    "is_new": false,
    "notify": false
   },
@@ -141,7 +179,7 @@
    ],
    "deadline": "2026-11-30",
    "kind": "deal",
-   "days_left": 2,
+   "days_left": 1,
    "is_new": false,
    "notify": false
   },
@@ -159,7 +197,7 @@
    ],
    "deadline": "2026-11-30",
    "kind": "deal",
-   "days_left": 2,
+   "days_left": 1,
    "is_new": false,
    "notify": false
   },
@@ -177,7 +215,7 @@
    ],
    "deadline": "2026-11-30",
    "kind": "deal",
-   "days_left": 2,
+   "days_left": 1,
    "is_new": false,
    "notify": false
   },
@@ -195,7 +233,7 @@
    ],
    "deadline": "2026-11-30",
    "kind": "deal",
-   "days_left": 2,
+   "days_left": 1,
    "is_new": false,
    "notify": false
   },
@@ -213,7 +251,7 @@
    ],
    "deadline": "2026-11-30",
    "kind": "deal",
-   "days_left": 2,
+   "days_left": 1,
    "is_new": false,
    "notify": false
   },
@@ -231,7 +269,7 @@
    ],
    "deadline": "2026-11-30",
    "kind": "deal",
-   "days_left": 2,
+   "days_left": 1,
    "is_new": false,
    "notify": false
   },
@@ -249,7 +287,7 @@
    ],
    "deadline": "2026-11-30",
    "kind": "deal",
-   "days_left": 2,
+   "days_left": 1,
    "is_new": false,
    "notify": false
   },
@@ -267,7 +305,7 @@
    ],
    "deadline": "2026-11-30",
    "kind": "deal",
-   "days_left": 2,
+   "days_left": 1,
    "is_new": false,
    "notify": false
   },
@@ -285,7 +323,7 @@
    ],
    "deadline": "2026-11-30",
    "kind": "deal",
-   "days_left": 2,
+   "days_left": 1,
    "is_new": false,
    "notify": false
   },
@@ -304,7 +342,7 @@
    ],
    "deadline": "2026-11-30",
    "kind": "deal",
-   "days_left": 2,
+   "days_left": 1,
    "is_new": false,
    "notify": false
   },
@@ -322,9 +360,9 @@
    ],
    "deadline": "2026-12-01",
    "kind": "deal",
-   "days_left": 3,
+   "days_left": 2,
    "is_new": false,
-   "notify": true
+   "notify": false
   },
   {
    "key": "tokentab:xiaohuanxiong",
@@ -339,6 +377,24 @@
     "tokentab"
    ],
    "deadline": "2026-12-01",
+   "kind": "deal",
+   "days_left": 2,
+   "is_new": false,
+   "notify": false
+  },
+  {
+   "key": "tokfbi:千问办公（qwenwork，阿里）",
+   "title": "千问办公（QwenWork，阿里）",
+   "detail": "11/26 11:00–12/2 23:59 MiniMax-M3.1-Flash 限免 0 积分、无需领取；同选择器内 Qwen4-Max、GLM-5.4 等其余模型仍按各自系数扣积分。",
+   "cat": "阿里·限时活动",
+   "link": "https://qwenwork.cn/",
+   "link_source": "https://token-fbi.com/table/",
+   "link_vendor": "https://qwenwork.cn/",
+   "src_name": "Token FBI",
+   "srcs": [
+    "tokfbi"
+   ],
+   "deadline": "2026-12-02",
    "kind": "deal",
    "days_left": 3,
    "is_new": false,
@@ -347,36 +403,18 @@
  ],
  "expiring_new": [
   {
-   "key": "tokentab:g-elevenlabs-bf",
-   "title": "ElevenLabs 黑五年付",
-   "detail": "首年 ¥713 起 · 省 55%｜Creator 首年 ¥713、次年 ¥1,584；Pro 首年 ¥3,208",
-   "cat": "海外",
-   "link": "https://elevenlabs.io/pricing",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://elevenlabs.io/pricing",
-   "src_name": "TokenTab 次元塔",
+   "key": "tokfbi:千问办公（qwenwork，阿里）",
+   "title": "千问办公（QwenWork，阿里）",
+   "detail": "11/26 11:00–12/2 23:59 MiniMax-M3.1-Flash 限免 0 积分、无需领取；同选择器内 Qwen4-Max、GLM-5.4 等其余模型仍按各自系数扣积分。",
+   "cat": "阿里·限时活动",
+   "link": "https://qwenwork.cn/",
+   "link_source": "https://token-fbi.com/table/",
+   "link_vendor": "https://qwenwork.cn/",
+   "src_name": "Token FBI",
    "srcs": [
-    "tokentab"
+    "tokfbi"
    ],
-   "deadline": "2026-12-01",
-   "kind": "deal",
-   "days_left": 3,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "tokentab:xiaohuanxiong",
-   "title": "小浣熊 SenseNova 6.8 限免",
-   "detail": "限免至 12-01｜免费版每天 300 积分，当日清零",
-   "cat": "Agent/编程助手",
-   "link": "https://www.sensetime.com/cn/news/sensenova-6-8-flash-release-20261103-1421",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://www.sensetime.com/cn/news/sensenova-6-8-flash-release-20261103-1421",
-   "src_name": "TokenTab 次元塔",
-   "srcs": [
-    "tokentab"
-   ],
-   "deadline": "2026-12-01",
+   "deadline": "2026-12-02",
    "kind": "deal",
    "days_left": 3,
    "is_new": false,
@@ -391,17 +429,17 @@
    "reason": "解析到 0 条，疑似页面结构变动"
   }
  ],
- "brief": "【AI 优惠雷达】11-28 12:37\n\n■ 新活动\n千问办公（QwenWork，阿里） ｜ https://qwenwork.cn/\n\n■ 即将截止\nElevenLabs 黑五年付 ｜ 剩 3 天 ｜ https://elevenlabs.io/pricing\n小浣熊 SenseNova 6.8 限免 ｜ 剩 3 天 ｜ https://www.sensetime.com/cn/news/sensenova-6-8-flash-release-20261103-1421\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整",
+ "brief": "【AI 优惠雷达】11-29 11:35\n\n■ 即将截止\n千问办公（QwenWork，阿里） ｜ 剩 3 天 ｜ https://qwenwork.cn/\n\n■ 新增免费资源\n商汤 SenseNova Token Plan（公测免费 API） ｜ https://www.sensenova.cn/token-plan\nAMD Radeon Cloud Token Factory ｜ https://developer.amd.com.cn/radeon/tokenfactory\nArticul8 Bivia（前 1 万名送 10 亿 tokens） ｜ https://articul8.ai/bivia/\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整",
  "brief_meta": {
-  "chars": 266,
+  "chars": 333,
   "dropped": 0,
-  "items": 3,
+  "items": 4,
   "blocks": {
-   "新活动": 1,
-   "即将截止": 2
+   "即将截止": 1,
+   "新增免费资源": 3
   },
   "limit": 1500
  },
  "should_push": true,
- "report_md": "# AI 优惠雷达 · 2026-11-28（12:37）\n\n### 新活动 1 条\n\n- 千问办公（QwenWork，阿里）｜截止 2026-12-02\n  11/26 11:00–12/2 23:59 MiniMax-M3.1-Flash 限免 0 积分、无需领取；同选择器内 Qwen4-Max、GLM-5.4 等其余模型仍按各自系数扣积分。\n  来源 https://token-fbi.com/table/\n  官方 https://qwenwork.cn/\n\n### 即将截止 2 条\n\n- ElevenLabs 黑五年付 — 2026-12-01（剩 3 天）\n  首年 ¥713 起 · 省 55%｜Creator 首年 ¥713、次年 ¥1,584；Pro 首年 ¥3,208\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://elevenlabs.io/pricing\n- 小浣熊 SenseNova 6.8 限免 — 2026-12-01（剩 3 天）\n  限免至 12-01｜免费版每天 300 积分，当日清零\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://www.sensetime.com/cn/news/sensenova-6-8-flash-release-20261103-1421\n\n### 来源异常\n\n- DevTk.AI：解析到 0 条，疑似页面结构变动\n\n"
+ "report_md": "# AI 优惠雷达 · 2026-11-29（11:35）\n\n### 即将截止 1 条\n\n- 千问办公（QwenWork，阿里） — 2026-12-02（剩 3 天）\n  11/26 11:00–12/2 23:59 MiniMax-M3.1-Flash 限免 0 积分、无需领取；同选择器内 Qwen4-Max、GLM-5.4 等其余模型仍按各自系数扣积分。\n  来源 https://token-fbi.com/table/\n  官方 https://qwenwork.cn/\n\n### 新增免费资源 3 条\n\n- AMD Radeon Cloud Token Factory〔免费额度〕\n  来源 https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub\n  官方 https://developer.amd.com.cn/radeon/tokenfactory\n\n- 商汤 SenseNova Token Plan（公测免费 API）〔商汤·免费层〕\n  公测期注册免费申请 API Key，6.8 Flash 每 5 小时 1500 次请求；U1.6 Lite 同步限免，OpenAI 兼容，未公布截止日。\n  来源 https://token-fbi.com/table/\n  官方 https://platform.sensenova.ai/\n\n- Articul8 Bivia（前 1 万名送 10 亿 tokens）〔Articul8·注册赠送〕\n  前 1 万名早期用户注册即送 10 亿 tokens、无需订阅；零输出决策模型，按输入 token 计费，OpenAI 兼容 API。\n  来源 https://token-fbi.com/table/\n  官方 https://articul8.ai/bivia/\n\n### 来源异常\n\n- DevTk.AI：解析到 0 条，疑似页面结构变动\n\n"
 }

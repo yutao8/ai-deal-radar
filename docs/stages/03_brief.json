@@ -1,16 +1,16 @@
 {
  "stage": 3,
  "title": "文案：手机可读纯文本，推送端直接发送",
- "generated_at": "2026-11-28T12:37:52+08:00",
+ "generated_at": "2026-11-29T11:35:37+08:00",
  "meta": {
-  "chars": 266,
+  "chars": 333,
   "dropped": 0,
-  "items": 3,
+  "items": 4,
   "blocks": {
-   "新活动": 1,
-   "即将截止": 2
+   "即将截止": 1,
+   "新增免费资源": 3
   },
   "limit": 1500
  },
- "brief": "【AI 优惠雷达】11-28 12:37\n\n■ 新活动\n千问办公（QwenWork，阿里） ｜ https://qwenwork.cn/\n\n■ 即将截止\nElevenLabs 黑五年付 ｜ 剩 3 天 ｜ https://elevenlabs.io/pricing\n小浣熊 SenseNova 6.8 限免 ｜ 剩 3 天 ｜ https://www.sensetime.com/cn/news/sensenova-6-8-flash-release-20261103-1421\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
+ "brief": "【AI 优惠雷达】11-29 11:35\n\n■ 即将截止\n千问办公（QwenWork，阿里） ｜ 剩 3 天 ｜ https://qwenwork.cn/\n\n■ 新增免费资源\n商汤 SenseNova Token Plan（公测免费 API） ｜ https://www.sensenova.cn/token-plan\nAMD Radeon Cloud Token Factory ｜ https://developer.amd.com.cn/radeon/tokenfactory\nArticul8 Bivia（前 1 万名送 10 亿 tokens） ｜ https://articul8.ai/bivia/\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
 }

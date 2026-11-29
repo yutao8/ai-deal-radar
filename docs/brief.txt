@@ -1,10 +1,11 @@
-【AI 优惠雷达】11-28 12:37
-
-■ 新活动
-千问办公（QwenWork，阿里） ｜ https://qwenwork.cn/
+【AI 优惠雷达】11-29 11:35
 
 ■ 即将截止
-ElevenLabs 黑五年付 ｜ 剩 3 天 ｜ https://elevenlabs.io/pricing
-小浣熊 SenseNova 6.8 限免 ｜ 剩 3 天 ｜ https://www.sensetime.com/cn/news/sensenova-6-8-flash-release-20261103-1421
+千问办公（QwenWork，阿里） ｜ 剩 3 天 ｜ https://qwenwork.cn/
+
+■ 新增免费资源
+商汤 SenseNova Token Plan（公测免费 API） ｜ https://www.sensenova.cn/token-plan
+AMD Radeon Cloud Token Factory ｜ https://developer.amd.com.cn/radeon/tokenfactory
+Articul8 Bivia（前 1 万名送 10 亿 tokens） ｜ https://articul8.ai/bivia/
 
 ⚠ 来源异常：DevTk.AI，本次结果可能不完整

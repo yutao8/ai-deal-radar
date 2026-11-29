@@ -1,11 +1,11 @@
 {
  "stage": 2,
  "title": "筛选去重：剔除非当前有效条目，跨站同活动合并为一条",
- "generated_at": "2026-11-28T12:37:52+08:00",
- "count": 256,
+ "generated_at": "2026-11-29T11:35:37+08:00",
+ "count": 257,
  "split": {
   "deal": 31,
-  "res": 225
+  "res": 226
  },
  "items": [
   {
@@ -19,7 +19,7 @@
    "basis": "https://www.aliyun.com/activity/hub/qianwenai1111",
    "link_source": "https://aitkradar.cn/deals/manual-aliyun-tokenplan-personal/",
    "link_vendor": "https://www.aliyun.com/activity/hub/qianwenai1111",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "aitkradar",
     "tokentab"
@@ -43,7 +43,7 @@
    "basis": "https://cloud.baidu.com/product/qianfan_home/token-plan-activity.html",
    "link_source": "https://aitkradar.cn/deals/manual-qianfan-ent-idle-2fold/",
    "link_vendor": "https://cloud.baidu.com/product/qianfan_home/token-plan-activity.html",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "aitkradar"
    ],
@@ -65,7 +65,7 @@
    "basis": "https://docs.qoder.cn/events/hungerg-free",
    "link_source": "https://aitkradar.cn/deals/manual-qoder-hungerg-free/",
    "link_vendor": "https://docs.qoder.cn/events/hungerg-free",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "aitkradar"
    ],
@@ -459,7 +459,7 @@
    "key": "aitkradar:https://aitkradar.cn/deals/manual-sensenova-tokenplan/",
    "src": "aitkradar",
    "kind": "res",
-   "title": "商汤 SenseNova Token Plan 公测免费",
+   "title": "商汤 SenseNova Token Plan（公测免费 API）",
    "cat": "免费额度",
    "detail": "公测期完全免费，6万积分/5小时",
    "deadline": "",
@@ -468,14 +468,16 @@
    "link_vendor": "https://www.sensenova.cn/token-plan",
    "srcs": [
     "aitkradar",
-    "tokentab"
+    "tokentab",
+    "tokfbi"
    ],
    "keys": [
     "aitkradar:https://aitkradar.cn/deals/manual-sensenova-tokenplan/",
+    "tokfbi:商汤sensenovatokenplan（公测免费api）",
     "tokentab:sensenova"
    ],
-   "is_new": false,
-   "notify": false,
+   "is_new": true,
+   "notify": true,
    "src_name": "AI价格雷达",
    "days_left": null
   },
@@ -1240,7 +1242,7 @@
    "basis": "https://ai.google.dev/gemini-api/docs/pricing",
    "link_source": "https://apiprice.app/zh/deals/#gemini-4-argon-promo",
    "link_vendor": "https://ai.google.dev/gemini-api/docs/pricing",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "apiprice",
     "tokentab"
@@ -3145,6 +3147,28 @@
    "days_left": null
   },
   {
+   "key": "freehub:amdradeoncloudtokenfactory",
+   "src": "freehub",
+   "kind": "res",
+   "title": "AMD Radeon Cloud Token Factory",
+   "cat": "免费额度",
+   "detail": "",
+   "deadline": "",
+   "basis": "",
+   "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
+   "link_vendor": "https://developer.amd.com.cn/radeon/tokenfactory",
+   "srcs": [
+    "freehub"
+   ],
+   "keys": [
+    "freehub:amdradeoncloudtokenfactory"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "FreeLLM-API-KeyHub",
+   "days_left": null
+  },
+  {
    "key": "freehub:智谱aiglmcodingplan",
    "src": "freehub",
    "kind": "res",
@@ -3310,7 +3334,7 @@
    "deadline": "",
    "basis": "",
    "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
-   "link_vendor": "",
+   "link_vendor": "https://tokenmost.com/",
    "srcs": [
     "freehub"
    ],
@@ -3333,16 +3357,16 @@
    "basis": "",
    "link_source": "https://token-fbi.com/table/",
    "link_vendor": "https://qwenwork.cn/",
+   "days_left": 3,
    "srcs": [
     "tokfbi"
    ],
    "keys": [
     "tokfbi:千问办公（qwenwork，阿里）"
    ],
-   "is_new": true,
+   "is_new": false,
    "notify": true,
-   "src_name": "Token FBI",
-   "days_left": null
+   "src_name": "Token FBI"
   },
   {
    "key": "tokfbi:workbuddy",
@@ -3355,7 +3379,7 @@
    "basis": "",
    "link_source": "https://token-fbi.com/table/",
    "link_vendor": "https://www.codebuddy.cn/events/",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "tokfbi"
    ],
@@ -3886,7 +3910,7 @@
    "basis": "https://autoclaw.zhipuai.cn",
    "link_source": "https://token-fbi.com/table/",
    "link_vendor": "https://autoclaw.zhipuai.cn/",
-   "days_left": 1,
+   "days_left": 0,
    "srcs": [
     "tokfbi"
    ],
@@ -4196,7 +4220,7 @@
    "basis": "",
    "link_source": "https://token-fbi.com/table/",
    "link_vendor": "https://www.scnet.cn/",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "tokfbi"
    ],
@@ -4206,28 +4230,6 @@
    "is_new": false,
    "notify": false,
    "src_name": "Token FBI"
-  },
-  {
-   "key": "tokfbi:麦块云·每日签到送1亿token（deepseek）",
-   "src": "tokfbi",
-   "kind": "res",
-   "title": "麦块云 · 每日签到送 1 亿 Token（DeepSeek）",
-   "cat": "四川麦块信息科技有限公司·每日赠送",
-   "detail": "每日签到得 10 鱼币可兑 1 亿 Token（DeepSeek V4.1 Flash 优先通道），当日 24:00 清零；用尽自动转不限量通道。",
-   "deadline": "",
-   "basis": "",
-   "link_source": "https://token-fbi.com/table/",
-   "link_vendor": "https://minekuai.cn/",
-   "srcs": [
-    "tokfbi"
-   ],
-   "keys": [
-    "tokfbi:麦块云·每日签到送1亿token（deepseek）"
-   ],
-   "is_new": false,
-   "notify": false,
-   "src_name": "Token FBI",
-   "days_left": null
   },
   {
    "key": "tokfbi:lgexaoneapiplatform（kexaone2.5）",
@@ -4306,7 +4308,7 @@
    "basis": "https://mp.weixin.qq.com/s/VhcglOceH15bysZcAwsBtw",
    "link_source": "https://token-fbi.com/table/",
    "link_vendor": "https://qoder.com.cn/",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "tokfbi"
    ],
@@ -4316,6 +4318,28 @@
    "is_new": false,
    "notify": false,
    "src_name": "Token FBI"
+  },
+  {
+   "key": "tokfbi:articul8bivia（前1万名送10亿tokens）",
+   "src": "tokfbi",
+   "kind": "res",
+   "title": "Articul8 Bivia（前 1 万名送 10 亿 tokens）",
+   "cat": "Articul8·注册赠送",
+   "detail": "前 1 万名早期用户注册即送 10 亿 tokens、无需订阅；零输出决策模型，按输入 token 计费，OpenAI 兼容 API。",
+   "deadline": "",
+   "basis": "https://articul8.ai/bivia/",
+   "link_source": "https://token-fbi.com/table/",
+   "link_vendor": "https://articul8.ai/bivia/",
+   "srcs": [
+    "tokfbi"
+   ],
+   "keys": [
+    "tokfbi:articul8bivia（前1万名送10亿tokens）"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "Token FBI",
+   "days_left": null
   },
   {
    "key": "tokentab:wb-invite",
@@ -4638,7 +4662,7 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://autoclaw.zhipuai.cn/blog/news/M11W4/",
-   "days_left": 1,
+   "days_left": 0,
    "srcs": [
     "tokentab"
    ],
@@ -4682,7 +4706,7 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://www.sensetime.com/cn/news/sensenova-6-8-flash-release-20261103-1421",
-   "days_left": 3,
+   "days_left": 2,
    "srcs": [
     "tokentab"
    ],
@@ -4690,7 +4714,7 @@
     "tokentab:xiaohuanxiong"
    ],
    "is_new": false,
-   "notify": true,
+   "notify": false,
    "src_name": "TokenTab 次元塔"
   },
   {
@@ -4814,7 +4838,7 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://cloud.tencent.com/document/product/1823/140042",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "tokentab"
    ],
@@ -4836,7 +4860,7 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://cloud.tencent.com/document/product/1823/140042",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "tokentab"
    ],
@@ -4858,7 +4882,7 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://cloud.tencent.com/document/buy-guide/1823/130055",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "tokentab"
    ],
@@ -4880,7 +4904,7 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://cloud.tencent.com/document/product/1823/140042",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "tokentab"
    ],
@@ -5100,7 +5124,7 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://www.qiniu.com/ai/free-models/conatus-2026",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "tokentab"
    ],
@@ -5364,7 +5388,7 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://antigravity.google/docs/models",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "tokentab"
    ],
@@ -5606,7 +5630,7 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://elevenlabs.io/pricing",
-   "days_left": 3,
+   "days_left": 2,
    "srcs": [
     "tokentab"
    ],
@@ -5614,7 +5638,7 @@
     "tokentab:g-elevenlabs-bf"
    ],
    "is_new": false,
-   "notify": true,
+   "notify": false,
    "src_name": "TokenTab 次元塔"
   },
   {
