@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T11:35:37+08:00",
- "total": 257,
+ "generated_at": "2026-11-30T12:02:41+08:00",
+ "total": 252,
  "items": [
   {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-aliyun-tokenplan-personal/",
@@ -13,7 +13,7 @@
    "basis": "https://www.aliyun.com/activity/hub/qianwenai1111",
    "link_source": "https://aitkradar.cn/deals/manual-aliyun-tokenplan-personal/",
    "link_vendor": "https://www.aliyun.com/activity/hub/qianwenai1111",
-   "days_left": 1,
+   "days_left": 0,
    "srcs": [
     "aitkradar",
     "tokentab"
@@ -23,7 +23,7 @@
     "tokentab:bailian-tp"
    ],
    "is_new": false,
-   "notify": false,
+   "notify": true,
    "src_name": "AI价格雷达"
   },
   {
@@ -37,7 +37,7 @@
    "basis": "https://cloud.baidu.com/product/qianfan_home/token-plan-activity.html",
    "link_source": "https://aitkradar.cn/deals/manual-qianfan-ent-idle-2fold/",
    "link_vendor": "https://cloud.baidu.com/product/qianfan_home/token-plan-activity.html",
-   "days_left": 1,
+   "days_left": 0,
    "srcs": [
     "aitkradar"
    ],
@@ -45,7 +45,7 @@
     "aitkradar:https://aitkradar.cn/deals/manual-qianfan-ent-idle-2fold/"
    ],
    "is_new": false,
-   "notify": false,
+   "notify": true,
    "src_name": "AI价格雷达"
   },
   {
@@ -59,7 +59,7 @@
    "basis": "https://docs.qoder.cn/events/hungerg-free",
    "link_source": "https://aitkradar.cn/deals/manual-qoder-hungerg-free/",
    "link_vendor": "https://docs.qoder.cn/events/hungerg-free",
-   "days_left": 1,
+   "days_left": 0,
    "srcs": [
     "aitkradar"
    ],
@@ -67,7 +67,7 @@
     "aitkradar:https://aitkradar.cn/deals/manual-qoder-hungerg-free/"
    ],
    "is_new": false,
-   "notify": false,
+   "notify": true,
    "src_name": "AI价格雷达"
   },
   {
@@ -470,8 +470,8 @@
     "tokfbi:商汤sensenovatokenplan（公测免费api）",
     "tokentab:sensenova"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "AI价格雷达",
    "days_left": null
   },
@@ -1236,7 +1236,7 @@
    "basis": "https://ai.google.dev/gemini-api/docs/pricing",
    "link_source": "https://apiprice.app/zh/deals/#gemini-4-argon-promo",
    "link_vendor": "https://ai.google.dev/gemini-api/docs/pricing",
-   "days_left": 1,
+   "days_left": 0,
    "srcs": [
     "apiprice",
     "tokentab"
@@ -1246,7 +1246,7 @@
     "tokentab:g-gemini-argon"
    ],
    "is_new": false,
-   "notify": false,
+   "notify": true,
    "src_name": "apiprice"
   },
   {
@@ -1284,14 +1284,16 @@
    "link_vendor": "https://opencode.ai/docs/zen",
    "srcs": [
     "apiprice",
+    "tokentab",
     "tokfbi"
    ],
    "keys": [
     "apiprice:https://apiprice.app/zh/deals/#opencode-zen-free-models",
-    "tokfbi:opencodezen"
+    "tokfbi:opencodezen",
+    "tokentab:g-opencode-zen"
    ],
-   "is_new": false,
-   "notify": false,
+   "is_new": true,
+   "notify": true,
    "src_name": "apiprice",
    "days_left": null
   },
@@ -2097,7 +2099,7 @@
    "kind": "res",
    "title": "硅基流动（SiliconFlow）",
    "cat": "免费额度",
-   "detail": "免费仅剩 embedding/语音识别/OCR/翻译/Kolors 生图（对话类小模型永久免费已于 2026-09 取消）；新用户注册赠约 16 元无门槛代金券（活动至 2026-12-31），可抵扣付费大模型调用。",
+   "detail": "Xing4.1-Preview（285B、17B 激活、1M 上下文）免费调用至 12-15，12-16–12-20 限 2 折；embedding/ASR/OCR/翻译/Kolors 生图免费；新户赠约 16 元券（至 12-31）。",
    "deadline": "",
    "basis": "",
    "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
@@ -2918,7 +2920,7 @@
    "kind": "res",
    "title": "Cerebras 试用额度",
    "cat": "免费额度",
-   "detail": "绑卡送 5 美元 · 30 天过期｜没有永久免费层；要绑支付方式，$5 试用金 30 天过期",
+   "detail": "绑卡送 5 美元 · 30 天过期｜没有永久免费层，试用金 30 天有效",
    "deadline": "",
    "basis": "",
    "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
@@ -3157,8 +3159,8 @@
    "keys": [
     "freehub:amdradeoncloudtokenfactory"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "FreeLLM-API-KeyHub",
    "days_left": null
   },
@@ -3351,7 +3353,7 @@
    "basis": "",
    "link_source": "https://token-fbi.com/table/",
    "link_vendor": "https://qwenwork.cn/",
-   "days_left": 3,
+   "days_left": 2,
    "srcs": [
     "tokfbi"
    ],
@@ -3359,7 +3361,7 @@
     "tokfbi:千问办公（qwenwork，阿里）"
    ],
    "is_new": false,
-   "notify": true,
+   "notify": false,
    "src_name": "Token FBI"
   },
   {
@@ -3373,7 +3375,7 @@
    "basis": "",
    "link_source": "https://token-fbi.com/table/",
    "link_vendor": "https://www.codebuddy.cn/events/",
-   "days_left": 1,
+   "days_left": 0,
    "srcs": [
     "tokfbi"
    ],
@@ -3894,28 +3896,6 @@
    "days_left": null
   },
   {
-   "key": "tokfbi:智谱autoclaw登录送token福利（glm5.3flash）",
-   "src": "tokfbi",
-   "kind": "deal",
-   "title": "智谱 AutoClaw 登录送 Token 福利（GLM-5.3-Flash）",
-   "cat": "限时活动",
-   "detail": "11/23–11/29 登录即领 1 亿 Tokens（1 万积分），11-29 23:59 失效，每账号限领一次；上周同期福利已于 11-22 23:59 结束。",
-   "deadline": "2026-11-29",
-   "basis": "https://autoclaw.zhipuai.cn",
-   "link_source": "https://token-fbi.com/table/",
-   "link_vendor": "https://autoclaw.zhipuai.cn/",
-   "days_left": 0,
-   "srcs": [
-    "tokfbi"
-   ],
-   "keys": [
-    "tokfbi:智谱autoclaw登录送token福利（glm5.3flash）"
-   ],
-   "is_new": false,
-   "notify": false,
-   "src_name": "Token FBI"
-  },
-  {
    "key": "tokfbi:联通云codingplan（免费体验）",
    "src": "tokfbi",
    "kind": "res",
@@ -4125,10 +4105,12 @@
    "link_source": "https://token-fbi.com/table/",
    "link_vendor": "https://www.qiniu.com/ai/free-models/conatus-2026",
    "srcs": [
+    "tokentab",
     "tokfbi"
    ],
    "keys": [
-    "tokfbi:七牛云conatusfree（1024免费模型季）"
+    "tokfbi:七牛云conatusfree（1024免费模型季）",
+    "tokentab:qiniu-1024"
    ],
    "is_new": false,
    "notify": false,
@@ -4214,7 +4196,7 @@
    "basis": "",
    "link_source": "https://token-fbi.com/table/",
    "link_vendor": "https://www.scnet.cn/",
-   "days_left": 1,
+   "days_left": 0,
    "srcs": [
     "tokfbi"
    ],
@@ -4222,7 +4204,7 @@
     "tokfbi:国家超算互联网scnet（双11科研智能体）"
    ],
    "is_new": false,
-   "notify": false,
+   "notify": true,
    "src_name": "Token FBI"
   },
   {
@@ -4302,7 +4284,7 @@
    "basis": "https://mp.weixin.qq.com/s/VhcglOceH15bysZcAwsBtw",
    "link_source": "https://token-fbi.com/table/",
    "link_vendor": "https://qoder.com.cn/",
-   "days_left": 1,
+   "days_left": 0,
    "srcs": [
     "tokfbi"
    ],
@@ -4310,7 +4292,7 @@
     "tokfbi:qoderhungerg匿名模型限免（cn个人用户）"
    ],
    "is_new": false,
-   "notify": false,
+   "notify": true,
    "src_name": "Token FBI"
   },
   {
@@ -4330,8 +4312,8 @@
    "keys": [
     "tokfbi:articul8bivia（前1万名送10亿tokens）"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "Token FBI",
    "days_left": null
   },
@@ -4646,50 +4628,6 @@
    "days_left": null
   },
   {
-   "key": "tokentab:autoclaw-week",
-   "src": "tokentab",
-   "kind": "deal",
-   "title": "智谱 AutoClaw 每周额度",
-   "cat": "Agent/编程助手",
-   "detail": "1 亿 Token · 登录即领｜一人一次，仅客户端内可用；11-29 23:59 作废",
-   "deadline": "2026-11-29",
-   "basis": "",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://autoclaw.zhipuai.cn/blog/news/M11W4/",
-   "days_left": 0,
-   "srcs": [
-    "tokentab"
-   ],
-   "keys": [
-    "tokentab:autoclaw-week"
-   ],
-   "is_new": false,
-   "notify": false,
-   "src_name": "TokenTab 次元塔"
-  },
-  {
-   "key": "tokentab:qoder-1111",
-   "src": "tokentab",
-   "kind": "res",
-   "title": "Qoder CN 双 11 首月 19.9 元",
-   "cat": "Agent/编程助手",
-   "detail": "首月 ¥19.9｜官方没给截止日；续费另送 1,000 Qwen Credits",
-   "deadline": "",
-   "basis": "",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://qoder.cn/pricing",
-   "srcs": [
-    "tokentab"
-   ],
-   "keys": [
-    "tokentab:qoder-1111"
-   ],
-   "is_new": false,
-   "notify": false,
-   "src_name": "TokenTab 次元塔",
-   "days_left": null
-  },
-  {
    "key": "tokentab:xiaohuanxiong",
    "src": "tokentab",
    "kind": "deal",
@@ -4700,7 +4638,7 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://www.sensetime.com/cn/news/sensenova-6-8-flash-release-20261103-1421",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "tokentab"
    ],
@@ -4749,28 +4687,6 @@
    ],
    "keys": [
     "tokentab:autoclaw-new"
-   ],
-   "is_new": false,
-   "notify": false,
-   "src_name": "TokenTab 次元塔",
-   "days_left": null
-  },
-  {
-   "key": "tokentab:sky-replay",
-   "src": "tokentab",
-   "kind": "res",
-   "title": "天工双十一返场 视频 0 积分",
-   "cat": "Agent/编程助手",
-   "detail": "0 积分 · 最高畅用 60 天｜四款模型 0 积分；畅用 60 天仅年包会员，按模型限量",
-   "deadline": "",
-   "basis": "",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://skyproduction.cn/",
-   "srcs": [
-    "tokentab"
-   ],
-   "keys": [
-    "tokentab:sky-replay"
    ],
    "is_new": false,
    "notify": false,
@@ -4832,7 +4748,7 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://cloud.tencent.com/document/product/1823/140042",
-   "days_left": 1,
+   "days_left": 0,
    "srcs": [
     "tokentab"
    ],
@@ -4854,7 +4770,7 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://cloud.tencent.com/document/product/1823/140042",
-   "days_left": 1,
+   "days_left": 0,
    "srcs": [
     "tokentab"
    ],
@@ -4862,7 +4778,7 @@
     "tokentab:tencent-tp-offpeak"
    ],
    "is_new": false,
-   "notify": false,
+   "notify": true,
    "src_name": "TokenTab 次元塔"
   },
   {
@@ -4876,7 +4792,7 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://cloud.tencent.com/document/buy-guide/1823/130055",
-   "days_left": 1,
+   "days_left": 0,
    "srcs": [
     "tokentab"
    ],
@@ -4884,7 +4800,7 @@
     "tokentab:tencent-hy4-half"
    ],
    "is_new": false,
-   "notify": false,
+   "notify": true,
    "src_name": "TokenTab 次元塔"
   },
   {
@@ -4898,7 +4814,7 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://cloud.tencent.com/document/product/1823/140042",
-   "days_left": 1,
+   "days_left": 0,
    "srcs": [
     "tokentab"
    ],
@@ -4906,7 +4822,7 @@
     "tokentab:tencent-auto-11"
    ],
    "is_new": false,
-   "notify": false,
+   "notify": true,
    "src_name": "TokenTab 次元塔"
   },
   {
@@ -5106,28 +5022,6 @@
    "notify": false,
    "src_name": "TokenTab 次元塔",
    "days_left": null
-  },
-  {
-   "key": "tokentab:qiniu-1024",
-   "src": "tokentab",
-   "kind": "deal",
-   "title": "七牛云 Conatus 免费模型",
-   "cat": "大模型 API",
-   "detail": "认证每日 1 亿 · 充值后 10 亿｜未认证不可调用；充值指满 100 元到账。活动页写 11-30，FAQ 写 12-31",
-   "deadline": "2026-11-30",
-   "basis": "",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://www.qiniu.com/ai/free-models/conatus-2026",
-   "days_left": 1,
-   "srcs": [
-    "tokentab"
-   ],
-   "keys": [
-    "tokentab:qiniu-1024"
-   ],
-   "is_new": false,
-   "notify": false,
-   "src_name": "TokenTab 次元塔"
   },
   {
    "key": "tokentab:yidong-moma",
@@ -5355,7 +5249,7 @@
    "kind": "res",
    "title": "Kiro 首次升级 Pro 免当月",
    "cat": "海外",
-   "detail": "当月全免 + 500 点试用｜要绑信用卡，次月 1 号按 $20 扣费；500 点只给首升，12 个月有效",
+   "detail": "当月全免 + 500 点试用｜要绑信用卡，次月 1 号按 20 美元扣费；500 点只给首升，12 个月有效",
    "deadline": "",
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
@@ -5374,15 +5268,14 @@
   {
    "key": "tokentab:g-antigravity",
    "src": "tokentab",
-   "kind": "deal",
+   "kind": "res",
    "title": "Antigravity 免费档",
    "cat": "海外",
-   "detail": "0 元 · Gemini 4 Hydrogen 可用｜按周给配额，补全与 Command 不限次；11-30 后只剩 Hydrogen",
-   "deadline": "2026-11-30",
+   "detail": "0 元 · Gemini 4 Hydrogen 可用｜按周给配额，补全与 Command 不限次；免费只剩 Hydrogen 一档",
+   "deadline": "",
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://antigravity.google/docs/models",
-   "days_left": 1,
    "srcs": [
     "tokentab"
    ],
@@ -5391,7 +5284,8 @@
    ],
    "is_new": false,
    "notify": false,
-   "src_name": "TokenTab 次元塔"
+   "src_name": "TokenTab 次元塔",
+   "days_left": null
   },
   {
    "key": "tokentab:g-copilot-student",
@@ -5465,7 +5359,7 @@
    "kind": "res",
    "title": "Workers AI 免费额度",
    "cat": "海外",
-   "detail": "每天 1 万个算力点｜Neurons 按算力扣点，约 $0.11/天；Kimi、GLM、DeepSeek 需绑卡",
+   "detail": "每天 1 万个算力点｜算力点按量扣，约 0.11 美元/天；Kimi、GLM、DeepSeek 要先绑卡",
    "deadline": "",
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
@@ -5595,9 +5489,9 @@
    "key": "tokentab:g-anthropic",
    "src": "tokentab",
    "kind": "res",
-   "title": "Claude 代码执行免费额度",
+   "title": "Claude 订阅送 API 额度",
    "cat": "海外",
-   "detail": "每天 50 小时执行时长｜沙箱跑代码时长；超出 $0.05/容器/小时。Max 另送 $100 API 额度",
+   "detail": "Max 每月 100 美元 · Ultra 200 美元｜额度发到 Claude Platform，免费档与 Pro 档没有额度",
    "deadline": "",
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
@@ -5624,7 +5518,7 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://elevenlabs.io/pricing",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "tokentab"
    ],
@@ -5663,7 +5557,7 @@
    "kind": "res",
    "title": "语音转写免费额度",
    "cat": "海外",
-   "detail": "¥360 起 · 约 238 小时｜AssemblyAI 新号 $50、免绑卡；Deepgram 列 $200，均一次性",
+   "detail": "¥360 起 · 约 238 小时｜AssemblyAI 新号 50 美元、免绑卡；Deepgram 列 200 美元，均一次性",
    "deadline": "",
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
