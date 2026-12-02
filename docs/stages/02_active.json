@@ -1,13 +1,101 @@
 {
  "stage": 2,
  "title": "筛选去重：剔除非当前有效条目，跨站同活动合并为一条",
- "generated_at": "2026-12-01T19:38:14+08:00",
- "count": 249,
+ "generated_at": "2026-12-03T02:04:51+08:00",
+ "count": 260,
  "split": {
-  "deal": 24,
-  "res": 225
+  "deal": 30,
+  "res": 230
  },
  "items": [
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-qwenwork-minimax-free/",
+   "src": "aitkradar",
+   "kind": "deal",
+   "title": "阿里·千问办公：千问办公 MiniMax M3.1 Flash 限免 7 天",
+   "cat": "免费额度",
+   "detail": "不扣积分，个人版与企业标准版可用",
+   "deadline": "2026-12-02",
+   "basis": "https://www.qwenwork.cn/",
+   "link_source": "https://aitkradar.cn/deals/manual-qwenwork-minimax-free/",
+   "link_vendor": "https://www.qwenwork.cn/",
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-qwenwork-minimax-free/"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-ds41free/",
+   "src": "aitkradar",
+   "kind": "deal",
+   "title": "腾讯云：WorkBuddy DS V4.1 Flash 免费两周",
+   "cat": "免费额度",
+   "detail": "12月1日至14日免费使用",
+   "deadline": "2026-12-14",
+   "basis": "https://www.workbuddy.cn/",
+   "link_source": "https://aitkradar.cn/deals/manual-workbuddy-ds41free/",
+   "link_vendor": "https://www.workbuddy.cn/",
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-ds41free/"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-task-rewards/",
+   "src": "aitkradar",
+   "kind": "deal",
+   "title": "Qoder 新人任务：猫超卡+咖啡券+抽 iPhone",
+   "cat": "组合权益",
+   "detail": "完成 Word/Excel 任务领 10 元猫超卡",
+   "deadline": "2026-12-21",
+   "basis": "https://docs.qoder.cn/events/task-rewards",
+   "link_source": "https://aitkradar.cn/deals/manual-qoder-task-rewards/",
+   "link_vendor": "https://docs.qoder.cn/events/task-rewards",
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-qoder-task-rewards/"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/",
+   "src": "aitkradar",
+   "kind": "deal",
+   "title": "智谱 AI：GLM-5.3-Flash 限时 2 倍用量（11-24~12-24）",
+   "cat": "限时特价",
+   "detail": "套餐额度消耗减半，等于 2 倍用量",
+   "deadline": "2026-12-24",
+   "basis": "https://docs.bigmodel.cn/cn/coding-plan/overview",
+   "link_source": "https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/",
+   "link_vendor": "https://docs.bigmodel.cn/cn/coding-plan/overview",
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
   {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-tencent-tokenhub-welcome/",
    "src": "aitkradar",
@@ -27,6 +115,50 @@
    ],
    "is_new": false,
    "notify": false,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-huawei-codearts-checkin/",
+   "src": "aitkradar",
+   "kind": "deal",
+   "title": "华为云码道 每日签到领积分（至 12-31）",
+   "cat": "免费额度",
+   "detail": "签到 50/100/150 积分，每日可领",
+   "deadline": "2026-12-31",
+   "basis": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
+   "link_source": "https://aitkradar.cn/deals/manual-huawei-codearts-checkin/",
+   "link_vendor": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-huawei-codearts-checkin/"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-chinatelecom-aistore-month/",
+   "src": "aitkradar",
+   "kind": "deal",
+   "title": "中国电信 AI STORE 星辰体验月（万亿 Token）",
+   "cat": "免费额度",
+   "detail": "三款星辰模型共享万亿 Token 免费",
+   "deadline": "2026-12-31",
+   "basis": "https://aistore.sh.189.cn/",
+   "link_source": "https://aitkradar.cn/deals/manual-chinatelecom-aistore-month/",
+   "link_vendor": "https://aistore.sh.189.cn/",
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-chinatelecom-aistore-month/"
+   ],
+   "is_new": true,
+   "notify": true,
    "src_name": "AI价格雷达",
    "days_left": null
   },
@@ -279,18 +411,19 @@
    "key": "aitkradar:https://aitkradar.cn/deals/qwenwork-benefits-1dad82ce/",
    "src": "aitkradar",
    "kind": "res",
-   "title": "阿里·千问办公：千问办公个人版：标准版连续包月 78 元、年付 823 元；高级版 158 元、年付 1,663 元",
+   "title": "阿里·千问办公：千问办公 个人高级版 198 元/月（连续包月 158）",
    "cat": "组合权益",
-   "detail": "千问办公个人版：标准版连续包月 78 元、年付 823 元；高级版 158 元、",
+   "detail": "198 元/月；连续包月 8 折 158；年付 7 折 1663",
    "deadline": "",
-   "basis": "https://qianwen.aliyun.com/",
+   "basis": "https://help.aliyun.com/document_detail/3047912.html",
    "link_source": "https://aitkradar.cn/deals/qwenwork-benefits-1dad82ce/",
-   "link_vendor": "https://qianwen.aliyun.com/",
+   "link_vendor": "https://help.aliyun.com/document_detail/3047912.html",
    "srcs": [
     "aitkradar"
    ],
    "keys": [
-    "aitkradar:https://aitkradar.cn/deals/qwenwork-benefits-1dad82ce/"
+    "aitkradar:https://aitkradar.cn/deals/qwenwork-benefits-1dad82ce/",
+    "aitkradar:https://aitkradar.cn/deals/qwenwork-benefits-8728580f/"
    ],
    "is_new": false,
    "notify": false,
@@ -458,28 +591,6 @@
    "days_left": null
   },
   {
-   "key": "aitkradar:https://aitkradar.cn/deals/qwenwork-benefits-8728580f/",
-   "src": "aitkradar",
-   "kind": "res",
-   "title": "阿里·千问办公：千问办公个人高级版订阅优惠",
-   "cat": "组合权益",
-   "detail": "个人高级版连续包月8折158元/月，年付7折1663元/年",
-   "deadline": "",
-   "basis": "https://qianwen.aliyun.com/",
-   "link_source": "https://aitkradar.cn/deals/qwenwork-benefits-8728580f/",
-   "link_vendor": "https://qianwen.aliyun.com/",
-   "srcs": [
-    "aitkradar"
-   ],
-   "keys": [
-    "aitkradar:https://aitkradar.cn/deals/qwenwork-benefits-8728580f/"
-   ],
-   "is_new": false,
-   "notify": false,
-   "src_name": "AI价格雷达",
-   "days_left": null
-  },
-  {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-zhipu-glm53-flashsale/",
    "src": "aitkradar",
    "kind": "res",
@@ -571,13 +682,13 @@
    "key": "aitkradar:https://aitkradar.cn/deals/manual-aliyun-qwenwork-newuser/",
    "src": "aitkradar",
    "kind": "res",
-   "title": "阿里·千问办公：千问办公新用户赠2000积分",
+   "title": "阿里·千问办公：千问办公 新用户赠 300 积分（3 个月有效）",
    "cat": "赠送额度",
-   "detail": "新用户首次进入个人版，限时赠2000积分，有效期3个月",
+   "detail": "新用户首次进入个人版赠 300 积分",
    "deadline": "",
-   "basis": "https://qianwen.aliyun.com/",
+   "basis": "https://help.aliyun.com/document_detail/3047912.html",
    "link_source": "https://aitkradar.cn/deals/manual-aliyun-qwenwork-newuser/",
-   "link_vendor": "https://qianwen.aliyun.com/",
+   "link_vendor": "https://help.aliyun.com/document_detail/3047912.html",
    "srcs": [
     "aitkradar"
    ],
@@ -1096,28 +1207,6 @@
    "days_left": null
   },
   {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-cn-double11-19.9/",
-   "src": "aitkradar",
-   "kind": "res",
-   "title": "Qoder CN 专业版首购 19.9 元（名额有限）",
-   "cat": "限时特价",
-   "detail": "专业版首月 19.9 元（原价 59 元/月）",
-   "deadline": "",
-   "basis": "https://docs.qoder.cn/events/purchase-offer",
-   "link_source": "https://aitkradar.cn/deals/manual-qoder-cn-double11-19.9/",
-   "link_vendor": "https://docs.qoder.cn/events/purchase-offer",
-   "srcs": [
-    "aitkradar"
-   ],
-   "keys": [
-    "aitkradar:https://aitkradar.cn/deals/manual-qoder-cn-double11-19.9/"
-   ],
-   "is_new": false,
-   "notify": false,
-   "src_name": "AI价格雷达",
-   "days_left": null
-  },
-  {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-doubao-work-001x/",
    "src": "aitkradar",
    "kind": "res",
@@ -1160,6 +1249,186 @@
    ],
    "is_new": false,
    "notify": false,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-stepfun-step5/",
+   "src": "aitkradar",
+   "kind": "res",
+   "title": "阶跃星辰：阶跃 Step 5 正式上线（12-01，省 Token）",
+   "cat": "限时特价",
+   "detail": "与 Preview 同价，单任务成本降 36%",
+   "deadline": "",
+   "basis": "https://platform.stepfun.com/docs/zh/guides/pricing/details",
+   "link_source": "https://aitkradar.cn/deals/manual-stepfun-step5/",
+   "link_vendor": "https://platform.stepfun.com/docs/zh/guides/pricing/details",
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-stepfun-step5/"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-cn-dec-29.9/",
+   "src": "aitkradar",
+   "kind": "res",
+   "title": "Qoder CN 专业版首购 29.9 元（12-01 起）",
+   "cat": "限时特价",
+   "detail": "首月 29.9 元（原 59 元）；高级版 Credits 翻倍",
+   "deadline": "",
+   "basis": "https://docs.qoder.cn/events/december-first-purchase",
+   "link_source": "https://aitkradar.cn/deals/manual-qoder-cn-dec-29.9/",
+   "link_vendor": "https://docs.qoder.cn/events/december-first-purchase",
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-qoder-cn-dec-29.9/"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-step5-6off/",
+   "src": "aitkradar",
+   "kind": "res",
+   "title": "Qoder Step 5 限时 6 折",
+   "cat": "限时特价",
+   "detail": "Step 5 调用 6 折计费",
+   "deadline": "",
+   "basis": "https://docs.qoder.cn/events/step-5-discount",
+   "link_source": "https://aitkradar.cn/deals/manual-qoder-step5-6off/",
+   "link_vendor": "https://docs.qoder.cn/events/step-5-discount",
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-qoder-step5-6off/"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-intl-year-end50/",
+   "src": "aitkradar",
+   "kind": "res",
+   "title": "Qoder 国际站年末首购 5 折（Lite $4.9）",
+   "cat": "限时特价",
+   "detail": "Lite $4.9、Pro $9.9 首月；Pro+ 赠额翻倍",
+   "deadline": "",
+   "basis": "https://docs.qoder.com/events/december-first-purchase",
+   "link_source": "https://aitkradar.cn/deals/manual-qoder-intl-year-end50/",
+   "link_vendor": "https://docs.qoder.com/events/december-first-purchase",
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-qoder-intl-year-end50/"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-qwenwork-ecom-free/",
+   "src": "aitkradar",
+   "kind": "res",
+   "title": "阿里·千问办公：千问办公电商版 免费送 1 个月会员",
+   "cat": "试用",
+   "detail": "原价 98 元个人标准版，含 2000 积分",
+   "deadline": "",
+   "basis": "https://help.aliyun.com/document_detail/3047912.html",
+   "link_source": "https://aitkradar.cn/deals/manual-qwenwork-ecom-free/",
+   "link_vendor": "https://help.aliyun.com/document_detail/3047912.html",
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-qwenwork-ecom-free/"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-zhipu-codingplan-7day/",
+   "src": "aitkradar",
+   "kind": "res",
+   "title": "智谱 AI：智谱 GLM Coding Plan 免费领 7 天",
+   "cat": "试用",
+   "detail": "2000 积分，7 天有效，可用 GLM-5.4",
+   "deadline": "",
+   "basis": "https://bigmodel.cn/activity/trial-card/PU9MTWG0PM",
+   "link_source": "https://aitkradar.cn/deals/manual-zhipu-codingplan-7day/",
+   "link_vendor": "https://bigmodel.cn/activity/trial-card/PU9MTWG0PM",
+   "srcs": [
+    "aitkradar",
+    "freehub",
+    "tokentab"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-zhipu-codingplan-7day/",
+    "freehub:智谱aiglmcodingplan",
+    "tokentab:glm-coding"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-zcode-startplan-5day/",
+   "src": "aitkradar",
+   "kind": "res",
+   "title": "智谱 AI：ZCode 新用户 5 天体验（每日 800 万 Token）",
+   "cat": "试用",
+   "detail": "5 天体验，每日 800 万 Token",
+   "deadline": "",
+   "basis": "https://zcode.z.ai/cn/",
+   "link_source": "https://aitkradar.cn/deals/manual-zcode-startplan-5day/",
+   "link_vendor": "https://zcode.z.ai/cn/",
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-zcode-startplan-5day/"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-siliconflow-xing41-free/",
+   "src": "aitkradar",
+   "kind": "res",
+   "title": "硅基流动 Xing4.1-Preview 免费调用",
+   "cat": "免费额度",
+   "detail": "价目页标免费，注册即可调用",
+   "deadline": "",
+   "basis": "https://cloud.siliconflow.cn/models",
+   "link_source": "https://aitkradar.cn/deals/manual-siliconflow-xing41-free/",
+   "link_vendor": "https://cloud.siliconflow.cn/models",
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-siliconflow-xing41-free/"
+   ],
+   "is_new": true,
+   "notify": true,
    "src_name": "AI价格雷达",
    "days_left": null
   },
@@ -3103,30 +3372,6 @@
    "days_left": null
   },
   {
-   "key": "freehub:智谱aiglmcodingplan",
-   "src": "freehub",
-   "kind": "res",
-   "title": "智谱AI GLM Coding Plan",
-   "cat": "免费额度",
-   "detail": "Lite ¥118/月起｜GLM-5.3 驱动，能接 20+ 编程工具",
-   "deadline": "",
-   "basis": "",
-   "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
-   "link_vendor": "https://bigmodel.cn/",
-   "srcs": [
-    "freehub",
-    "tokentab"
-   ],
-   "keys": [
-    "freehub:智谱aiglmcodingplan",
-    "tokentab:glm-coding"
-   ],
-   "is_new": false,
-   "notify": false,
-   "src_name": "FreeLLM-API-KeyHub",
-   "days_left": null
-  },
-  {
    "key": "freehub:火山方舟codingplan",
    "src": "freehub",
    "kind": "res",
@@ -3291,7 +3536,6 @@
    "basis": "",
    "link_source": "https://token-fbi.com/table/",
    "link_vendor": "https://qwenwork.cn/",
-   "days_left": 1,
    "srcs": [
     "tokfbi"
    ],
@@ -3300,7 +3544,8 @@
    ],
    "is_new": false,
    "notify": false,
-   "src_name": "Token FBI"
+   "src_name": "Token FBI",
+   "days_left": null
   },
   {
    "key": "tokfbi:workbuddy",
@@ -4252,8 +4497,8 @@
     "tokfbi:githubcopilotfree（免费档）",
     "tokentab:g-copilot"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "Token FBI",
    "days_left": null
   },
@@ -4578,7 +4823,6 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://www.sensetime.com/cn/news/sensenova-6-8-flash-release-20261103-1421",
-   "days_left": 0,
    "srcs": [
     "tokentab"
    ],
@@ -4586,8 +4830,9 @@
     "tokentab:xiaohuanxiong"
    ],
    "is_new": false,
-   "notify": true,
-   "src_name": "TokenTab 次元塔"
+   "notify": false,
+   "src_name": "TokenTab 次元塔",
+   "days_left": null
   },
   {
    "key": "tokentab:zcode-night",
@@ -5458,7 +5703,6 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://elevenlabs.io/pricing",
-   "days_left": 0,
    "srcs": [
     "tokentab"
    ],
@@ -5466,8 +5710,9 @@
     "tokentab:g-elevenlabs-bf"
    ],
    "is_new": false,
-   "notify": true,
-   "src_name": "TokenTab 次元塔"
+   "notify": false,
+   "src_name": "TokenTab 次元塔",
+   "days_left": null
   },
   {
    "key": "tokentab:g-google-student",
