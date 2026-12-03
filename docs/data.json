@@ -1,123 +1,51 @@
 {
  "schema": 2,
  "source": "docs/deals.xml",
- "generated_at": "2026-12-03T02:04:51+08:00",
- "generated_date": "2026-12-03",
+ "generated_at": "2026-12-04T06:02:05+08:00",
+ "generated_date": "2026-12-04",
  "near_days": 3,
  "has_changes": true,
  "counts": {
-  "total": 260,
-  "new": 14,
-  "new_deals": 6,
-  "new_resources": 8,
+  "total": 256,
+  "new": 4,
+  "new_deals": 2,
+  "new_resources": 2,
   "expiring": 0,
   "expiring_new": 0,
   "failed_sources": 1
  },
  "new_deals": [
   {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qwenwork-minimax-free/",
-   "title": "阿里·千问办公：千问办公 MiniMax M3.1 Flash 限免 7 天",
-   "detail": "不扣积分，个人版与企业标准版可用",
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-flova-challenge/",
+   "title": "Qoder×Flova 无限创造计划（领200积分）",
+   "detail": "领 200 Flova 积分；视频赛奖金池 5 万起",
    "cat": "免费额度",
-   "link": "https://www.qwenwork.cn/",
-   "link_source": "https://aitkradar.cn/deals/manual-qwenwork-minimax-free/",
-   "link_vendor": "https://www.qwenwork.cn/",
+   "link": "https://docs.qoder.cn/events/flova-video-challenge",
+   "link_source": "https://aitkradar.cn/deals/manual-qoder-flova-challenge/",
+   "link_vendor": "https://docs.qoder.cn/events/flova-video-challenge",
    "src_name": "AI价格雷达",
    "srcs": [
     "aitkradar"
    ],
-   "deadline": "2026-12-02",
+   "deadline": "2026-12-22",
    "kind": "deal",
    "days_left": null,
    "is_new": true,
    "notify": true
   },
   {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-ds41free/",
-   "title": "腾讯云：WorkBuddy DS V4.1 Flash 免费两周",
-   "detail": "12月1日至14日免费使用",
-   "cat": "免费额度",
-   "link": "https://www.workbuddy.cn/",
-   "link_source": "https://aitkradar.cn/deals/manual-workbuddy-ds41free/",
-   "link_vendor": "https://www.workbuddy.cn/",
-   "src_name": "AI价格雷达",
+   "key": "tokfbi:天翼ai开放平台（星辰xing4.1preview）",
+   "title": "天翼 AI 开放平台（星辰 Xing4.1-Preview）",
+   "detail": "10 亿 Tokens 资源包券 0 元核销（原价 999 元），仅限 Xing4.1-Preview；领券后须 10 日内核销，资源包有效期 1 个月。",
+   "cat": "中国电信·限时活动",
+   "link": "https://www.teleai.com.cn/",
+   "link_source": "https://token-fbi.com/table/",
+   "link_vendor": "https://www.teleai.com.cn/",
+   "src_name": "Token FBI",
    "srcs": [
-    "aitkradar"
+    "tokfbi"
    ],
-   "deadline": "2026-12-14",
-   "kind": "deal",
-   "days_left": null,
-   "is_new": true,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-task-rewards/",
-   "title": "Qoder 新人任务：猫超卡+咖啡券+抽 iPhone",
-   "detail": "完成 Word/Excel 任务领 10 元猫超卡",
-   "cat": "组合权益",
-   "link": "https://docs.qoder.cn/events/task-rewards",
-   "link_source": "https://aitkradar.cn/deals/manual-qoder-task-rewards/",
-   "link_vendor": "https://docs.qoder.cn/events/task-rewards",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "2026-12-21",
-   "kind": "deal",
-   "days_left": null,
-   "is_new": true,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/",
-   "title": "智谱 AI：GLM-5.3-Flash 限时 2 倍用量（11-24~12-24）",
-   "detail": "套餐额度消耗减半，等于 2 倍用量",
-   "cat": "限时特价",
-   "link": "https://docs.bigmodel.cn/cn/coding-plan/overview",
-   "link_source": "https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/",
-   "link_vendor": "https://docs.bigmodel.cn/cn/coding-plan/overview",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "2026-12-24",
-   "kind": "deal",
-   "days_left": null,
-   "is_new": true,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-huawei-codearts-checkin/",
-   "title": "华为云码道 每日签到领积分（至 12-31）",
-   "detail": "签到 50/100/150 积分，每日可领",
-   "cat": "免费额度",
-   "link": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
-   "link_source": "https://aitkradar.cn/deals/manual-huawei-codearts-checkin/",
-   "link_vendor": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": null,
-   "is_new": true,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-chinatelecom-aistore-month/",
-   "title": "中国电信 AI STORE 星辰体验月（万亿 Token）",
-   "detail": "三款星辰模型共享万亿 Token 免费",
-   "cat": "免费额度",
-   "link": "https://aistore.sh.189.cn/",
-   "link_source": "https://aitkradar.cn/deals/manual-chinatelecom-aistore-month/",
-   "link_vendor": "https://aistore.sh.189.cn/",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "2026-12-31",
+   "deadline": "2026-12-15",
    "kind": "deal",
    "days_left": null,
    "is_new": true,
@@ -126,16 +54,17 @@
  ],
  "new_resources": [
   {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-stepfun-step5/",
-   "title": "阶跃星辰：阶跃 Step 5 正式上线（12-01，省 Token）",
-   "detail": "与 Preview 同价，单任务成本降 36%",
-   "cat": "限时特价",
-   "link": "https://platform.stepfun.com/docs/zh/guides/pricing/details",
-   "link_source": "https://aitkradar.cn/deals/manual-stepfun-step5/",
-   "link_vendor": "https://platform.stepfun.com/docs/zh/guides/pricing/details",
-   "src_name": "AI价格雷达",
+   "key": "tokfbi:qodercn",
+   "title": "Qoder CN 错峰 4 折",
+   "detail": "体验版注册送 300 Credits + 2 周 Pro 试用（每人一次）；每日 100 Credits 自 11-19 起仅向试用期与付费订阅用户开放，免费用户已停发；首购专业版月付 19.9 元（原价 59）含 2,000 Credits；DeepSeek-Flash、Qwen3.8-Flash、GLM-5.3-Flash 均 0.1× 倍率。",
+   "cat": "注册赠送",
+   "link": "https://t.aliyun.com/U/Ob4f6l",
+   "link_source": "https://token-fbi.com/table/",
+   "link_vendor": "https://t.aliyun.com/U/Ob4f6l",
+   "src_name": "Token FBI",
    "srcs": [
-    "aitkradar"
+    "tokentab",
+    "tokfbi"
    ],
    "deadline": "",
    "kind": "res",
@@ -144,126 +73,16 @@
    "notify": true
   },
   {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-cn-dec-29.9/",
-   "title": "Qoder CN 专业版首购 29.9 元（12-01 起）",
-   "detail": "首月 29.9 元（原 59 元）；高级版 Credits 翻倍",
-   "cat": "限时特价",
-   "link": "https://docs.qoder.cn/events/december-first-purchase",
-   "link_source": "https://aitkradar.cn/deals/manual-qoder-cn-dec-29.9/",
-   "link_vendor": "https://docs.qoder.cn/events/december-first-purchase",
-   "src_name": "AI价格雷达",
+   "key": "tokentab:autoclaw-xhs",
+   "title": "AutoClaw 小红书分享礼",
+   "detail": "1,000 积分 · 10M Token｜关注官方号发笔记并提交表单，审核通过 7 天有效",
+   "cat": "Agent/编程助手",
+   "link": "https://autoclaw.zhipuai.cn/blog/news/Follow-Autoclaw-Season1/",
+   "link_source": "https://www.tokentab.cn/deals.html",
+   "link_vendor": "https://autoclaw.zhipuai.cn/blog/news/Follow-Autoclaw-Season1/",
+   "src_name": "TokenTab 次元塔",
    "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "",
-   "kind": "res",
-   "days_left": null,
-   "is_new": true,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-step5-6off/",
-   "title": "Qoder Step 5 限时 6 折",
-   "detail": "Step 5 调用 6 折计费",
-   "cat": "限时特价",
-   "link": "https://docs.qoder.cn/events/step-5-discount",
-   "link_source": "https://aitkradar.cn/deals/manual-qoder-step5-6off/",
-   "link_vendor": "https://docs.qoder.cn/events/step-5-discount",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "",
-   "kind": "res",
-   "days_left": null,
-   "is_new": true,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-intl-year-end50/",
-   "title": "Qoder 国际站年末首购 5 折（Lite $4.9）",
-   "detail": "Lite $4.9、Pro $9.9 首月；Pro+ 赠额翻倍",
-   "cat": "限时特价",
-   "link": "https://docs.qoder.com/events/december-first-purchase",
-   "link_source": "https://aitkradar.cn/deals/manual-qoder-intl-year-end50/",
-   "link_vendor": "https://docs.qoder.com/events/december-first-purchase",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "",
-   "kind": "res",
-   "days_left": null,
-   "is_new": true,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qwenwork-ecom-free/",
-   "title": "阿里·千问办公：千问办公电商版 免费送 1 个月会员",
-   "detail": "原价 98 元个人标准版，含 2000 积分",
-   "cat": "试用",
-   "link": "https://help.aliyun.com/document_detail/3047912.html",
-   "link_source": "https://aitkradar.cn/deals/manual-qwenwork-ecom-free/",
-   "link_vendor": "https://help.aliyun.com/document_detail/3047912.html",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "",
-   "kind": "res",
-   "days_left": null,
-   "is_new": true,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-zhipu-codingplan-7day/",
-   "title": "智谱 AI：智谱 GLM Coding Plan 免费领 7 天",
-   "detail": "2000 积分，7 天有效，可用 GLM-5.4",
-   "cat": "试用",
-   "link": "https://bigmodel.cn/activity/trial-card/PU9MTWG0PM",
-   "link_source": "https://aitkradar.cn/deals/manual-zhipu-codingplan-7day/",
-   "link_vendor": "https://bigmodel.cn/activity/trial-card/PU9MTWG0PM",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar",
-    "freehub",
     "tokentab"
-   ],
-   "deadline": "",
-   "kind": "res",
-   "days_left": null,
-   "is_new": true,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-zcode-startplan-5day/",
-   "title": "智谱 AI：ZCode 新用户 5 天体验（每日 800 万 Token）",
-   "detail": "5 天体验，每日 800 万 Token",
-   "cat": "试用",
-   "link": "https://zcode.z.ai/cn/",
-   "link_source": "https://aitkradar.cn/deals/manual-zcode-startplan-5day/",
-   "link_vendor": "https://zcode.z.ai/cn/",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "",
-   "kind": "res",
-   "days_left": null,
-   "is_new": true,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-siliconflow-xing41-free/",
-   "title": "硅基流动 Xing4.1-Preview 免费调用",
-   "detail": "价目页标免费，注册即可调用",
-   "cat": "免费额度",
-   "link": "https://cloud.siliconflow.cn/models",
-   "link_source": "https://aitkradar.cn/deals/manual-siliconflow-xing41-free/",
-   "link_vendor": "https://cloud.siliconflow.cn/models",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
    ],
    "deadline": "",
    "kind": "res",
@@ -282,17 +101,17 @@
    "reason": "解析到 0 条，疑似页面结构变动"
   }
  ],
- "brief": "【AI 优惠雷达】12-03 02:04\n\n■ 新活动\n阿里·千问办公：千问办公 MiniMax M3.1 Flash 限免 7 天 ｜ https://www.qwenwork.cn/\n腾讯云：WorkBuddy DS V4.1 Flash 免费两周 ｜ https://www.workbuddy.cn/\nQoder 新人任务：猫超卡+咖啡券+抽 iPhone ｜ https://docs.qoder.cn/events/task-rewards\n智谱 AI：GLM-5.3-Flash 限时 2 倍用量（11-24~12-24） ｜ https://docs.bigmodel.cn/cn/coding-plan/overview\n华为云码道 每日签到领积分（至 12-31） ｜ https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html\n中国电信 AI STORE 星辰体验月（万亿 Token） ｜ https://aistore.sh.189.cn/\n\n■ 新增免费资源\n阶跃星辰：阶跃 Step 5 正式上线（12-01，省 Token） ｜ https://platform.stepfun.com/docs/zh/guides/pricing/details\nQoder CN 专业版首购 29.9 元（12-01 起） ｜ https://docs.qoder.cn/events/december-first-purchase\nQoder Step 5 限时 6 折 ｜ https://docs.qoder.cn/events/step-5-discount\nQoder 国际站年末首购 5 折（Lite $4.9） ｜ https://docs.qoder.com/events/december-first-purchase\n阿里·千问办公：千问办公电商版 免费送 1 个月会员 ｜ https://help.aliyun.com/document_detail/3047912.html\n智谱 AI：智谱 GLM Coding Plan 免费领 7 天 ｜ https://bigmodel.cn/activity/trial-card/PU9MTWG0PM\n智谱 AI：ZCode 新用户 5 天体验（每日 800 万 Token） ｜ https://zcode.z.ai/cn/\n硅基流动 Xing4.1-Preview 免费调用 ｜ https://cloud.siliconflow.cn/models\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整",
+ "brief": "【AI 优惠雷达】12-04 06:02\n\n■ 新活动\nQoder×Flova 无限创造计划（领200积分） ｜ https://docs.qoder.cn/events/flova-video-challenge\n天翼 AI 开放平台（星辰 Xing4.1-Preview） ｜ https://www.teleai.com.cn/\n\n■ 新增免费资源\nQoder CN 错峰 4 折 ｜ https://t.aliyun.com/U/Ob4f6l\nAutoClaw 小红书分享礼 ｜ https://autoclaw.zhipuai.cn/blog/news/Follow-Autoclaw-Season1/\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整",
  "brief_meta": {
-  "chars": 1154,
+  "chars": 333,
   "dropped": 0,
-  "items": 14,
+  "items": 4,
   "blocks": {
-   "新活动": 6,
-   "新增免费资源": 8
+   "新活动": 2,
+   "新增免费资源": 2
   },
   "limit": 1500
  },
  "should_push": true,
- "report_md": "# AI 优惠雷达 · 2026-12-03（02:04）\n\n### 新活动 6 条\n\n- 阿里·千问办公：千问办公 MiniMax M3.1 Flash 限免 7 天｜截止 2026-12-02\n  不扣积分，个人版与企业标准版可用\n  来源 https://aitkradar.cn/deals/manual-qwenwork-minimax-free/\n  官方 https://www.qwenwork.cn/\n\n- 腾讯云：WorkBuddy DS V4.1 Flash 免费两周｜截止 2026-12-14\n  12月1日至14日免费使用\n  来源 https://aitkradar.cn/deals/manual-workbuddy-ds41free/\n  官方 https://www.workbuddy.cn/\n\n- Qoder 新人任务：猫超卡+咖啡券+抽 iPhone｜截止 2026-12-21\n  完成 Word/Excel 任务领 10 元猫超卡\n  来源 https://aitkradar.cn/deals/manual-qoder-task-rewards/\n  官方 https://docs.qoder.cn/events/task-rewards\n\n- 智谱 AI：GLM-5.3-Flash 限时 2 倍用量（11-24~12-24）｜截止 2026-12-24\n  套餐额度消耗减半，等于 2 倍用量\n  来源 https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/\n  官方 https://docs.bigmodel.cn/cn/coding-plan/overview\n\n- 华为云码道 每日签到领积分（至 12-31）｜截止 2026-12-31\n  签到 50/100/150 积分，每日可领\n  来源 https://aitkradar.cn/deals/manual-huawei-codearts-checkin/\n  官方 https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html\n\n- 中国电信 AI STORE 星辰体验月（万亿 Token）｜截止 2026-12-31\n  三款星辰模型共享万亿 Token 免费\n  来源 https://aitkradar.cn/deals/manual-chinatelecom-aistore-month/\n  官方 https://aistore.sh.189.cn/\n\n### 新增免费资源 8 条\n\n- 阶跃星辰：阶跃 Step 5 正式上线（12-01，省 Token）〔限时特价〕\n  与 Preview 同价，单任务成本降 36%\n  来源 https://aitkradar.cn/deals/manual-stepfun-step5/\n  官方 https://platform.stepfun.com/docs/zh/guides/pricing/details\n\n- Qoder CN 专业版首购 29.9 元（12-01 起）〔限时特价〕\n  首月 29.9 元（原 59 元）；高级版 Credits 翻倍\n  来源 https://aitkradar.cn/deals/manual-qoder-cn-dec-29.9/\n  官方 https://docs.qoder.cn/events/december-first-purchase\n\n- Qoder Step 5 限时 6 折〔限时特价〕\n  Step 5 调用 6 折计费\n  来源 https://aitkradar.cn/deals/manual-qoder-step5-6off/\n  官方 https://docs.qoder.cn/events/step-5-discount\n\n- Qoder 国际站年末首购 5 折（Lite $4.9）〔限时特价〕\n  Lite $4.9、Pro $9.9 首月；Pro+ 赠额翻倍\n  来源 https://aitkradar.cn/deals/manual-qoder-intl-year-end50/\n  官方 https://docs.qoder.com/events/december-first-purchase\n\n- 阿里·千问办公：千问办公电商版 免费送 1 个月会员〔试用〕\n  原价 98 元个人标准版，含 2000 积分\n  来源 https://aitkradar.cn/deals/manual-qwenwork-ecom-free/\n  官方 https://help.aliyun.com/document_detail/3047912.html\n\n- 智谱 AI：智谱 GLM Coding Plan 免费领 7 天〔试用〕\n  2000 积分，7 天有效，可用 GLM-5.4\n  来源 https://aitkradar.cn/deals/manual-zhipu-codingplan-7day/\n  官方 https://bigmodel.cn/activity/trial-card/PU9MTWG0PM\n\n- 智谱 AI：ZCode 新用户 5 天体验（每日 800 万 Token）〔试用〕\n  5 天体验，每日 800 万 Token\n  来源 https://aitkradar.cn/deals/manual-zcode-startplan-5day/\n  官方 https://zcode.z.ai/cn/\n\n- 硅基流动 Xing4.1-Preview 免费调用〔免费额度〕\n  价目页标免费，注册即可调用\n  来源 https://aitkradar.cn/deals/manual-siliconflow-xing41-free/\n  官方 https://cloud.siliconflow.cn/models\n\n### 来源异常\n\n- DevTk.AI：解析到 0 条，疑似页面结构变动\n\n"
+ "report_md": "# AI 优惠雷达 · 2026-12-04（06:02）\n\n### 新活动 2 条\n\n- Qoder×Flova 无限创造计划（领200积分）｜截止 2026-12-22\n  领 200 Flova 积分；视频赛奖金池 5 万起\n  来源 https://aitkradar.cn/deals/manual-qoder-flova-challenge/\n  官方 https://docs.qoder.cn/events/flova-video-challenge\n\n- 天翼 AI 开放平台（星辰 Xing4.1-Preview）｜截止 2026-12-15\n  10 亿 Tokens 资源包券 0 元核销（原价 999 元），仅限 Xing4.1-Preview；领券后须 10 日内核销，资源包有效期 1 个月。\n  来源 https://token-fbi.com/table/\n  官方 https://www.teleai.com.cn/\n\n### 新增免费资源 2 条\n\n- Qoder CN 首购特价〔Agent/编程助手〕\n  专业版首月 29.9 元｜加赠 6,000 只抵 Qwen，30 天有效；高级版 ¥169\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://docs.qoder.cn/events/december-first-purchase\n\n- AutoClaw 小红书分享礼〔Agent/编程助手〕\n  1,000 积分 · 10M Token｜关注官方号发笔记并提交表单，审核通过 7 天有效\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://autoclaw.zhipuai.cn/blog/news/Follow-Autoclaw-Season1/\n\n### 来源异常\n\n- DevTk.AI：解析到 0 条，疑似页面结构变动\n\n"
 }

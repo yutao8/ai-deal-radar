@@ -1,16 +1,16 @@
 {
  "stage": 3,
  "title": "文案：手机可读纯文本，推送端直接发送",
- "generated_at": "2026-12-03T02:04:51+08:00",
+ "generated_at": "2026-12-04T06:02:05+08:00",
  "meta": {
-  "chars": 1154,
+  "chars": 333,
   "dropped": 0,
-  "items": 14,
+  "items": 4,
   "blocks": {
-   "新活动": 6,
-   "新增免费资源": 8
+   "新活动": 2,
+   "新增免费资源": 2
   },
   "limit": 1500
  },
- "brief": "【AI 优惠雷达】12-03 02:04\n\n■ 新活动\n阿里·千问办公：千问办公 MiniMax M3.1 Flash 限免 7 天 ｜ https://www.qwenwork.cn/\n腾讯云：WorkBuddy DS V4.1 Flash 免费两周 ｜ https://www.workbuddy.cn/\nQoder 新人任务：猫超卡+咖啡券+抽 iPhone ｜ https://docs.qoder.cn/events/task-rewards\n智谱 AI：GLM-5.3-Flash 限时 2 倍用量（11-24~12-24） ｜ https://docs.bigmodel.cn/cn/coding-plan/overview\n华为云码道 每日签到领积分（至 12-31） ｜ https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html\n中国电信 AI STORE 星辰体验月（万亿 Token） ｜ https://aistore.sh.189.cn/\n\n■ 新增免费资源\n阶跃星辰：阶跃 Step 5 正式上线（12-01，省 Token） ｜ https://platform.stepfun.com/docs/zh/guides/pricing/details\nQoder CN 专业版首购 29.9 元（12-01 起） ｜ https://docs.qoder.cn/events/december-first-purchase\nQoder Step 5 限时 6 折 ｜ https://docs.qoder.cn/events/step-5-discount\nQoder 国际站年末首购 5 折（Lite $4.9） ｜ https://docs.qoder.com/events/december-first-purchase\n阿里·千问办公：千问办公电商版 免费送 1 个月会员 ｜ https://help.aliyun.com/document_detail/3047912.html\n智谱 AI：智谱 GLM Coding Plan 免费领 7 天 ｜ https://bigmodel.cn/activity/trial-card/PU9MTWG0PM\n智谱 AI：ZCode 新用户 5 天体验（每日 800 万 Token） ｜ https://zcode.z.ai/cn/\n硅基流动 Xing4.1-Preview 免费调用 ｜ https://cloud.siliconflow.cn/models\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
+ "brief": "【AI 优惠雷达】12-04 06:02\n\n■ 新活动\nQoder×Flova 无限创造计划（领200积分） ｜ https://docs.qoder.cn/events/flova-video-challenge\n天翼 AI 开放平台（星辰 Xing4.1-Preview） ｜ https://www.teleai.com.cn/\n\n■ 新增免费资源\nQoder CN 错峰 4 折 ｜ https://t.aliyun.com/U/Ob4f6l\nAutoClaw 小红书分享礼 ｜ https://autoclaw.zhipuai.cn/blog/news/Follow-Autoclaw-Season1/\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
 }
