@@ -1,28 +1,43 @@
-# AI 优惠雷达 · 2026-12-04（06:02）
+# AI 优惠雷达 · 2026-12-04（19:28）
 
-### 新活动 2 条
+### 新活动 4 条
 
-- Qoder×Flova 无限创造计划（领200积分）｜截止 2026-12-22
-  领 200 Flova 积分；视频赛奖金池 5 万起
-  来源 https://aitkradar.cn/deals/manual-qoder-flova-challenge/
-  官方 https://docs.qoder.cn/events/flova-video-challenge
+- TRAE 内置 MiniMax-M4 新用户限免 3 天｜截止 2026-12-06
+  新注册用户免费体验，至 12-06 23:59
+  来源 https://aitkradar.cn/deals/manual-trae-minimax-m4-trial/
+  官方 https://www.trae.cn/
 
-- 天翼 AI 开放平台（星辰 Xing4.1-Preview）｜截止 2026-12-15
-  10 亿 Tokens 资源包券 0 元核销（原价 999 元），仅限 Xing4.1-Preview；领券后须 10 日内核销，资源包有效期 1 个月。
-  来源 https://token-fbi.com/table/
-  官方 https://www.teleai.com.cn/
+- TRAE Kuka-T 匿名模型限时免费两周｜截止 2026-12-17
+  每日限额内 0 积分，不占套餐额度
+  来源 https://aitkradar.cn/deals/manual-trae-kuka-t-free/
+  官方 https://docs.trae.cn/
 
-### 新增免费资源 2 条
+- Qoder（阿里）：QBot 限时免费（1000 QBot Credits）｜截止 2026-12-17
+  限时送 1000 QBot 专属 Credits
+  来源 https://aitkradar.cn/deals/manual-qoder-qbot-free/
+  官方 https://docs.qoder.cn/events/qbot
 
-- Qoder CN 首购特价〔Agent/编程助手〕
-  专业版首月 29.9 元｜加赠 6,000 只抵 Qwen，30 天有效；高级版 ¥169
-  来源 https://www.tokentab.cn/deals.html
-  官方 https://docs.qoder.cn/events/december-first-purchase
+- 阿里·千问办公：千问办公 个人版首购首月 29.9 元｜截止 2026-12-31
+  标准版首月 29.9、高级版首月 69.9
+  来源 https://aitkradar.cn/deals/manual-qwenwork-first-month-299/
+  官方 https://help.aliyun.com/document_detail/3047912.html
 
-- AutoClaw 小红书分享礼〔Agent/编程助手〕
-  1,000 积分 · 10M Token｜关注官方号发笔记并提交表单，审核通过 7 天有效
-  来源 https://www.tokentab.cn/deals.html
-  官方 https://autoclaw.zhipuai.cn/blog/news/Follow-Autoclaw-Season1/
+### 新增免费资源 3 条
+
+- MiniMax Code 闲时额度翻倍（23:00–09:00）〔限时特价〕
+  闲时按 0.5 倍消耗，额度等效翻倍
+  来源 https://aitkradar.cn/deals/manual-minimax-code-night-double/
+  官方 https://platform.minimax.cn/docs/m-plan/off-peak-offer
+
+- Qoder MiniMax M4 限时 8 折（双站）〔限时特价〕
+  计费系数 0.2× 降至 0.16×
+  来源 https://aitkradar.cn/deals/manual-qoder-minimax-m4-8off/
+  官方 https://docs.qoder.cn/events/minimax-m4-discount
+
+- 腾讯云：WorkBuddy DS V4.1 Flash 非高峰 5 折〔限时特价〕
+  非高峰积分 5 折（0.11x 倍率）
+  来源 https://aitkradar.cn/deals/manual-workbuddy-ds-offpeak/
+  官方 https://www.workbuddy.cn/
 
 ### 来源异常
 

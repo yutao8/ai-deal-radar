@@ -1,51 +1,87 @@
 {
  "schema": 2,
  "source": "docs/deals.xml",
- "generated_at": "2026-12-04T06:02:05+08:00",
+ "generated_at": "2026-12-04T19:28:38+08:00",
  "generated_date": "2026-12-04",
  "near_days": 3,
  "has_changes": true,
  "counts": {
-  "total": 256,
-  "new": 4,
-  "new_deals": 2,
-  "new_resources": 2,
-  "expiring": 0,
-  "expiring_new": 0,
+  "total": 264,
+  "new": 7,
+  "new_deals": 4,
+  "new_resources": 3,
+  "expiring": 1,
+  "expiring_new": 1,
   "failed_sources": 1
  },
  "new_deals": [
   {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-flova-challenge/",
-   "title": "Qoder×Flova 无限创造计划（领200积分）",
-   "detail": "领 200 Flova 积分；视频赛奖金池 5 万起",
-   "cat": "免费额度",
-   "link": "https://docs.qoder.cn/events/flova-video-challenge",
-   "link_source": "https://aitkradar.cn/deals/manual-qoder-flova-challenge/",
-   "link_vendor": "https://docs.qoder.cn/events/flova-video-challenge",
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-trae-minimax-m4-trial/",
+   "title": "TRAE 内置 MiniMax-M4 新用户限免 3 天",
+   "detail": "新注册用户免费体验，至 12-06 23:59",
+   "cat": "试用",
+   "link": "https://www.trae.cn/",
+   "link_source": "https://aitkradar.cn/deals/manual-trae-minimax-m4-trial/",
+   "link_vendor": "https://www.trae.cn/",
    "src_name": "AI价格雷达",
    "srcs": [
     "aitkradar"
    ],
-   "deadline": "2026-12-22",
+   "deadline": "2026-12-06",
+   "kind": "deal",
+   "days_left": 2,
+   "is_new": true,
+   "notify": true
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-trae-kuka-t-free/",
+   "title": "TRAE Kuka-T 匿名模型限时免费两周",
+   "detail": "每日限额内 0 积分，不占套餐额度",
+   "cat": "免费额度",
+   "link": "https://docs.trae.cn/",
+   "link_source": "https://aitkradar.cn/deals/manual-trae-kuka-t-free/",
+   "link_vendor": "https://docs.trae.cn/",
+   "src_name": "AI价格雷达",
+   "srcs": [
+    "aitkradar"
+   ],
+   "deadline": "2026-12-17",
    "kind": "deal",
    "days_left": null,
    "is_new": true,
    "notify": true
   },
   {
-   "key": "tokfbi:天翼ai开放平台（星辰xing4.1preview）",
-   "title": "天翼 AI 开放平台（星辰 Xing4.1-Preview）",
-   "detail": "10 亿 Tokens 资源包券 0 元核销（原价 999 元），仅限 Xing4.1-Preview；领券后须 10 日内核销，资源包有效期 1 个月。",
-   "cat": "中国电信·限时活动",
-   "link": "https://www.teleai.com.cn/",
-   "link_source": "https://token-fbi.com/table/",
-   "link_vendor": "https://www.teleai.com.cn/",
-   "src_name": "Token FBI",
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-qbot-free/",
+   "title": "Qoder（阿里）：QBot 限时免费（1000 QBot Credits）",
+   "detail": "限时送 1000 QBot 专属 Credits",
+   "cat": "免费额度",
+   "link": "https://docs.qoder.cn/events/qbot",
+   "link_source": "https://aitkradar.cn/deals/manual-qoder-qbot-free/",
+   "link_vendor": "https://docs.qoder.cn/events/qbot",
+   "src_name": "AI价格雷达",
    "srcs": [
-    "tokfbi"
+    "aitkradar"
    ],
-   "deadline": "2026-12-15",
+   "deadline": "2026-12-17",
+   "kind": "deal",
+   "days_left": null,
+   "is_new": true,
+   "notify": true
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-qwenwork-first-month-299/",
+   "title": "阿里·千问办公：千问办公 个人版首购首月 29.9 元",
+   "detail": "标准版首月 29.9、高级版首月 69.9",
+   "cat": "限时特价",
+   "link": "https://help.aliyun.com/document_detail/3047912.html",
+   "link_source": "https://aitkradar.cn/deals/manual-qwenwork-first-month-299/",
+   "link_vendor": "https://help.aliyun.com/document_detail/3047912.html",
+   "src_name": "AI价格雷达",
+   "srcs": [
+    "aitkradar"
+   ],
+   "deadline": "2026-12-31",
    "kind": "deal",
    "days_left": null,
    "is_new": true,
@@ -54,17 +90,16 @@
  ],
  "new_resources": [
   {
-   "key": "tokfbi:qodercn",
-   "title": "Qoder CN 错峰 4 折",
-   "detail": "体验版注册送 300 Credits + 2 周 Pro 试用（每人一次）；每日 100 Credits 自 11-19 起仅向试用期与付费订阅用户开放，免费用户已停发；首购专业版月付 19.9 元（原价 59）含 2,000 Credits；DeepSeek-Flash、Qwen3.8-Flash、GLM-5.3-Flash 均 0.1× 倍率。",
-   "cat": "注册赠送",
-   "link": "https://t.aliyun.com/U/Ob4f6l",
-   "link_source": "https://token-fbi.com/table/",
-   "link_vendor": "https://t.aliyun.com/U/Ob4f6l",
-   "src_name": "Token FBI",
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-minimax-code-night-double/",
+   "title": "MiniMax Code 闲时额度翻倍（23:00–09:00）",
+   "detail": "闲时按 0.5 倍消耗，额度等效翻倍",
+   "cat": "限时特价",
+   "link": "https://platform.minimax.cn/docs/m-plan/off-peak-offer",
+   "link_source": "https://aitkradar.cn/deals/manual-minimax-code-night-double/",
+   "link_vendor": "https://platform.minimax.cn/docs/m-plan/off-peak-offer",
+   "src_name": "AI价格雷达",
    "srcs": [
-    "tokentab",
-    "tokfbi"
+    "aitkradar"
    ],
    "deadline": "",
    "kind": "res",
@@ -73,16 +108,34 @@
    "notify": true
   },
   {
-   "key": "tokentab:autoclaw-xhs",
-   "title": "AutoClaw 小红书分享礼",
-   "detail": "1,000 积分 · 10M Token｜关注官方号发笔记并提交表单，审核通过 7 天有效",
-   "cat": "Agent/编程助手",
-   "link": "https://autoclaw.zhipuai.cn/blog/news/Follow-Autoclaw-Season1/",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://autoclaw.zhipuai.cn/blog/news/Follow-Autoclaw-Season1/",
-   "src_name": "TokenTab 次元塔",
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-minimax-m4-8off/",
+   "title": "Qoder MiniMax M4 限时 8 折（双站）",
+   "detail": "计费系数 0.2× 降至 0.16×",
+   "cat": "限时特价",
+   "link": "https://docs.qoder.cn/events/minimax-m4-discount",
+   "link_source": "https://aitkradar.cn/deals/manual-qoder-minimax-m4-8off/",
+   "link_vendor": "https://docs.qoder.cn/events/minimax-m4-discount",
+   "src_name": "AI价格雷达",
    "srcs": [
-    "tokentab"
+    "aitkradar"
+   ],
+   "deadline": "",
+   "kind": "res",
+   "days_left": null,
+   "is_new": true,
+   "notify": true
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-ds-offpeak/",
+   "title": "腾讯云：WorkBuddy DS V4.1 Flash 非高峰 5 折",
+   "detail": "非高峰积分 5 折（0.11x 倍率）",
+   "cat": "限时特价",
+   "link": "https://www.workbuddy.cn/",
+   "link_source": "https://aitkradar.cn/deals/manual-workbuddy-ds-offpeak/",
+   "link_vendor": "https://www.workbuddy.cn/",
+   "src_name": "AI价格雷达",
+   "srcs": [
+    "aitkradar"
    ],
    "deadline": "",
    "kind": "res",
@@ -91,8 +144,46 @@
    "notify": true
   }
  ],
- "expiring": [],
- "expiring_new": [],
+ "expiring": [
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-trae-minimax-m4-trial/",
+   "title": "TRAE 内置 MiniMax-M4 新用户限免 3 天",
+   "detail": "新注册用户免费体验，至 12-06 23:59",
+   "cat": "试用",
+   "link": "https://www.trae.cn/",
+   "link_source": "https://aitkradar.cn/deals/manual-trae-minimax-m4-trial/",
+   "link_vendor": "https://www.trae.cn/",
+   "src_name": "AI价格雷达",
+   "srcs": [
+    "aitkradar"
+   ],
+   "deadline": "2026-12-06",
+   "kind": "deal",
+   "days_left": 2,
+   "is_new": true,
+   "notify": true
+  }
+ ],
+ "expiring_new": [
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-trae-minimax-m4-trial/",
+   "title": "TRAE 内置 MiniMax-M4 新用户限免 3 天",
+   "detail": "新注册用户免费体验，至 12-06 23:59",
+   "cat": "试用",
+   "link": "https://www.trae.cn/",
+   "link_source": "https://aitkradar.cn/deals/manual-trae-minimax-m4-trial/",
+   "link_vendor": "https://www.trae.cn/",
+   "src_name": "AI价格雷达",
+   "srcs": [
+    "aitkradar"
+   ],
+   "deadline": "2026-12-06",
+   "kind": "deal",
+   "days_left": 2,
+   "is_new": true,
+   "notify": true
+  }
+ ],
  "events": [],
  "failed_sources": [
   {
@@ -101,17 +192,17 @@
    "reason": "解析到 0 条，疑似页面结构变动"
   }
  ],
- "brief": "【AI 优惠雷达】12-04 06:02\n\n■ 新活动\nQoder×Flova 无限创造计划（领200积分） ｜ https://docs.qoder.cn/events/flova-video-challenge\n天翼 AI 开放平台（星辰 Xing4.1-Preview） ｜ https://www.teleai.com.cn/\n\n■ 新增免费资源\nQoder CN 错峰 4 折 ｜ https://t.aliyun.com/U/Ob4f6l\nAutoClaw 小红书分享礼 ｜ https://autoclaw.zhipuai.cn/blog/news/Follow-Autoclaw-Season1/\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整",
+ "brief": "【AI 优惠雷达】12-04 19:28\n\n■ 新活动\nTRAE Kuka-T 匿名模型限时免费两周 ｜ https://docs.trae.cn/\nQoder（阿里）：QBot 限时免费（1000 QBot Credits） ｜ https://docs.qoder.cn/events/qbot\n阿里·千问办公：千问办公 个人版首购首月 29.9 元 ｜ https://help.aliyun.com/document_detail/3047912.html\nTRAE 内置 MiniMax-M4 新用户限免 3 天 ｜ 剩 2 天 ｜ https://www.trae.cn/\n\n■ 新增免费资源\nMiniMax Code 闲时额度翻倍（23:00–09:00） ｜ https://platform.minimax.cn/docs/m-plan/off-peak-offer\nQoder MiniMax M4 限时 8 折（双站） ｜ https://docs.qoder.cn/events/minimax-m4-discount\n腾讯云：WorkBuddy DS V4.1 Flash 非高峰 5 折 ｜ https://www.workbuddy.cn/\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整",
  "brief_meta": {
-  "chars": 333,
+  "chars": 562,
   "dropped": 0,
-  "items": 4,
+  "items": 7,
   "blocks": {
-   "新活动": 2,
-   "新增免费资源": 2
+   "新活动": 4,
+   "新增免费资源": 3
   },
   "limit": 1500
  },
  "should_push": true,
- "report_md": "# AI 优惠雷达 · 2026-12-04（06:02）\n\n### 新活动 2 条\n\n- Qoder×Flova 无限创造计划（领200积分）｜截止 2026-12-22\n  领 200 Flova 积分；视频赛奖金池 5 万起\n  来源 https://aitkradar.cn/deals/manual-qoder-flova-challenge/\n  官方 https://docs.qoder.cn/events/flova-video-challenge\n\n- 天翼 AI 开放平台（星辰 Xing4.1-Preview）｜截止 2026-12-15\n  10 亿 Tokens 资源包券 0 元核销（原价 999 元），仅限 Xing4.1-Preview；领券后须 10 日内核销，资源包有效期 1 个月。\n  来源 https://token-fbi.com/table/\n  官方 https://www.teleai.com.cn/\n\n### 新增免费资源 2 条\n\n- Qoder CN 首购特价〔Agent/编程助手〕\n  专业版首月 29.9 元｜加赠 6,000 只抵 Qwen，30 天有效；高级版 ¥169\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://docs.qoder.cn/events/december-first-purchase\n\n- AutoClaw 小红书分享礼〔Agent/编程助手〕\n  1,000 积分 · 10M Token｜关注官方号发笔记并提交表单，审核通过 7 天有效\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://autoclaw.zhipuai.cn/blog/news/Follow-Autoclaw-Season1/\n\n### 来源异常\n\n- DevTk.AI：解析到 0 条，疑似页面结构变动\n\n"
+ "report_md": "# AI 优惠雷达 · 2026-12-04（19:28）\n\n### 新活动 4 条\n\n- TRAE 内置 MiniMax-M4 新用户限免 3 天｜截止 2026-12-06\n  新注册用户免费体验，至 12-06 23:59\n  来源 https://aitkradar.cn/deals/manual-trae-minimax-m4-trial/\n  官方 https://www.trae.cn/\n\n- TRAE Kuka-T 匿名模型限时免费两周｜截止 2026-12-17\n  每日限额内 0 积分，不占套餐额度\n  来源 https://aitkradar.cn/deals/manual-trae-kuka-t-free/\n  官方 https://docs.trae.cn/\n\n- Qoder（阿里）：QBot 限时免费（1000 QBot Credits）｜截止 2026-12-17\n  限时送 1000 QBot 专属 Credits\n  来源 https://aitkradar.cn/deals/manual-qoder-qbot-free/\n  官方 https://docs.qoder.cn/events/qbot\n\n- 阿里·千问办公：千问办公 个人版首购首月 29.9 元｜截止 2026-12-31\n  标准版首月 29.9、高级版首月 69.9\n  来源 https://aitkradar.cn/deals/manual-qwenwork-first-month-299/\n  官方 https://help.aliyun.com/document_detail/3047912.html\n\n### 新增免费资源 3 条\n\n- MiniMax Code 闲时额度翻倍（23:00–09:00）〔限时特价〕\n  闲时按 0.5 倍消耗，额度等效翻倍\n  来源 https://aitkradar.cn/deals/manual-minimax-code-night-double/\n  官方 https://platform.minimax.cn/docs/m-plan/off-peak-offer\n\n- Qoder MiniMax M4 限时 8 折（双站）〔限时特价〕\n  计费系数 0.2× 降至 0.16×\n  来源 https://aitkradar.cn/deals/manual-qoder-minimax-m4-8off/\n  官方 https://docs.qoder.cn/events/minimax-m4-discount\n\n- 腾讯云：WorkBuddy DS V4.1 Flash 非高峰 5 折〔限时特价〕\n  非高峰积分 5 折（0.11x 倍率）\n  来源 https://aitkradar.cn/deals/manual-workbuddy-ds-offpeak/\n  官方 https://www.workbuddy.cn/\n\n### 来源异常\n\n- DevTk.AI：解析到 0 条，疑似页面结构变动\n\n"
 }

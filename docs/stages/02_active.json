@@ -1,18 +1,40 @@
 {
  "stage": 2,
  "title": "筛选去重：剔除非当前有效条目，跨站同活动合并为一条",
- "generated_at": "2026-12-04T06:02:05+08:00",
- "count": 256,
+ "generated_at": "2026-12-04T19:28:38+08:00",
+ "count": 264,
  "split": {
-  "deal": 24,
-  "res": 232
+  "deal": 29,
+  "res": 235
  },
  "items": [
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-trae-minimax-m4-trial/",
+   "src": "aitkradar",
+   "kind": "deal",
+   "title": "TRAE 内置 MiniMax-M4 新用户限免 3 天",
+   "cat": "试用",
+   "detail": "新注册用户免费体验，至 12-06 23:59",
+   "deadline": "2026-12-06",
+   "basis": "https://www.trae.cn/",
+   "link_source": "https://aitkradar.cn/deals/manual-trae-minimax-m4-trial/",
+   "link_vendor": "https://www.trae.cn/",
+   "days_left": 2,
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-trae-minimax-m4-trial/"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "AI价格雷达"
+  },
   {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-ds41free/",
    "src": "aitkradar",
    "kind": "deal",
-   "title": "腾讯云：WorkBuddy DS V4.1 Flash 免费两周",
+   "title": "腾讯云：WorkBuddy 国际版 DS V4.1 Flash 免费两周",
    "cat": "免费额度",
    "detail": "12月1日至14日免费使用",
    "deadline": "2026-12-14",
@@ -27,6 +49,50 @@
    ],
    "is_new": false,
    "notify": false,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-trae-kuka-t-free/",
+   "src": "aitkradar",
+   "kind": "deal",
+   "title": "TRAE Kuka-T 匿名模型限时免费两周",
+   "cat": "免费额度",
+   "detail": "每日限额内 0 积分，不占套餐额度",
+   "deadline": "2026-12-17",
+   "basis": "https://docs.trae.cn/",
+   "link_source": "https://aitkradar.cn/deals/manual-trae-kuka-t-free/",
+   "link_vendor": "https://docs.trae.cn/",
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-trae-kuka-t-free/"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-qbot-free/",
+   "src": "aitkradar",
+   "kind": "deal",
+   "title": "Qoder（阿里）：QBot 限时免费（1000 QBot Credits）",
+   "cat": "免费额度",
+   "detail": "限时送 1000 QBot 专属 Credits",
+   "deadline": "2026-12-17",
+   "basis": "https://docs.qoder.cn/events/qbot",
+   "link_source": "https://aitkradar.cn/deals/manual-qoder-qbot-free/",
+   "link_vendor": "https://docs.qoder.cn/events/qbot",
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-qoder-qbot-free/"
+   ],
+   "is_new": true,
+   "notify": true,
    "src_name": "AI价格雷达",
    "days_left": null
   },
@@ -69,8 +135,8 @@
    "keys": [
     "aitkradar:https://aitkradar.cn/deals/manual-qoder-flova-challenge/"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "AI价格雷达",
    "days_left": null
   },
@@ -78,7 +144,7 @@
    "key": "aitkradar:https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/",
    "src": "aitkradar",
    "kind": "deal",
-   "title": "智谱 AI：GLM-5.3-Flash 限时 2 倍用量（11-24~12-24）",
+   "title": "智谱：GLM-5.3-Flash 限时 2 倍用量（11-24~12-24）",
    "cat": "限时特价",
    "detail": "套餐额度消耗减半，等于 2 倍用量",
    "deadline": "2026-12-24",
@@ -119,6 +185,28 @@
    "days_left": null
   },
   {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-qianfan-ent-idle-2fold/",
+   "src": "aitkradar",
+   "kind": "deal",
+   "title": "百度千帆：千帆企业版 Token Plan 指定模型闲时 2 折",
+   "cat": "限时特价",
+   "detail": "指定模型闲时（22:00-次日8:00）调用低至 2 折",
+   "deadline": "2026-12-31",
+   "basis": "https://cloud.baidu.com/product/qianfan_home/token-plan-activity.html",
+   "link_source": "https://aitkradar.cn/deals/manual-qianfan-ent-idle-2fold/",
+   "link_vendor": "https://cloud.baidu.com/product/qianfan_home/token-plan-activity.html",
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-qianfan-ent-idle-2fold/"
+   ],
+   "is_new": false,
+   "notify": false,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
+  {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-huawei-codearts-checkin/",
    "src": "aitkradar",
    "kind": "deal",
@@ -146,7 +234,7 @@
    "kind": "deal",
    "title": "中国电信 AI STORE 星辰体验月（万亿 Token）",
    "cat": "免费额度",
-   "detail": "三款星辰模型共享万亿 Token 免费",
+   "detail": "星辰系列模型共享万亿 Token 免费",
    "deadline": "2026-12-31",
    "basis": "https://aistore.sh.189.cn/",
    "link_source": "https://aitkradar.cn/deals/manual-chinatelecom-aistore-month/",
@@ -159,6 +247,28 @@
    ],
    "is_new": false,
    "notify": false,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-qwenwork-first-month-299/",
+   "src": "aitkradar",
+   "kind": "deal",
+   "title": "阿里·千问办公：千问办公 个人版首购首月 29.9 元",
+   "cat": "限时特价",
+   "detail": "标准版首月 29.9、高级版首月 69.9",
+   "deadline": "2026-12-31",
+   "basis": "https://help.aliyun.com/document_detail/3047912.html",
+   "link_source": "https://aitkradar.cn/deals/manual-qwenwork-first-month-299/",
+   "link_vendor": "https://help.aliyun.com/document_detail/3047912.html",
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-qwenwork-first-month-299/"
+   ],
+   "is_new": true,
+   "notify": true,
    "src_name": "AI价格雷达",
    "days_left": null
   },
@@ -322,7 +432,7 @@
    "key": "aitkradar:https://aitkradar.cn/deals/deal-volc-ark-97b5c1e5/",
    "src": "aitkradar",
    "kind": "res",
-   "title": "火山引擎（字节）：火山方舟 DeepSeek-V4.1-Flash 月包 5 折抵扣",
+   "title": "火山引擎：火山方舟 DeepSeek-V4.1-Flash 月包 5 折抵扣",
    "cat": "组合权益",
    "detail": "新客5折，约6000万Tokens，限购1次",
    "deadline": "",
@@ -547,6 +657,28 @@
    "days_left": null
   },
   {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-hy4preview/",
+   "src": "aitkradar",
+   "kind": "res",
+   "title": "WorkBuddy Hy4 flash 限时免费（0.00x）",
+   "cat": "免费额度",
+   "detail": "模型选择器显示限时免费，0 倍率",
+   "deadline": "",
+   "basis": "https://www.workbuddy.cn/pricing/",
+   "link_source": "https://aitkradar.cn/deals/manual-workbuddy-hy4preview/",
+   "link_vendor": "https://www.workbuddy.cn/pricing/",
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-hy4preview/"
+   ],
+   "is_new": false,
+   "notify": false,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
+  {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-minimax-code-checkin/",
    "src": "aitkradar",
    "kind": "res",
@@ -723,21 +855,22 @@
    "days_left": null
   },
   {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-aliyun-tokenplan-night/",
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-aliyun-tokenplan-personal/",
    "src": "aitkradar",
    "kind": "res",
    "title": "阿里云百炼：百炼Token Plan夜间错峰优惠",
    "cat": "限时特价",
-   "detail": "夜间22:00至次日08:00，千问3.8享4折、DeepSeek享5折",
+   "detail": "四档 39/79/139/312 元/月",
    "deadline": "",
    "basis": "https://www.aliyun.com/activity/hub/qianwenai1111",
-   "link_source": "https://aitkradar.cn/deals/manual-aliyun-tokenplan-night/",
+   "link_source": "https://aitkradar.cn/deals/manual-aliyun-tokenplan-personal/",
    "link_vendor": "https://www.aliyun.com/activity/hub/qianwenai1111",
    "srcs": [
     "aitkradar",
     "tokentab"
    ],
    "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-aliyun-tokenplan-personal/",
     "aitkradar:https://aitkradar.cn/deals/manual-aliyun-tokenplan-night/",
     "tokentab:bailian-tp"
    ],
@@ -1011,28 +1144,6 @@
    "days_left": null
   },
   {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-intl-newbogo/",
-   "src": "aitkradar",
-   "kind": "res",
-   "title": "Qoder 国际站订阅加赠 Credits（10-21 起新活动）",
-   "cat": "免费额度",
-   "detail": "首购/续费/升级个人订阅加赠，最高 6,000 Credits",
-   "deadline": "",
-   "basis": "https://docs.qoder.com/zh/events/newbogo",
-   "link_source": "https://aitkradar.cn/deals/manual-qoder-intl-newbogo/",
-   "link_vendor": "https://docs.qoder.com/zh/events/newbogo",
-   "srcs": [
-    "aitkradar"
-   ],
-   "keys": [
-    "aitkradar:https://aitkradar.cn/deals/manual-qoder-intl-newbogo/"
-   ],
-   "is_new": false,
-   "notify": false,
-   "src_name": "AI价格雷达",
-   "days_left": null
-  },
-  {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-trae-pro-first-month/",
    "src": "aitkradar",
    "kind": "res",
@@ -1124,9 +1235,9 @@
    "key": "aitkradar:https://aitkradar.cn/deals/manual-sensenova-xhx-9000-credits/",
    "src": "aitkradar",
    "kind": "res",
-   "title": "商汤小浣熊三端登录领 9000 积分（每日再领 300）",
+   "title": "商汤小浣熊 新人+登录 合计 6000 积分",
    "cat": "赠送额度",
-   "detail": "三端登录合计 9000 积分（每日再领 300）",
+   "detail": "新人注册礼包 3000 + 桌面端登录奖励 3000",
    "deadline": "",
    "basis": "https://office.xiaohuanxiong.com/",
    "link_source": "https://aitkradar.cn/deals/manual-sensenova-xhx-9000-credits/",
@@ -1368,9 +1479,9 @@
    "key": "aitkradar:https://aitkradar.cn/deals/manual-zhipu-codingplan-7day/",
    "src": "aitkradar",
    "kind": "res",
-   "title": "智谱 AI：智谱 GLM Coding Plan 免费领 7 天",
+   "title": "智谱 GLM Coding Plan 免费领 7 天",
    "cat": "试用",
-   "detail": "2000 积分，7 天有效，可用 GLM-5.4",
+   "detail": "2000 积分，7 天有效",
    "deadline": "",
    "basis": "https://bigmodel.cn/activity/trial-card/PU9MTWG0PM",
    "link_source": "https://aitkradar.cn/deals/manual-zhipu-codingplan-7day/",
@@ -1394,9 +1505,9 @@
    "key": "aitkradar:https://aitkradar.cn/deals/manual-zcode-startplan-5day/",
    "src": "aitkradar",
    "kind": "res",
-   "title": "智谱 AI：ZCode 新用户 5 天体验（每日 800 万 Token）",
+   "title": "智谱：ZCode 新用户 5 天体验（每日 800 万 Token）",
    "cat": "试用",
-   "detail": "5 天体验，每日 800 万 Token",
+   "detail": "每日 800 万：5.4 三百万 + Flash 五百万",
    "deadline": "",
    "basis": "https://zcode.z.ai/cn/",
    "link_source": "https://aitkradar.cn/deals/manual-zcode-startplan-5day/",
@@ -1416,9 +1527,9 @@
    "key": "aitkradar:https://aitkradar.cn/deals/manual-siliconflow-xing41-free/",
    "src": "aitkradar",
    "kind": "res",
-   "title": "硅基流动 Xing4.1-Preview 免费调用",
+   "title": "硅基流动 Xing4.1-Preview 限时免费",
    "cat": "免费额度",
-   "detail": "价目页标免费，注册即可调用",
+   "detail": "官方标「限时免费」，注册即可调用",
    "deadline": "",
    "basis": "https://cloud.siliconflow.cn/models",
    "link_source": "https://aitkradar.cn/deals/manual-siliconflow-xing41-free/",
@@ -1431,6 +1542,72 @@
    ],
    "is_new": false,
    "notify": false,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-minimax-code-night-double/",
+   "src": "aitkradar",
+   "kind": "res",
+   "title": "MiniMax Code 闲时额度翻倍（23:00–09:00）",
+   "cat": "限时特价",
+   "detail": "闲时按 0.5 倍消耗，额度等效翻倍",
+   "deadline": "",
+   "basis": "https://platform.minimax.cn/docs/m-plan/off-peak-offer",
+   "link_source": "https://aitkradar.cn/deals/manual-minimax-code-night-double/",
+   "link_vendor": "https://platform.minimax.cn/docs/m-plan/off-peak-offer",
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-minimax-code-night-double/"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-minimax-m4-8off/",
+   "src": "aitkradar",
+   "kind": "res",
+   "title": "Qoder MiniMax M4 限时 8 折（双站）",
+   "cat": "限时特价",
+   "detail": "计费系数 0.2× 降至 0.16×",
+   "deadline": "",
+   "basis": "https://docs.qoder.cn/events/minimax-m4-discount",
+   "link_source": "https://aitkradar.cn/deals/manual-qoder-minimax-m4-8off/",
+   "link_vendor": "https://docs.qoder.cn/events/minimax-m4-discount",
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-qoder-minimax-m4-8off/"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-ds-offpeak/",
+   "src": "aitkradar",
+   "kind": "res",
+   "title": "腾讯云：WorkBuddy DS V4.1 Flash 非高峰 5 折",
+   "cat": "限时特价",
+   "detail": "非高峰积分 5 折（0.11x 倍率）",
+   "deadline": "",
+   "basis": "https://www.workbuddy.cn/",
+   "link_source": "https://aitkradar.cn/deals/manual-workbuddy-ds-offpeak/",
+   "link_vendor": "https://www.workbuddy.cn/",
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-ds-offpeak/"
+   ],
+   "is_new": true,
+   "notify": true,
    "src_name": "AI价格雷达",
    "days_left": null
   },
@@ -3597,7 +3774,7 @@
    "kind": "res",
    "title": "Qoder CN 错峰 4 折",
    "cat": "注册赠送",
-   "detail": "体验版注册送 300 Credits + 2 周 Pro 试用（每人一次）；每日 100 Credits 自 11-19 起仅向试用期与付费订阅用户开放，免费用户已停发；首购专业版月付 19.9 元（原价 59）含 2,000 Credits；DeepSeek-Flash、Qwen3.8-Flash、GLM-5.3-Flash 均 0.1× 倍率。",
+   "detail": "体验版注册送 300 Credits + 2 周 Pro 试用（每人一次）；每日 100 Credits 自 11-19 起仅向试用期与付费订阅用户开放，免费用户已停发；首购专业版月付 29.9 元（原价 59）含 2,000 Credits；DeepSeek-Flash、Qwen3.8-Flash、GLM-5.3-Flash 均 0.1× 倍率。",
    "deadline": "",
    "basis": "",
    "link_source": "https://token-fbi.com/table/",
@@ -3612,8 +3789,8 @@
     "tokentab:qoder-offpeak",
     "tokentab:qoder-dec-first"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "Token FBI",
    "days_left": null
   },
@@ -4520,8 +4697,8 @@
    "keys": [
     "tokfbi:天翼ai开放平台（星辰xing4.1preview）"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "Token FBI",
    "days_left": null
   },
@@ -4896,8 +5073,8 @@
    "keys": [
     "tokentab:autoclaw-xhs"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "TokenTab 次元塔",
    "days_left": null
   },

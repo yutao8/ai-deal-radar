@@ -1,11 +1,14 @@
-【AI 优惠雷达】12-04 06:02
+【AI 优惠雷达】12-04 19:28
 
 ■ 新活动
-Qoder×Flova 无限创造计划（领200积分） ｜ https://docs.qoder.cn/events/flova-video-challenge
-天翼 AI 开放平台（星辰 Xing4.1-Preview） ｜ https://www.teleai.com.cn/
+TRAE Kuka-T 匿名模型限时免费两周 ｜ https://docs.trae.cn/
+Qoder（阿里）：QBot 限时免费（1000 QBot Credits） ｜ https://docs.qoder.cn/events/qbot
+阿里·千问办公：千问办公 个人版首购首月 29.9 元 ｜ https://help.aliyun.com/document_detail/3047912.html
+TRAE 内置 MiniMax-M4 新用户限免 3 天 ｜ 剩 2 天 ｜ https://www.trae.cn/
 
 ■ 新增免费资源
-Qoder CN 错峰 4 折 ｜ https://t.aliyun.com/U/Ob4f6l
-AutoClaw 小红书分享礼 ｜ https://autoclaw.zhipuai.cn/blog/news/Follow-Autoclaw-Season1/
+MiniMax Code 闲时额度翻倍（23:00–09:00） ｜ https://platform.minimax.cn/docs/m-plan/off-peak-offer
+Qoder MiniMax M4 限时 8 折（双站） ｜ https://docs.qoder.cn/events/minimax-m4-discount
+腾讯云：WorkBuddy DS V4.1 Flash 非高峰 5 折 ｜ https://www.workbuddy.cn/
 
 ⚠ 来源异常：DevTk.AI，本次结果可能不完整
