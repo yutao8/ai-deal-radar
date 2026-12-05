@@ -1,7 +1,7 @@
 {
  "stage": 2,
  "title": "筛选去重：剔除非当前有效条目，跨站同活动合并为一条",
- "generated_at": "2026-12-04T19:28:38+08:00",
+ "generated_at": "2026-12-05T12:09:39+08:00",
  "count": 264,
  "split": {
   "deal": 29,
@@ -19,15 +19,15 @@
    "basis": "https://www.trae.cn/",
    "link_source": "https://aitkradar.cn/deals/manual-trae-minimax-m4-trial/",
    "link_vendor": "https://www.trae.cn/",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "aitkradar"
    ],
    "keys": [
     "aitkradar:https://aitkradar.cn/deals/manual-trae-minimax-m4-trial/"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "AI价格雷达"
   },
   {
@@ -69,8 +69,8 @@
    "keys": [
     "aitkradar:https://aitkradar.cn/deals/manual-trae-kuka-t-free/"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "AI价格雷达",
    "days_left": null
   },
@@ -91,8 +91,8 @@
    "keys": [
     "aitkradar:https://aitkradar.cn/deals/manual-qoder-qbot-free/"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "AI价格雷达",
    "days_left": null
   },
@@ -267,8 +267,8 @@
    "keys": [
     "aitkradar:https://aitkradar.cn/deals/manual-qwenwork-first-month-299/"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "AI价格雷达",
    "days_left": null
   },
@@ -1562,8 +1562,8 @@
    "keys": [
     "aitkradar:https://aitkradar.cn/deals/manual-minimax-code-night-double/"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "AI价格雷达",
    "days_left": null
   },
@@ -1584,8 +1584,8 @@
    "keys": [
     "aitkradar:https://aitkradar.cn/deals/manual-qoder-minimax-m4-8off/"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "AI价格雷达",
    "days_left": null
   },
@@ -1606,8 +1606,8 @@
    "keys": [
     "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-ds-offpeak/"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "AI价格雷达",
    "days_left": null
   },
@@ -2059,6 +2059,28 @@
    "days_left": null
   },
   {
+   "key": "welfare:site:mirasim",
+   "src": "welfare",
+   "kind": "res",
+   "title": "Mirasim",
+   "cat": "邀请最高 300 额度、新人 15 额度、GPT-6.2 限时 10 倍 token、多智能体、Claude Code、",
+   "detail": "邀请好友最高累计 300 额度（1 额度 = $1），按 GPT-6.2 限时 10 倍 token 约合 $3000 GPT 用量 · 新人从本页链接注册最多领 15 额度｜额度：注册 5／邀请 10（usd）",
+   "deadline": "",
+   "basis": "https://mirasim.ai",
+   "link_source": "https://github.com/panxunying/ai-coding-welfare",
+   "link_vendor": "https://mirasim.ai/",
+   "srcs": [
+    "welfare"
+   ],
+   "keys": [
+    "welfare:site:mirasim"
+   ],
+   "is_new": false,
+   "notify": false,
+   "src_name": "ai-coding-welfare",
+   "days_left": null
+  },
+  {
    "key": "welfare:site:anyrouter",
    "src": "welfare",
    "kind": "res",
@@ -2229,28 +2251,6 @@
    ],
    "keys": [
     "welfare:site:conduit"
-   ],
-   "is_new": false,
-   "notify": false,
-   "src_name": "ai-coding-welfare",
-   "days_left": null
-  },
-  {
-   "key": "welfare:site:mirasim",
-   "src": "welfare",
-   "kind": "res",
-   "title": "Mirasim",
-   "cat": "$1/月、Go 订阅、多智能体、邀请赠月、Claude Code、Codex",
-   "detail": "Go套餐 $1/月 · 每 5 小时官网估算：Kimi 约 130 次 / GLM 约 1,900 次 / DS 约 7,800 次",
-   "deadline": "",
-   "basis": "https://mirasim.ai",
-   "link_source": "https://github.com/panxunying/ai-coding-welfare",
-   "link_vendor": "https://mirasim.ai/",
-   "srcs": [
-    "welfare"
-   ],
-   "keys": [
-    "welfare:site:mirasim"
    ],
    "is_new": false,
    "notify": false,

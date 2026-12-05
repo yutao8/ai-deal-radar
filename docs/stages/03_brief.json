@@ -1,16 +1,12 @@
 {
  "stage": 3,
  "title": "文案：手机可读纯文本，推送端直接发送",
- "generated_at": "2026-12-04T19:28:38+08:00",
+ "generated_at": "2026-12-05T12:09:39+08:00",
  "meta": {
-  "chars": 562,
+  "chars": 45,
   "dropped": 0,
-  "items": 7,
-  "blocks": {
-   "新活动": 4,
-   "新增免费资源": 3
-  },
+  "items": 0,
   "limit": 1500
  },
- "brief": "【AI 优惠雷达】12-04 19:28\n\n■ 新活动\nTRAE Kuka-T 匿名模型限时免费两周 ｜ https://docs.trae.cn/\nQoder（阿里）：QBot 限时免费（1000 QBot Credits） ｜ https://docs.qoder.cn/events/qbot\n阿里·千问办公：千问办公 个人版首购首月 29.9 元 ｜ https://help.aliyun.com/document_detail/3047912.html\nTRAE 内置 MiniMax-M4 新用户限免 3 天 ｜ 剩 2 天 ｜ https://www.trae.cn/\n\n■ 新增免费资源\nMiniMax Code 闲时额度翻倍（23:00–09:00） ｜ https://platform.minimax.cn/docs/m-plan/off-peak-offer\nQoder MiniMax M4 限时 8 折（双站） ｜ https://docs.qoder.cn/events/minimax-m4-discount\n腾讯云：WorkBuddy DS V4.1 Flash 非高峰 5 折 ｜ https://www.workbuddy.cn/\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
+ "brief": "【AI 优惠雷达】12-05 12:09\n\n本次无新增活动，也无新进入提醒窗口的截止条目。"
 }
