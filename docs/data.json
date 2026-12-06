@@ -1,21 +1,58 @@
 {
  "schema": 2,
  "source": "docs/deals.xml",
- "generated_at": "2026-12-05T12:09:39+08:00",
- "generated_date": "2026-12-05",
+ "generated_at": "2026-12-06T11:45:34+08:00",
+ "generated_date": "2026-12-06",
  "near_days": 3,
  "has_changes": true,
  "counts": {
-  "total": 264,
-  "new": 0,
+  "total": 266,
+  "new": 2,
   "new_deals": 0,
-  "new_resources": 0,
-  "expiring": 1,
-  "expiring_new": 0,
+  "new_resources": 2,
+  "expiring": 2,
+  "expiring_new": 2,
   "failed_sources": 1
  },
  "new_deals": [],
- "new_resources": [],
+ "new_resources": [
+  {
+   "key": "welfare:site:redapi",
+   "title": "Redapi",
+   "detail": "进 QQ 群发 /绑定 注册邮箱，领 50 站内刀订阅额度 + 0.5 站内刀通用余额 · 无需邀请码 · Anthropic + OpenAI 双协议｜额度：注册 50／QQ 群内可 /签到，奖励与条件以群内为准（site-usd）",
+   "cat": "新人 50 站内刀订阅、QQ 群绑定、无需邀请码、Claude Code、Codex、Anthropic 兼容、Open",
+   "link": "https://redapi.vip/",
+   "link_source": "https://github.com/panxunying/ai-coding-welfare",
+   "link_vendor": "https://redapi.vip/",
+   "src_name": "ai-coding-welfare",
+   "srcs": [
+    "welfare"
+   ],
+   "deadline": "",
+   "kind": "res",
+   "days_left": null,
+   "is_new": true,
+   "notify": true
+  },
+  {
+   "key": "tokfbi:智谱autoclaw（澳龙）新用户注册送token",
+   "title": "智谱 AutoClaw（澳龙）新用户注册送 Token",
+   "detail": "新用户注册登录领 2 亿 Tokens（约 2 万积分、价值 120 元），每账号一次；周更登录福利已停发。",
+   "cat": "智谱·注册赠送",
+   "link": "https://autoclaw.zhipuai.cn/",
+   "link_source": "https://token-fbi.com/table/",
+   "link_vendor": "https://autoclaw.zhipuai.cn/",
+   "src_name": "Token FBI",
+   "srcs": [
+    "tokfbi"
+   ],
+   "deadline": "",
+   "kind": "res",
+   "days_left": null,
+   "is_new": true,
+   "notify": true
+  }
+ ],
  "expiring": [
   {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-trae-minimax-m4-trial/",
@@ -31,17 +68,72 @@
    ],
    "deadline": "2026-12-06",
    "kind": "deal",
-   "days_left": 1,
+   "days_left": 0,
    "is_new": false,
-   "notify": false
+   "notify": true
+  },
+  {
+   "key": "tokentab:glm-hangzhou",
+   "title": "智谱 × 杭州 Coding 计划",
+   "detail": "个人季卡 44% · 年卡 51%｜55% 只给上城区企业；个人需杭州社保或在校证明，一人一次",
+   "cat": "Agent/编程助手",
+   "link": "https://docs.bigmodel.cn/cn/coding-plan/hangzhou-rules",
+   "link_source": "https://www.tokentab.cn/deals.html",
+   "link_vendor": "https://docs.bigmodel.cn/cn/coding-plan/hangzhou-rules",
+   "src_name": "TokenTab 次元塔",
+   "srcs": [
+    "tokentab"
+   ],
+   "deadline": "2026-12-09",
+   "kind": "deal",
+   "days_left": 3,
+   "is_new": false,
+   "notify": true
   }
  ],
- "expiring_new": [],
+ "expiring_new": [
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-trae-minimax-m4-trial/",
+   "title": "TRAE 内置 MiniMax-M4 新用户限免 3 天",
+   "detail": "新注册用户免费体验，至 12-06 23:59",
+   "cat": "试用",
+   "link": "https://www.trae.cn/",
+   "link_source": "https://aitkradar.cn/deals/manual-trae-minimax-m4-trial/",
+   "link_vendor": "https://www.trae.cn/",
+   "src_name": "AI价格雷达",
+   "srcs": [
+    "aitkradar"
+   ],
+   "deadline": "2026-12-06",
+   "kind": "deal",
+   "days_left": 0,
+   "is_new": false,
+   "notify": true
+  },
+  {
+   "key": "tokentab:glm-hangzhou",
+   "title": "智谱 × 杭州 Coding 计划",
+   "detail": "个人季卡 44% · 年卡 51%｜55% 只给上城区企业；个人需杭州社保或在校证明，一人一次",
+   "cat": "Agent/编程助手",
+   "link": "https://docs.bigmodel.cn/cn/coding-plan/hangzhou-rules",
+   "link_source": "https://www.tokentab.cn/deals.html",
+   "link_vendor": "https://docs.bigmodel.cn/cn/coding-plan/hangzhou-rules",
+   "src_name": "TokenTab 次元塔",
+   "srcs": [
+    "tokentab"
+   ],
+   "deadline": "2026-12-09",
+   "kind": "deal",
+   "days_left": 3,
+   "is_new": false,
+   "notify": true
+  }
+ ],
  "events": [
   {
-   "at": "2026-12-04T14:23:29.938Z",
+   "at": "2026-12-05T06:11:00.996Z",
    "type": "site_added",
-   "text": "新收录 Mirasim：注册送 $5，邀请再加 $10",
+   "text": "新收录 Redapi：注册送 50 站内刀",
    "severity": "major"
   }
  ],
@@ -52,13 +144,17 @@
    "reason": "解析到 0 条，疑似页面结构变动"
   }
  ],
- "brief": "【AI 优惠雷达】12-05 12:09\n\n本次无新增活动，也无新进入提醒窗口的截止条目。",
+ "brief": "【AI 优惠雷达】12-06 11:45\n\n■ 即将截止\nTRAE 内置 MiniMax-M4 新用户限免 3 天 ｜ 今天截止 ｜ https://www.trae.cn/\n智谱 × 杭州 Coding 计划 ｜ 剩 3 天 ｜ https://docs.bigmodel.cn/cn/coding-plan/hangzhou-rules\n\n■ 新增免费资源\nRedapi ｜ https://redapi.vip/\n智谱 AutoClaw（澳龙）新用户注册送 Token ｜ https://autoclaw.zhipuai.cn/\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整",
  "brief_meta": {
-  "chars": 45,
+  "chars": 295,
   "dropped": 0,
-  "items": 0,
+  "items": 4,
+  "blocks": {
+   "即将截止": 2,
+   "新增免费资源": 2
+  },
   "limit": 1500
  },
  "should_push": true,
- "report_md": "# AI 优惠雷达 · 2026-12-05（12:09）\n\n### 免费站状态变化 1 条\n\n- 2026-12-04 14:23｜新收录 Mirasim：注册送 $5，邀请再加 $10\n\n### 来源异常\n\n- DevTk.AI：解析到 0 条，疑似页面结构变动\n\n"
+ "report_md": "# AI 优惠雷达 · 2026-12-06（11:45）\n\n### 即将截止 2 条\n\n- TRAE 内置 MiniMax-M4 新用户限免 3 天 — 2026-12-06（今天截止）\n  新注册用户免费体验，至 12-06 23:59\n  来源 https://aitkradar.cn/deals/manual-trae-minimax-m4-trial/\n  官方 https://www.trae.cn/\n- 智谱 × 杭州 Coding 计划 — 2026-12-09（剩 3 天）\n  个人季卡 44% · 年卡 51%｜55% 只给上城区企业；个人需杭州社保或在校证明，一人一次\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://docs.bigmodel.cn/cn/coding-plan/hangzhou-rules\n\n### 新增免费资源 2 条\n\n- Redapi〔新人 50 站内刀订阅、QQ 群绑定、无需邀请码、Claude Code、Codex、Anthropic 兼容、Open〕\n  进 QQ 群发 /绑定 注册邮箱，领 50 站内刀订阅额度 + 0.5 站内刀通用余额 · 无需邀请码 · Anthropic + OpenAI 双协议｜额度：注册 50／QQ 群内可 /签到，奖励与条件以群内为准（site-usd）\n  来源 https://github.com/panxunying/ai-coding-welfare\n  官方 https://redapi.vip/\n\n- 智谱 AutoClaw（澳龙）新用户注册送 Token〔智谱·注册赠送〕\n  新用户注册登录领 2 亿 Tokens（约 2 万积分、价值 120 元），每账号一次；周更登录福利已停发。\n  来源 https://token-fbi.com/table/\n  官方 https://autoclaw.zhipuai.cn/\n\n### 免费站状态变化 1 条\n\n- 2026-12-05 06:11｜新收录 Redapi：注册送 50 站内刀\n\n### 来源异常\n\n- DevTk.AI：解析到 0 条，疑似页面结构变动\n\n"
 }

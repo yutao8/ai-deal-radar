@@ -379,7 +379,9 @@
   "aitkradar:https://aitkradar.cn/deals/manual-qwenwork-first-month-299/": "2026-12-04",
   "aitkradar:https://aitkradar.cn/deals/manual-minimax-code-night-double/": "2026-12-04",
   "aitkradar:https://aitkradar.cn/deals/manual-qoder-minimax-m4-8off/": "2026-12-04",
-  "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-ds-offpeak/": "2026-12-04"
+  "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-ds-offpeak/": "2026-12-04",
+  "welfare:site:redapi": "2026-12-06",
+  "tokfbi:智谱autoclaw（澳龙）新用户注册送token": "2026-12-06"
  },
  "expiring_notified": {
   "tokfbi:workbuddy": 0,
@@ -395,8 +397,9 @@
   "tokentab:tencent-hy4-half": 0,
   "tokentab:bailian-tp": 0,
   "tokfbi:千问办公（qwenwork，阿里）": 3,
-  "aitkradar:https://aitkradar.cn/deals/manual-trae-minimax-m4-trial/": 2
+  "aitkradar:https://aitkradar.cn/deals/manual-trae-minimax-m4-trial/": 0,
+  "tokentab:glm-hangzhou": 3
  },
- "last_run": "2026-12-05T12:09:39+08:00",
+ "last_run": "2026-12-06T11:45:34+08:00",
  "first_run": "2026-10-30T14:13:34+08:00"
 }
