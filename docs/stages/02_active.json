@@ -1,35 +1,13 @@
 {
  "stage": 2,
  "title": "筛选去重：剔除非当前有效条目，跨站同活动合并为一条",
- "generated_at": "2026-12-06T11:45:34+08:00",
- "count": 266,
+ "generated_at": "2026-12-07T12:06:16+08:00",
+ "count": 267,
  "split": {
-  "deal": 29,
+  "deal": 30,
   "res": 237
  },
  "items": [
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-trae-minimax-m4-trial/",
-   "src": "aitkradar",
-   "kind": "deal",
-   "title": "TRAE 内置 MiniMax-M4 新用户限免 3 天",
-   "cat": "试用",
-   "detail": "新注册用户免费体验，至 12-06 23:59",
-   "deadline": "2026-12-06",
-   "basis": "https://www.trae.cn/",
-   "link_source": "https://aitkradar.cn/deals/manual-trae-minimax-m4-trial/",
-   "link_vendor": "https://www.trae.cn/",
-   "days_left": 0,
-   "srcs": [
-    "aitkradar"
-   ],
-   "keys": [
-    "aitkradar:https://aitkradar.cn/deals/manual-trae-minimax-m4-trial/"
-   ],
-   "is_new": false,
-   "notify": true,
-   "src_name": "AI价格雷达"
-  },
   {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-ds41free/",
    "src": "aitkradar",
@@ -2031,8 +2009,8 @@
    "keys": [
     "welfare:site:redapi"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "ai-coding-welfare",
    "days_left": null
   },
@@ -4741,6 +4719,28 @@
    "keys": [
     "tokfbi:智谱autoclaw（澳龙）新用户注册送token"
    ],
+   "is_new": false,
+   "notify": false,
+   "src_name": "Token FBI",
+   "days_left": null
+  },
+  {
+   "key": "tokfbi:scaledown（5款任务型模型12月免费）",
+   "src": "tokfbi",
+   "kind": "deal",
+   "title": "ScaleDown（5 款任务型模型 12 月免费）",
+   "cat": "ScaleDown·限时活动",
+   "detail": "5 款任务型模型（Classify/Extract/Toolcall/Summarize/Compress）2026 年 12 月全月免费；新账号另送 5,000 万 tokens、免绑卡。",
+   "deadline": "2026-12-31",
+   "basis": "https://scaledown.ai",
+   "link_source": "https://token-fbi.com/table/",
+   "link_vendor": "https://scaledown.ai/",
+   "srcs": [
+    "tokfbi"
+   ],
+   "keys": [
+    "tokfbi:scaledown（5款任务型模型12月免费）"
+   ],
    "is_new": true,
    "notify": true,
    "src_name": "Token FBI",
@@ -4891,7 +4891,7 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://docs.bigmodel.cn/cn/coding-plan/hangzhou-rules",
-   "days_left": 3,
+   "days_left": 2,
    "srcs": [
     "tokentab"
    ],
@@ -4899,7 +4899,7 @@
     "tokentab:glm-hangzhou"
    ],
    "is_new": false,
-   "notify": true,
+   "notify": false,
    "src_name": "TokenTab 次元塔"
   },
   {
@@ -4930,7 +4930,7 @@
    "kind": "res",
    "title": "秒悟 Meoo 免费版",
    "cat": "Agent/编程助手",
-   "detail": "¥0 月费 · 每天 2,000 积分｜首月送 5,000，每日登录再送 2,000",
+   "detail": "每天 500 积分｜免费版零月费；新号首月另送 5,000",
    "deadline": "",
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
@@ -5189,6 +5189,28 @@
    "days_left": null
   },
   {
+   "key": "tokentab:tencent-tp-dec",
+   "src": "tokentab",
+   "kind": "deal",
+   "title": "腾讯云 Token Plan 折扣季",
+   "cat": "大模型 API",
+   "detail": "Hy4 五折 · DeepSeek 低至三折｜积分抵扣价，通用与 Hy 套餐同享",
+   "deadline": "2026-12-15",
+   "basis": "",
+   "link_source": "https://www.tokentab.cn/deals.html",
+   "link_vendor": "https://cloud.tencent.com/document/product/1823/140042",
+   "srcs": [
+    "tokentab"
+   ],
+   "keys": [
+    "tokentab:tencent-tp-dec"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "TokenTab 次元塔",
+   "days_left": null
+  },
+  {
    "key": "tokentab:yuanqi",
    "src": "tokentab",
    "kind": "res",
@@ -5238,7 +5260,7 @@
    "kind": "deal",
    "title": "火山方舟 Agent Plan 抵扣折扣",
    "cat": "大模型 API",
-   "detail": "flash 系数 0.75｜flash 系数 0.75 到 2027-01-31；glm-5.4 到 12-07",
+   "detail": "flash 系数 0.75｜flash 系数 0.75 到 2027-01-31；kimi 5 折同到 1-31",
    "deadline": "2027-01-31",
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",

@@ -1,16 +1,15 @@
 {
  "stage": 3,
  "title": "文案：手机可读纯文本，推送端直接发送",
- "generated_at": "2026-12-06T11:45:34+08:00",
+ "generated_at": "2026-12-07T12:06:16+08:00",
  "meta": {
-  "chars": 295,
+  "chars": 181,
   "dropped": 0,
-  "items": 4,
+  "items": 2,
   "blocks": {
-   "即将截止": 2,
-   "新增免费资源": 2
+   "新活动": 2
   },
   "limit": 1500
  },
- "brief": "【AI 优惠雷达】12-06 11:45\n\n■ 即将截止\nTRAE 内置 MiniMax-M4 新用户限免 3 天 ｜ 今天截止 ｜ https://www.trae.cn/\n智谱 × 杭州 Coding 计划 ｜ 剩 3 天 ｜ https://docs.bigmodel.cn/cn/coding-plan/hangzhou-rules\n\n■ 新增免费资源\nRedapi ｜ https://redapi.vip/\n智谱 AutoClaw（澳龙）新用户注册送 Token ｜ https://autoclaw.zhipuai.cn/\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
+ "brief": "【AI 优惠雷达】12-07 12:06\n\n■ 新活动\nScaleDown（5 款任务型模型 12 月免费） ｜ https://scaledown.ai/\n腾讯云 Token Plan 折扣季 ｜ https://cloud.tencent.com/document/product/1823/140042\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
 }
