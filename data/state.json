@@ -383,7 +383,11 @@
   "welfare:site:redapi": "2026-12-06",
   "tokfbi:智谱autoclaw（澳龙）新用户注册送token": "2026-12-06",
   "tokfbi:scaledown（5款任务型模型12月免费）": "2026-12-07",
-  "tokentab:tencent-tp-dec": "2026-12-07"
+  "tokentab:tencent-tp-dec": "2026-12-07",
+  "welfare:site:chatflowsai": "2026-12-08",
+  "welfare:site:openminds": "2026-12-08",
+  "tokfbi:lgexaoneapiplatform（kexaone）": "2026-12-08",
+  "tokfbi:雄安国际token服务平台（个人1亿tokens）": "2026-12-08"
  },
  "expiring_notified": {
   "tokfbi:workbuddy": 0,
@@ -401,6 +405,6 @@
   "tokfbi:千问办公（qwenwork，阿里）": 3,
   "tokentab:glm-hangzhou": 3
  },
- "last_run": "2026-12-07T12:06:16+08:00",
+ "last_run": "2026-12-08T16:04:11+08:00",
  "first_run": "2026-10-30T14:13:34+08:00"
 }

@@ -1,15 +1,15 @@
 {
  "stage": 3,
  "title": "文案：手机可读纯文本，推送端直接发送",
- "generated_at": "2026-12-07T12:06:16+08:00",
+ "generated_at": "2026-12-08T16:04:11+08:00",
  "meta": {
-  "chars": 181,
+  "chars": 250,
   "dropped": 0,
-  "items": 2,
+  "items": 4,
   "blocks": {
-   "新活动": 2
+   "新增免费资源": 4
   },
   "limit": 1500
  },
- "brief": "【AI 优惠雷达】12-07 12:06\n\n■ 新活动\nScaleDown（5 款任务型模型 12 月免费） ｜ https://scaledown.ai/\n腾讯云 Token Plan 折扣季 ｜ https://cloud.tencent.com/document/product/1823/140042\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
+ "brief": "【AI 优惠雷达】12-08 16:04\n\n■ 新增免费资源\nChatflowsAI ｜ https://ai.chatflowsai.com/\nOpenMinds ｜ https://openminds.one/\nLG EXAONE API Platform（K-EXAONE） ｜ https://docs.exaone.ai/\n雄安国际 TOKEN 服务平台（个人 1 亿 Tokens） ｜ https://xatokenhub.com/\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
 }

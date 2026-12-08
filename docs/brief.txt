@@ -1,7 +1,9 @@
-【AI 优惠雷达】12-07 12:06
+【AI 优惠雷达】12-08 16:04
 
-■ 新活动
-ScaleDown（5 款任务型模型 12 月免费） ｜ https://scaledown.ai/
-腾讯云 Token Plan 折扣季 ｜ https://cloud.tencent.com/document/product/1823/140042
+■ 新增免费资源
+ChatflowsAI ｜ https://ai.chatflowsai.com/
+OpenMinds ｜ https://openminds.one/
+LG EXAONE API Platform（K-EXAONE） ｜ https://docs.exaone.ai/
+雄安国际 TOKEN 服务平台（个人 1 亿 Tokens） ｜ https://xatokenhub.com/
 
 ⚠ 来源异常：DevTk.AI，本次结果可能不完整

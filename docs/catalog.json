@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T12:06:16+08:00",
- "total": 267,
+ "generated_at": "2026-12-08T16:04:11+08:00",
+ "total": 270,
  "items": [
   {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-ds41free/",
@@ -2031,6 +2031,50 @@
    "days_left": null
   },
   {
+   "key": "welfare:site:chatflowsai",
+   "src": "welfare",
+   "kind": "res",
+   "title": "ChatflowsAI",
+   "cat": "公益站、每日签到 50 站内刀、邀请码注册、LINUX DO、GPT-6.2、Sub2API",
+   "detail": "GPT-6.2 系列公益站 · 每天北京时间 12:00 起可签到领 50 站内刀 · 注册邀请码在 LINUX DO CDK 用 LDC 兑换｜额度：签到 50（site-usd）",
+   "deadline": "",
+   "basis": "https://ai.chatflowsai.com",
+   "link_source": "https://github.com/panxunying/ai-coding-welfare",
+   "link_vendor": "https://ai.chatflowsai.com/",
+   "srcs": [
+    "welfare"
+   ],
+   "keys": [
+    "welfare:site:chatflowsai"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "ai-coding-welfare",
+   "days_left": null
+  },
+  {
+   "key": "welfare:site:openminds",
+   "src": "welfare",
+   "kind": "res",
+   "title": "OpenMinds",
+   "cat": "公益站、每日领取 200 站内刀、福利码、无需邀请码、Codex、GPT、Sub2API",
+   "detail": "Codex（GPT）公益站 · 每天北京时间 0 点起「每日领取」把余额补满到 200 站内刀（不累积）· 每天两场 TG 福利码 · 无需邀请码",
+   "deadline": "",
+   "basis": "https://openminds.one",
+   "link_source": "https://github.com/panxunying/ai-coding-welfare",
+   "link_vendor": "https://openminds.one/",
+   "srcs": [
+    "welfare"
+   ],
+   "keys": [
+    "welfare:site:openminds"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "ai-coding-welfare",
+   "days_left": null
+  },
+  {
    "key": "welfare:site:agentrouter",
    "src": "welfare",
    "kind": "res",
@@ -2103,7 +2147,7 @@
    "kind": "res",
    "title": "OmniAI",
    "cat": "GPT-6、免费使用、不限调用额度、邀请码注册、Sub2API",
-   "detail": "GPT-6 系列 API 不限额度使用 · 免费公益站 · 通过 Telegram 机器人领取邀请码",
+   "detail": "GPT-6 系列 API 不限额度使用 · 免费公益站 · 通过 Telegram 机器人领取注册邀请码｜额度：邀请 800（site-usd）",
    "deadline": "",
    "basis": "https://sub.omniai.cc",
    "link_source": "https://github.com/panxunying/ai-coding-welfare",
@@ -3768,7 +3812,7 @@
    "kind": "res",
    "title": "Qoder CN 错峰 4 折",
    "cat": "注册赠送",
-   "detail": "体验版注册送 300 Credits + 2 周 Pro 试用（每人一次）；每日 100 Credits 自 11-19 起仅向试用期与付费订阅用户开放，免费用户已停发；首购专业版月付 29.9 元（原价 59）含 2,000 Credits；DeepSeek-Flash、Qwen3.8-Flash、GLM-5.3-Flash 均 0.1× 倍率。",
+   "detail": "体验版注册送 300 Credits + 2 周 Pro 试用；MiniMax M4 限免至 12-12 24:00（新注册/付费老用户每日额度内 0×，超出 0.16×）；每日 100 Credits 仅限试用期与付费用户；首购专业版月付 29.9 元含 2,000 Credits。",
    "deadline": "",
    "basis": "",
    "link_source": "https://token-fbi.com/table/",
@@ -4234,7 +4278,7 @@
    "kind": "res",
    "title": "OVHcloud AI Endpoints",
    "cat": "免费层",
-   "detail": "匿名档免注册、免 API Key 直接调用（约 2 次/分钟）；注册账号后额度更高。免费覆盖 Qwen3.8-27B、Qwen3.5-397B-A17B、Mistral-Small-3.2-24B、Llama-3.3-70B 等 8 款开源模型。",
+   "detail": "匿名免注册、免 API Key 直接调用（每 IP 每模型 2 次/分钟）；API Key 档 400 次/分钟（需 Public Cloud 项目）。覆盖 Qwen3.8-27B、Qwen3.5-397B-A17B、Mistral-Small-3.2-24B、Llama-3.3-70B、Olala-v1.0 系列等开源模型。",
    "deadline": "",
    "basis": "",
    "link_source": "https://token-fbi.com/table/",
@@ -4563,12 +4607,12 @@
    "days_left": null
   },
   {
-   "key": "tokfbi:lgexaoneapiplatform（kexaone2.5）",
+   "key": "tokfbi:lgexaoneapiplatform（kexaone）",
    "src": "tokfbi",
    "kind": "res",
-   "title": "LG EXAONE API Platform（K-EXAONE 2.5）",
+   "title": "LG EXAONE API Platform（K-EXAONE）",
    "cat": "LG AI 研究院（LG AI Research）·免费层",
-   "detail": "API 现免费开放，K-EXAONE 2.5（750B/激活 31B、512K 上下文）与 EXAONE Tabular 均可调用；每日 86,400 次、每分钟 60 次上限。",
+   "detail": "API 现免费开放，K-EXAONE（750B/激活 31B、512K 上下文）与 EXAONE Tabular 均可调用；每日 86,400 次、每分钟 60 次上限。",
    "deadline": "",
    "basis": "",
    "link_source": "https://token-fbi.com/table/",
@@ -4577,10 +4621,10 @@
     "tokfbi"
    ],
    "keys": [
-    "tokfbi:lgexaoneapiplatform（kexaone2.5）"
+    "tokfbi:lgexaoneapiplatform（kexaone）"
    ],
-   "is_new": false,
-   "notify": false,
+   "is_new": true,
+   "notify": true,
    "src_name": "Token FBI",
    "days_left": null
   },
@@ -4735,6 +4779,28 @@
    "keys": [
     "tokfbi:scaledown（5款任务型模型12月免费）"
    ],
+   "is_new": false,
+   "notify": false,
+   "src_name": "Token FBI",
+   "days_left": null
+  },
+  {
+   "key": "tokfbi:雄安国际token服务平台（个人1亿tokens）",
+   "src": "tokfbi",
+   "kind": "res",
+   "title": "雄安国际 TOKEN 服务平台（个人 1 亿 Tokens）",
+   "cat": "雄安智算科技 × 中国移动·注册赠送",
+   "detail": "注册实名后 0 元订购个人 Free 档领 1 亿 Tokens（折算额度，对标 100 元/月 Max 档），仅限一次、有效期 1 个月；额度按模型抵扣系数折算（DeepSeek-V4-Flash 约 0.6×、Kimi-K2.6 约 15×）。",
+   "deadline": "",
+   "basis": "https://xatokenhub.com",
+   "link_source": "https://token-fbi.com/table/",
+   "link_vendor": "https://xatokenhub.com/",
+   "srcs": [
+    "tokfbi"
+   ],
+   "keys": [
+    "tokfbi:雄安国际token服务平台（个人1亿tokens）"
+   ],
    "is_new": true,
    "notify": true,
    "src_name": "Token FBI",
@@ -4885,7 +4951,7 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://docs.bigmodel.cn/cn/coding-plan/hangzhou-rules",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "tokentab"
    ],
@@ -5199,8 +5265,8 @@
    "keys": [
     "tokentab:tencent-tp-dec"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "TokenTab 次元塔",
    "days_left": null
   },
