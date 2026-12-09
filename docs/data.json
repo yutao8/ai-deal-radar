@@ -1,94 +1,58 @@
 {
  "schema": 2,
  "source": "docs/deals.xml",
- "generated_at": "2026-12-08T16:04:11+08:00",
- "generated_date": "2026-12-08",
+ "generated_at": "2026-12-09T15:33:25+08:00",
+ "generated_date": "2026-12-09",
  "near_days": 3,
  "has_changes": true,
  "counts": {
-  "total": 270,
-  "new": 4,
-  "new_deals": 0,
-  "new_resources": 4,
-  "expiring": 1,
-  "expiring_new": 0,
+  "total": 272,
+  "new": 2,
+  "new_deals": 2,
+  "new_resources": 0,
+  "expiring": 2,
+  "expiring_new": 2,
   "failed_sources": 1
  },
- "new_deals": [],
- "new_resources": [
+ "new_deals": [
   {
-   "key": "welfare:site:chatflowsai",
-   "title": "ChatflowsAI",
-   "detail": "GPT-6.2 系列公益站 · 每天北京时间 12:00 起可签到领 50 站内刀 · 注册邀请码在 LINUX DO CDK 用 LDC 兑换｜额度：签到 50（site-usd）",
-   "cat": "公益站、每日签到 50 站内刀、邀请码注册、LINUX DO、GPT-6.2、Sub2API",
-   "link": "https://ai.chatflowsai.com/",
-   "link_source": "https://github.com/panxunying/ai-coding-welfare",
-   "link_vendor": "https://ai.chatflowsai.com/",
-   "src_name": "ai-coding-welfare",
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-minimax-m4-free5/",
+   "title": "Qoder MiniMax M4 限时免费 5 天",
+   "detail": "每日专属免费额度，0× 计费不耗 Credits",
+   "cat": "免费额度",
+   "link": "https://docs.qoder.cn/events/minimax-m4-discount",
+   "link_source": "https://aitkradar.cn/deals/manual-qoder-minimax-m4-free5/",
+   "link_vendor": "https://docs.qoder.cn/events/minimax-m4-discount",
+   "src_name": "AI价格雷达",
    "srcs": [
-    "welfare"
+    "aitkradar"
    ],
-   "deadline": "",
-   "kind": "res",
-   "days_left": null,
+   "deadline": "2026-12-12",
+   "kind": "deal",
+   "days_left": 3,
    "is_new": true,
    "notify": true
   },
   {
-   "key": "welfare:site:openminds",
-   "title": "OpenMinds",
-   "detail": "Codex（GPT）公益站 · 每天北京时间 0 点起「每日领取」把余额补满到 200 站内刀（不累积）· 每天两场 TG 福利码 · 无需邀请码",
-   "cat": "公益站、每日领取 200 站内刀、福利码、无需邀请码、Codex、GPT、Sub2API",
-   "link": "https://openminds.one/",
-   "link_source": "https://github.com/panxunying/ai-coding-welfare",
-   "link_vendor": "https://openminds.one/",
-   "src_name": "ai-coding-welfare",
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-trae-lite-login-double/",
+   "title": "Trae（字节）：扣子升级 TRAE 轻量版：登录积分翻倍",
+   "detail": "每日登录领 120 积分，每账号 1 次",
+   "cat": "免费额度",
+   "link": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
+   "link_source": "https://aitkradar.cn/deals/manual-trae-lite-login-double/",
+   "link_vendor": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
+   "src_name": "AI价格雷达",
    "srcs": [
-    "welfare"
+    "aitkradar"
    ],
-   "deadline": "",
-   "kind": "res",
-   "days_left": null,
-   "is_new": true,
-   "notify": true
-  },
-  {
-   "key": "tokfbi:lgexaoneapiplatform（kexaone）",
-   "title": "LG EXAONE API Platform（K-EXAONE）",
-   "detail": "API 现免费开放，K-EXAONE（750B/激活 31B、512K 上下文）与 EXAONE Tabular 均可调用；每日 86,400 次、每分钟 60 次上限。",
-   "cat": "LG AI 研究院（LG AI Research）·免费层",
-   "link": "https://docs.exaone.ai/",
-   "link_source": "https://token-fbi.com/table/",
-   "link_vendor": "https://docs.exaone.ai/",
-   "src_name": "Token FBI",
-   "srcs": [
-    "tokfbi"
-   ],
-   "deadline": "",
-   "kind": "res",
-   "days_left": null,
-   "is_new": true,
-   "notify": true
-  },
-  {
-   "key": "tokfbi:雄安国际token服务平台（个人1亿tokens）",
-   "title": "雄安国际 TOKEN 服务平台（个人 1 亿 Tokens）",
-   "detail": "注册实名后 0 元订购个人 Free 档领 1 亿 Tokens（折算额度，对标 100 元/月 Max 档），仅限一次、有效期 1 个月；额度按模型抵扣系数折算（DeepSeek-V4-Flash 约 0.6×、Kimi-K2.6 约 15×）。",
-   "cat": "雄安智算科技 × 中国移动·注册赠送",
-   "link": "https://xatokenhub.com/",
-   "link_source": "https://token-fbi.com/table/",
-   "link_vendor": "https://xatokenhub.com/",
-   "src_name": "Token FBI",
-   "srcs": [
-    "tokfbi"
-   ],
-   "deadline": "",
-   "kind": "res",
+   "deadline": "2026-12-15",
+   "kind": "deal",
    "days_left": null,
    "is_new": true,
    "notify": true
   }
  ],
+ "new_resources": [],
  "expiring": [
   {
    "key": "tokentab:glm-hangzhou",
@@ -104,26 +68,68 @@
    ],
    "deadline": "2026-12-09",
    "kind": "deal",
-   "days_left": 1,
+   "days_left": 0,
    "is_new": false,
-   "notify": false
-  }
- ],
- "expiring_new": [],
- "events": [
-  {
-   "at": "2026-12-08T01:58:17.048Z",
-   "type": "site_added",
-   "text": "新收录 OpenMinds：每日额度池 200 站内刀",
-   "severity": "major"
+   "notify": true
   },
   {
-   "at": "2026-12-07T09:11:54.125Z",
-   "type": "site_added",
-   "text": "新收录 ChatflowsAI：每日签到 50 站内刀",
-   "severity": "major"
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-minimax-m4-free5/",
+   "title": "Qoder MiniMax M4 限时免费 5 天",
+   "detail": "每日专属免费额度，0× 计费不耗 Credits",
+   "cat": "免费额度",
+   "link": "https://docs.qoder.cn/events/minimax-m4-discount",
+   "link_source": "https://aitkradar.cn/deals/manual-qoder-minimax-m4-free5/",
+   "link_vendor": "https://docs.qoder.cn/events/minimax-m4-discount",
+   "src_name": "AI价格雷达",
+   "srcs": [
+    "aitkradar"
+   ],
+   "deadline": "2026-12-12",
+   "kind": "deal",
+   "days_left": 3,
+   "is_new": true,
+   "notify": true
   }
  ],
+ "expiring_new": [
+  {
+   "key": "tokentab:glm-hangzhou",
+   "title": "智谱 × 杭州 Coding 计划",
+   "detail": "个人季卡 44% · 年卡 51%｜55% 只给上城区企业；个人需杭州社保或在校证明，一人一次",
+   "cat": "Agent/编程助手",
+   "link": "https://docs.bigmodel.cn/cn/coding-plan/hangzhou-rules",
+   "link_source": "https://www.tokentab.cn/deals.html",
+   "link_vendor": "https://docs.bigmodel.cn/cn/coding-plan/hangzhou-rules",
+   "src_name": "TokenTab 次元塔",
+   "srcs": [
+    "tokentab"
+   ],
+   "deadline": "2026-12-09",
+   "kind": "deal",
+   "days_left": 0,
+   "is_new": false,
+   "notify": true
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-minimax-m4-free5/",
+   "title": "Qoder MiniMax M4 限时免费 5 天",
+   "detail": "每日专属免费额度，0× 计费不耗 Credits",
+   "cat": "免费额度",
+   "link": "https://docs.qoder.cn/events/minimax-m4-discount",
+   "link_source": "https://aitkradar.cn/deals/manual-qoder-minimax-m4-free5/",
+   "link_vendor": "https://docs.qoder.cn/events/minimax-m4-discount",
+   "src_name": "AI价格雷达",
+   "srcs": [
+    "aitkradar"
+   ],
+   "deadline": "2026-12-12",
+   "kind": "deal",
+   "days_left": 3,
+   "is_new": true,
+   "notify": true
+  }
+ ],
+ "events": [],
  "failed_sources": [
   {
    "source": "devtk",
@@ -131,16 +137,17 @@
    "reason": "解析到 0 条，疑似页面结构变动"
   }
  ],
- "brief": "【AI 优惠雷达】12-08 16:04\n\n■ 新增免费资源\nChatflowsAI ｜ https://ai.chatflowsai.com/\nOpenMinds ｜ https://openminds.one/\nLG EXAONE API Platform（K-EXAONE） ｜ https://docs.exaone.ai/\n雄安国际 TOKEN 服务平台（个人 1 亿 Tokens） ｜ https://xatokenhub.com/\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整",
+ "brief": "【AI 优惠雷达】12-09 15:33\n\n■ 新活动\nTrae（字节）：扣子升级 TRAE 轻量版：登录积分翻倍 ｜ https://docs.coze.cn/coze-brand-upgrade-for-personal\nQoder MiniMax M4 限时免费 5 天 ｜ 剩 3 天 ｜ https://docs.qoder.cn/events/minimax-m4-discount\n\n■ 即将截止\n智谱 × 杭州 Coding 计划 ｜ 今天截止 ｜ https://docs.bigmodel.cn/cn/coding-plan/hangzhou-rules\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整",
  "brief_meta": {
-  "chars": 250,
+  "chars": 314,
   "dropped": 0,
-  "items": 4,
+  "items": 3,
   "blocks": {
-   "新增免费资源": 4
+   "新活动": 2,
+   "即将截止": 1
   },
   "limit": 1500
  },
  "should_push": true,
- "report_md": "# AI 优惠雷达 · 2026-12-08（16:04）\n\n### 新增免费资源 4 条\n\n- ChatflowsAI〔公益站、每日签到 50 站内刀、邀请码注册、LINUX DO、GPT-6.2、Sub2API〕\n  GPT-6.2 系列公益站 · 每天北京时间 12:00 起可签到领 50 站内刀 · 注册邀请码在 LINUX DO CDK 用 LDC 兑换｜额度：签到 50（site-usd）\n  来源 https://github.com/panxunying/ai-coding-welfare\n  官方 https://ai.chatflowsai.com/\n\n- OpenMinds〔公益站、每日领取 200 站内刀、福利码、无需邀请码、Codex、GPT、Sub2API〕\n  Codex（GPT）公益站 · 每天北京时间 0 点起「每日领取」把余额补满到 200 站内刀（不累积）· 每天两场 TG 福利码 · 无需邀请码\n  来源 https://github.com/panxunying/ai-coding-welfare\n  官方 https://openminds.one/\n\n- LG EXAONE API Platform（K-EXAONE）〔LG AI 研究院（LG AI Research）·免费层〕\n  API 现免费开放，K-EXAONE（750B/激活 31B、512K 上下文）与 EXAONE Tabular 均可调用；每日 86,400 次、每分钟 60 次上限。\n  来源 https://token-fbi.com/table/\n  官方 https://docs.exaone.ai/\n\n- 雄安国际 TOKEN 服务平台（个人 1 亿 Tokens）〔雄安智算科技 × 中国移动·注册赠送〕\n  注册实名后 0 元订购个人 Free 档领 1 亿 Tokens（折算额度，对标 100 元/月 Max 档），仅限一次、有效期 1 个月；额度按模型抵扣系数折算（DeepSeek-V4-Flash 约 0.6×、Kimi-K2.6 约 15×）。\n  来源 https://token-fbi.com/table/\n  官方 https://xatokenhub.com/\n\n### 免费站状态变化 2 条\n\n- 2026-12-08 01:58｜新收录 OpenMinds：每日额度池 200 站内刀\n- 2026-12-07 09:11｜新收录 ChatflowsAI：每日签到 50 站内刀\n\n### 来源异常\n\n- DevTk.AI：解析到 0 条，疑似页面结构变动\n\n"
+ "report_md": "# AI 优惠雷达 · 2026-12-09（15:33）\n\n### 新活动 2 条\n\n- Qoder MiniMax M4 限时免费 5 天｜截止 2026-12-12\n  每日专属免费额度，0× 计费不耗 Credits\n  来源 https://aitkradar.cn/deals/manual-qoder-minimax-m4-free5/\n  官方 https://docs.qoder.cn/events/minimax-m4-discount\n\n- Trae（字节）：扣子升级 TRAE 轻量版：登录积分翻倍｜截止 2026-12-15\n  每日登录领 120 积分，每账号 1 次\n  来源 https://aitkradar.cn/deals/manual-trae-lite-login-double/\n  官方 https://docs.coze.cn/coze-brand-upgrade-for-personal\n\n### 即将截止 1 条\n\n- 智谱 × 杭州 Coding 计划 — 2026-12-09（今天截止）\n  个人季卡 44% · 年卡 51%｜55% 只给上城区企业；个人需杭州社保或在校证明，一人一次\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://docs.bigmodel.cn/cn/coding-plan/hangzhou-rules\n\n### 来源异常\n\n- DevTk.AI：解析到 0 条，疑似页面结构变动\n\n"
 }

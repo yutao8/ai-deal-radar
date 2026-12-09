@@ -1,13 +1,35 @@
 {
  "stage": 2,
  "title": "筛选去重：剔除非当前有效条目，跨站同活动合并为一条",
- "generated_at": "2026-12-08T16:04:11+08:00",
- "count": 270,
+ "generated_at": "2026-12-09T15:33:25+08:00",
+ "count": 272,
  "split": {
-  "deal": 30,
+  "deal": 32,
   "res": 240
  },
  "items": [
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-minimax-m4-free5/",
+   "src": "aitkradar",
+   "kind": "deal",
+   "title": "Qoder MiniMax M4 限时免费 5 天",
+   "cat": "免费额度",
+   "detail": "每日专属免费额度，0× 计费不耗 Credits",
+   "deadline": "2026-12-12",
+   "basis": "https://docs.qoder.cn/events/minimax-m4-discount",
+   "link_source": "https://aitkradar.cn/deals/manual-qoder-minimax-m4-free5/",
+   "link_vendor": "https://docs.qoder.cn/events/minimax-m4-discount",
+   "days_left": 3,
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-qoder-minimax-m4-free5/"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "AI价格雷达"
+  },
   {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-ds41free/",
    "src": "aitkradar",
@@ -27,6 +49,28 @@
    ],
    "is_new": false,
    "notify": false,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-trae-lite-login-double/",
+   "src": "aitkradar",
+   "kind": "deal",
+   "title": "Trae（字节）：扣子升级 TRAE 轻量版：登录积分翻倍",
+   "cat": "免费额度",
+   "detail": "每日登录领 120 积分，每账号 1 次",
+   "deadline": "2026-12-15",
+   "basis": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
+   "link_source": "https://aitkradar.cn/deals/manual-trae-lite-login-double/",
+   "link_vendor": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-trae-lite-login-double/"
+   ],
+   "is_new": true,
+   "notify": true,
    "src_name": "AI价格雷达",
    "days_left": null
   },
@@ -2053,8 +2097,8 @@
    "keys": [
     "welfare:site:chatflowsai"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "ai-coding-welfare",
    "days_left": null
   },
@@ -2075,8 +2119,8 @@
    "keys": [
     "welfare:site:openminds"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "ai-coding-welfare",
    "days_left": null
   },
@@ -4629,8 +4673,8 @@
    "keys": [
     "tokfbi:lgexaoneapiplatform（kexaone）"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "Token FBI",
    "days_left": null
   },
@@ -4807,8 +4851,8 @@
    "keys": [
     "tokfbi:雄安国际token服务平台（个人1亿tokens）"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "Token FBI",
    "days_left": null
   },
@@ -4957,7 +5001,7 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://docs.bigmodel.cn/cn/coding-plan/hangzhou-rules",
-   "days_left": 1,
+   "days_left": 0,
    "srcs": [
     "tokentab"
    ],
@@ -4965,7 +5009,7 @@
     "tokentab:glm-hangzhou"
    ],
    "is_new": false,
-   "notify": false,
+   "notify": true,
    "src_name": "TokenTab 次元塔"
   },
   {

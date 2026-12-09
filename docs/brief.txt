@@ -1,9 +1,10 @@
-【AI 优惠雷达】12-08 16:04
+【AI 优惠雷达】12-09 15:33
 
-■ 新增免费资源
-ChatflowsAI ｜ https://ai.chatflowsai.com/
-OpenMinds ｜ https://openminds.one/
-LG EXAONE API Platform（K-EXAONE） ｜ https://docs.exaone.ai/
-雄安国际 TOKEN 服务平台（个人 1 亿 Tokens） ｜ https://xatokenhub.com/
+■ 新活动
+Trae（字节）：扣子升级 TRAE 轻量版：登录积分翻倍 ｜ https://docs.coze.cn/coze-brand-upgrade-for-personal
+Qoder MiniMax M4 限时免费 5 天 ｜ 剩 3 天 ｜ https://docs.qoder.cn/events/minimax-m4-discount
+
+■ 即将截止
+智谱 × 杭州 Coding 计划 ｜ 今天截止 ｜ https://docs.bigmodel.cn/cn/coding-plan/hangzhou-rules
 
 ⚠ 来源异常：DevTk.AI，本次结果可能不完整

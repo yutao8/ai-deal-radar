@@ -387,7 +387,9 @@
   "welfare:site:chatflowsai": "2026-12-08",
   "welfare:site:openminds": "2026-12-08",
   "tokfbi:lgexaoneapiplatform（kexaone）": "2026-12-08",
-  "tokfbi:雄安国际token服务平台（个人1亿tokens）": "2026-12-08"
+  "tokfbi:雄安国际token服务平台（个人1亿tokens）": "2026-12-08",
+  "aitkradar:https://aitkradar.cn/deals/manual-qoder-minimax-m4-free5/": "2026-12-09",
+  "aitkradar:https://aitkradar.cn/deals/manual-trae-lite-login-double/": "2026-12-09"
  },
  "expiring_notified": {
   "tokfbi:workbuddy": 0,
@@ -403,8 +405,9 @@
   "tokentab:tencent-hy4-half": 0,
   "tokentab:bailian-tp": 0,
   "tokfbi:千问办公（qwenwork，阿里）": 3,
-  "tokentab:glm-hangzhou": 3
+  "tokentab:glm-hangzhou": 0,
+  "aitkradar:https://aitkradar.cn/deals/manual-qoder-minimax-m4-free5/": 3
  },
- "last_run": "2026-12-08T16:04:11+08:00",
+ "last_run": "2026-12-09T15:33:25+08:00",
  "first_run": "2026-10-30T14:13:34+08:00"
 }
