@@ -1,16 +1,15 @@
 {
  "stage": 3,
  "title": "文案：手机可读纯文本，推送端直接发送",
- "generated_at": "2026-12-09T15:33:25+08:00",
+ "generated_at": "2026-12-10T19:10:17+08:00",
  "meta": {
-  "chars": 314,
+  "chars": 141,
   "dropped": 0,
-  "items": 3,
+  "items": 2,
   "blocks": {
-   "新活动": 2,
-   "即将截止": 1
+   "新增免费资源": 2
   },
   "limit": 1500
  },
- "brief": "【AI 优惠雷达】12-09 15:33\n\n■ 新活动\nTrae（字节）：扣子升级 TRAE 轻量版：登录积分翻倍 ｜ https://docs.coze.cn/coze-brand-upgrade-for-personal\nQoder MiniMax M4 限时免费 5 天 ｜ 剩 3 天 ｜ https://docs.qoder.cn/events/minimax-m4-discount\n\n■ 即将截止\n智谱 × 杭州 Coding 计划 ｜ 今天截止 ｜ https://docs.bigmodel.cn/cn/coding-plan/hangzhou-rules\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
+ "brief": "【AI 优惠雷达】12-10 19:10\n\n■ 新增免费资源\nKEY RUO ｜ https://www.keyruo.com/\nJigsawStack（结构化输出 API） ｜ https://jigsawstack.com/\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
 }

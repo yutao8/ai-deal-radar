@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T15:33:25+08:00",
- "total": 272,
+ "generated_at": "2026-12-10T19:10:17+08:00",
+ "total": 273,
  "items": [
   {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-minimax-m4-free5/",
@@ -13,15 +13,15 @@
    "basis": "https://docs.qoder.cn/events/minimax-m4-discount",
    "link_source": "https://aitkradar.cn/deals/manual-qoder-minimax-m4-free5/",
    "link_vendor": "https://docs.qoder.cn/events/minimax-m4-discount",
-   "days_left": 3,
+   "days_left": 2,
    "srcs": [
     "aitkradar"
    ],
    "keys": [
     "aitkradar:https://aitkradar.cn/deals/manual-qoder-minimax-m4-free5/"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "AI价格雷达"
   },
   {
@@ -63,8 +63,8 @@
    "keys": [
     "aitkradar:https://aitkradar.cn/deals/manual-trae-lite-login-double/"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "AI价格雷达",
    "days_left": null
   },
@@ -2075,6 +2075,28 @@
    "days_left": null
   },
   {
+   "key": "welfare:site:keyruo",
+   "src": "welfare",
+   "kind": "res",
+   "title": "KEY RUO",
+   "cat": "公益站、进群领 100 积分、每日签到、无需邀请码、LINUX DO 登录、Telegram、Claude Code、C",
+   "detail": "keyruo 公益站（Sub2API）· 进 TG 群私聊机器人领 100 积分兑换码，每天签到 +100 积分、连签满 3 天起每次 +300 · 无需注册邀请码，可用 LINUX DO 登录｜额度：注册 100／签到 100（point）",
+   "deadline": "",
+   "basis": "https://www.keyruo.com",
+   "link_source": "https://github.com/panxunying/ai-coding-welfare",
+   "link_vendor": "https://www.keyruo.com/",
+   "srcs": [
+    "welfare"
+   ],
+   "keys": [
+    "welfare:site:keyruo"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "ai-coding-welfare",
+   "days_left": null
+  },
+  {
    "key": "welfare:site:chatflowsai",
    "src": "welfare",
    "kind": "res",
@@ -3816,7 +3838,7 @@
    "deadline": "2026-12-31",
    "basis": "",
    "link_source": "https://token-fbi.com/table/",
-   "link_vendor": "https://www.codebuddy.cn/events/",
+   "link_vendor": "https://www.workbuddy.cn/events/",
    "srcs": [
     "tokfbi"
    ],
@@ -4851,6 +4873,28 @@
    "days_left": null
   },
   {
+   "key": "tokfbi:jigsawstack（结构化输出api）",
+   "src": "tokfbi",
+   "kind": "res",
+   "title": "JigsawStack（结构化输出 API）",
+   "cat": "JigsawStack·免费层",
+   "detail": "免费层 $0/月：每月 100 万 tokens、全模型可用；限 1 项目 1 成员、日志留存 2 天，页脚须挂官方徽章。",
+   "deadline": "",
+   "basis": "https://jigsawstack.com/pricing",
+   "link_source": "https://token-fbi.com/table/",
+   "link_vendor": "https://jigsawstack.com/",
+   "srcs": [
+    "tokfbi"
+   ],
+   "keys": [
+    "tokfbi:jigsawstack（结构化输出api）"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "Token FBI",
+   "days_left": null
+  },
+  {
    "key": "tokentab:wb-invite",
    "src": "tokentab",
    "kind": "res",
@@ -4983,28 +5027,6 @@
    "notify": false,
    "src_name": "TokenTab 次元塔",
    "days_left": null
-  },
-  {
-   "key": "tokentab:glm-hangzhou",
-   "src": "tokentab",
-   "kind": "deal",
-   "title": "智谱 × 杭州 Coding 计划",
-   "cat": "Agent/编程助手",
-   "detail": "个人季卡 44% · 年卡 51%｜55% 只给上城区企业；个人需杭州社保或在校证明，一人一次",
-   "deadline": "2026-12-09",
-   "basis": "",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://docs.bigmodel.cn/cn/coding-plan/hangzhou-rules",
-   "days_left": 0,
-   "srcs": [
-    "tokentab"
-   ],
-   "keys": [
-    "tokentab:glm-hangzhou"
-   ],
-   "is_new": false,
-   "notify": true,
-   "src_name": "TokenTab 次元塔"
   },
   {
    "key": "tokentab:kimi-code",
