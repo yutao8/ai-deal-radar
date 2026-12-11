@@ -1,11 +1,11 @@
 {
  "stage": 2,
  "title": "筛选去重：剔除非当前有效条目，跨站同活动合并为一条",
- "generated_at": "2026-12-10T19:10:17+08:00",
- "count": 273,
+ "generated_at": "2026-12-11T19:57:30+08:00",
+ "count": 274,
  "split": {
   "deal": 31,
-  "res": 242
+  "res": 243
  },
  "items": [
   {
@@ -19,7 +19,7 @@
    "basis": "https://docs.qoder.cn/events/minimax-m4-discount",
    "link_source": "https://aitkradar.cn/deals/manual-qoder-minimax-m4-free5/",
    "link_vendor": "https://docs.qoder.cn/events/minimax-m4-discount",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "aitkradar"
    ],
@@ -41,6 +41,7 @@
    "basis": "https://www.workbuddy.cn/",
    "link_source": "https://aitkradar.cn/deals/manual-workbuddy-ds41free/",
    "link_vendor": "https://www.workbuddy.cn/",
+   "days_left": 3,
    "srcs": [
     "aitkradar"
    ],
@@ -48,9 +49,8 @@
     "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-ds41free/"
    ],
    "is_new": false,
-   "notify": false,
-   "src_name": "AI价格雷达",
-   "days_left": null
+   "notify": true,
+   "src_name": "AI价格雷达"
   },
   {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-trae-lite-login-double/",
@@ -2096,6 +2096,28 @@
    ],
    "keys": [
     "welfare:site:keyruo"
+   ],
+   "is_new": false,
+   "notify": false,
+   "src_name": "ai-coding-welfare",
+   "days_left": null
+  },
+  {
+   "key": "welfare:site:muse",
+   "src": "welfare",
+   "kind": "res",
+   "title": "Muse",
+   "cat": "Meta、个人 AI 智能体、10 亿 Muse tokens、邀请码 DFG0E3、48 小时内兑换、云端 Linux",
+   "detail": "Meta 个人 AI 智能体（Web / iOS / Android）· 加入后 48 小时内在 Settings 兑换邀请码 DFG0E3，双方各得 10 亿（1B）Muse tokens｜额度：注册 1000000000（tokens）",
+   "deadline": "",
+   "basis": "https://muse.ai",
+   "link_source": "https://github.com/panxunying/ai-coding-welfare",
+   "link_vendor": "https://muse.ai/",
+   "srcs": [
+    "welfare"
+   ],
+   "keys": [
+    "welfare:site:muse"
    ],
    "is_new": true,
    "notify": true,
@@ -4895,8 +4917,8 @@
    "keys": [
     "tokfbi:jigsawstack（结构化输出api）"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "Token FBI",
    "days_left": null
   },

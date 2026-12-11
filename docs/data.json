@@ -1,50 +1,32 @@
 {
  "schema": 2,
  "source": "docs/deals.xml",
- "generated_at": "2026-12-10T19:10:17+08:00",
- "generated_date": "2026-12-10",
+ "generated_at": "2026-12-11T19:57:30+08:00",
+ "generated_date": "2026-12-11",
  "near_days": 3,
  "has_changes": true,
  "counts": {
-  "total": 273,
-  "new": 2,
+  "total": 274,
+  "new": 1,
   "new_deals": 0,
-  "new_resources": 2,
-  "expiring": 1,
-  "expiring_new": 0,
+  "new_resources": 1,
+  "expiring": 2,
+  "expiring_new": 1,
   "failed_sources": 1
  },
  "new_deals": [],
  "new_resources": [
   {
-   "key": "welfare:site:keyruo",
-   "title": "KEY RUO",
-   "detail": "keyruo 公益站（Sub2API）· 进 TG 群私聊机器人领 100 积分兑换码，每天签到 +100 积分、连签满 3 天起每次 +300 · 无需注册邀请码，可用 LINUX DO 登录｜额度：注册 100／签到 100（point）",
-   "cat": "公益站、进群领 100 积分、每日签到、无需邀请码、LINUX DO 登录、Telegram、Claude Code、C",
-   "link": "https://www.keyruo.com/",
+   "key": "welfare:site:muse",
+   "title": "Muse",
+   "detail": "Meta 个人 AI 智能体（Web / iOS / Android）· 加入后 48 小时内在 Settings 兑换邀请码 DFG0E3，双方各得 10 亿（1B）Muse tokens｜额度：注册 1000000000（tokens）",
+   "cat": "Meta、个人 AI 智能体、10 亿 Muse tokens、邀请码 DFG0E3、48 小时内兑换、云端 Linux",
+   "link": "https://muse.ai/",
    "link_source": "https://github.com/panxunying/ai-coding-welfare",
-   "link_vendor": "https://www.keyruo.com/",
+   "link_vendor": "https://muse.ai/",
    "src_name": "ai-coding-welfare",
    "srcs": [
     "welfare"
-   ],
-   "deadline": "",
-   "kind": "res",
-   "days_left": null,
-   "is_new": true,
-   "notify": true
-  },
-  {
-   "key": "tokfbi:jigsawstack（结构化输出api）",
-   "title": "JigsawStack（结构化输出 API）",
-   "detail": "免费层 $0/月：每月 100 万 tokens、全模型可用；限 1 项目 1 成员、日志留存 2 天，页脚须挂官方徽章。",
-   "cat": "JigsawStack·免费层",
-   "link": "https://jigsawstack.com/",
-   "link_source": "https://token-fbi.com/table/",
-   "link_vendor": "https://jigsawstack.com/",
-   "src_name": "Token FBI",
-   "srcs": [
-    "tokfbi"
    ],
    "deadline": "",
    "kind": "res",
@@ -68,17 +50,54 @@
    ],
    "deadline": "2026-12-12",
    "kind": "deal",
-   "days_left": 2,
+   "days_left": 1,
    "is_new": false,
    "notify": false
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-ds41free/",
+   "title": "腾讯云：WorkBuddy 国际版 DS V4.1 Flash 免费两周",
+   "detail": "12月1日至14日免费使用",
+   "cat": "免费额度",
+   "link": "https://www.workbuddy.cn/",
+   "link_source": "https://aitkradar.cn/deals/manual-workbuddy-ds41free/",
+   "link_vendor": "https://www.workbuddy.cn/",
+   "src_name": "AI价格雷达",
+   "srcs": [
+    "aitkradar"
+   ],
+   "deadline": "2026-12-14",
+   "kind": "deal",
+   "days_left": 3,
+   "is_new": false,
+   "notify": true
   }
  ],
- "expiring_new": [],
+ "expiring_new": [
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-ds41free/",
+   "title": "腾讯云：WorkBuddy 国际版 DS V4.1 Flash 免费两周",
+   "detail": "12月1日至14日免费使用",
+   "cat": "免费额度",
+   "link": "https://www.workbuddy.cn/",
+   "link_source": "https://aitkradar.cn/deals/manual-workbuddy-ds41free/",
+   "link_vendor": "https://www.workbuddy.cn/",
+   "src_name": "AI价格雷达",
+   "srcs": [
+    "aitkradar"
+   ],
+   "deadline": "2026-12-14",
+   "kind": "deal",
+   "days_left": 3,
+   "is_new": false,
+   "notify": true
+  }
+ ],
  "events": [
   {
-   "at": "2026-12-09T08:36:41.326Z",
+   "at": "2026-12-11T03:15:19.751Z",
    "type": "site_added",
-   "text": "新收录 KEY RUO：注册送 100 积分，每日签到 100 积分",
+   "text": "新收录 Muse：注册送 1B tokens",
    "severity": "major"
   }
  ],
@@ -89,16 +108,17 @@
    "reason": "解析到 0 条，疑似页面结构变动"
   }
  ],
- "brief": "【AI 优惠雷达】12-10 19:10\n\n■ 新增免费资源\nKEY RUO ｜ https://www.keyruo.com/\nJigsawStack（结构化输出 API） ｜ https://jigsawstack.com/\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整",
+ "brief": "【AI 优惠雷达】12-11 19:57\n\n■ 即将截止\n腾讯云：WorkBuddy 国际版 DS V4.1 Flash 免费两周 ｜ 剩 3 天 ｜ https://www.workbuddy.cn/\n\n■ 新增免费资源\nMuse ｜ https://muse.ai/\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整",
  "brief_meta": {
-  "chars": 141,
+  "chars": 162,
   "dropped": 0,
   "items": 2,
   "blocks": {
-   "新增免费资源": 2
+   "即将截止": 1,
+   "新增免费资源": 1
   },
   "limit": 1500
  },
  "should_push": true,
- "report_md": "# AI 优惠雷达 · 2026-12-10（19:10）\n\n### 新增免费资源 2 条\n\n- KEY RUO〔公益站、进群领 100 积分、每日签到、无需邀请码、LINUX DO 登录、Telegram、Claude Code、C〕\n  keyruo 公益站（Sub2API）· 进 TG 群私聊机器人领 100 积分兑换码，每天签到 +100 积分、连签满 3 天起每次 +300 · 无需注册邀请码，可用 LINUX DO 登录｜额度：注册 100／签到 100（point）\n  来源 https://github.com/panxunying/ai-coding-welfare\n  官方 https://www.keyruo.com/\n\n- JigsawStack（结构化输出 API）〔JigsawStack·免费层〕\n  免费层 $0/月：每月 100 万 tokens、全模型可用；限 1 项目 1 成员、日志留存 2 天，页脚须挂官方徽章。\n  来源 https://token-fbi.com/table/\n  官方 https://jigsawstack.com/\n\n### 免费站状态变化 1 条\n\n- 2026-12-09 08:36｜新收录 KEY RUO：注册送 100 积分，每日签到 100 积分\n\n### 来源异常\n\n- DevTk.AI：解析到 0 条，疑似页面结构变动\n\n"
+ "report_md": "# AI 优惠雷达 · 2026-12-11（19:57）\n\n### 即将截止 1 条\n\n- 腾讯云：WorkBuddy 国际版 DS V4.1 Flash 免费两周 — 2026-12-14（剩 3 天）\n  12月1日至14日免费使用\n  来源 https://aitkradar.cn/deals/manual-workbuddy-ds41free/\n  官方 https://www.workbuddy.cn/\n\n### 新增免费资源 1 条\n\n- Muse〔Meta、个人 AI 智能体、10 亿 Muse tokens、邀请码 DFG0E3、48 小时内兑换、云端 Linux〕\n  Meta 个人 AI 智能体（Web / iOS / Android）· 加入后 48 小时内在 Settings 兑换邀请码 DFG0E3，双方各得 10 亿（1B）Muse tokens｜额度：注册 1000000000（tokens）\n  来源 https://github.com/panxunying/ai-coding-welfare\n  官方 https://muse.ai/\n\n### 免费站状态变化 1 条\n\n- 2026-12-11 03:15｜新收录 Muse：注册送 1B tokens\n\n### 来源异常\n\n- DevTk.AI：解析到 0 条，疑似页面结构变动\n\n"
 }

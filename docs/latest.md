@@ -1,20 +1,22 @@
-# AI 优惠雷达 · 2026-12-10（19:10）
+# AI 优惠雷达 · 2026-12-11（19:57）
 
-### 新增免费资源 2 条
+### 即将截止 1 条
 
-- KEY RUO〔公益站、进群领 100 积分、每日签到、无需邀请码、LINUX DO 登录、Telegram、Claude Code、C〕
-  keyruo 公益站（Sub2API）· 进 TG 群私聊机器人领 100 积分兑换码，每天签到 +100 积分、连签满 3 天起每次 +300 · 无需注册邀请码，可用 LINUX DO 登录｜额度：注册 100／签到 100（point）
+- 腾讯云：WorkBuddy 国际版 DS V4.1 Flash 免费两周 — 2026-12-14（剩 3 天）
+  12月1日至14日免费使用
+  来源 https://aitkradar.cn/deals/manual-workbuddy-ds41free/
+  官方 https://www.workbuddy.cn/
+
+### 新增免费资源 1 条
+
+- Muse〔Meta、个人 AI 智能体、10 亿 Muse tokens、邀请码 DFG0E3、48 小时内兑换、云端 Linux〕
+  Meta 个人 AI 智能体（Web / iOS / Android）· 加入后 48 小时内在 Settings 兑换邀请码 DFG0E3，双方各得 10 亿（1B）Muse tokens｜额度：注册 1000000000（tokens）
   来源 https://github.com/panxunying/ai-coding-welfare
-  官方 https://www.keyruo.com/
-
-- JigsawStack（结构化输出 API）〔JigsawStack·免费层〕
-  免费层 $0/月：每月 100 万 tokens、全模型可用；限 1 项目 1 成员、日志留存 2 天，页脚须挂官方徽章。
-  来源 https://token-fbi.com/table/
-  官方 https://jigsawstack.com/
+  官方 https://muse.ai/
 
 ### 免费站状态变化 1 条
 
-- 2026-12-09 08:36｜新收录 KEY RUO：注册送 100 积分，每日签到 100 积分
+- 2026-12-11 03:15｜新收录 Muse：注册送 1B tokens
 
 ### 来源异常
 
