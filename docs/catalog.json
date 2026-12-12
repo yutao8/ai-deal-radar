@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T19:57:30+08:00",
- "total": 274,
+ "generated_at": "2026-12-12T20:13:58+08:00",
+ "total": 267,
  "items": [
   {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-minimax-m4-free5/",
@@ -13,7 +13,7 @@
    "basis": "https://docs.qoder.cn/events/minimax-m4-discount",
    "link_source": "https://aitkradar.cn/deals/manual-qoder-minimax-m4-free5/",
    "link_vendor": "https://docs.qoder.cn/events/minimax-m4-discount",
-   "days_left": 1,
+   "days_left": 0,
    "srcs": [
     "aitkradar"
    ],
@@ -21,7 +21,7 @@
     "aitkradar:https://aitkradar.cn/deals/manual-qoder-minimax-m4-free5/"
    ],
    "is_new": false,
-   "notify": false,
+   "notify": true,
    "src_name": "AI价格雷达"
   },
   {
@@ -35,7 +35,7 @@
    "basis": "https://www.workbuddy.cn/",
    "link_source": "https://aitkradar.cn/deals/manual-workbuddy-ds41free/",
    "link_vendor": "https://www.workbuddy.cn/",
-   "days_left": 3,
+   "days_left": 2,
    "srcs": [
     "aitkradar"
    ],
@@ -43,7 +43,7 @@
     "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-ds41free/"
    ],
    "is_new": false,
-   "notify": true,
+   "notify": false,
    "src_name": "AI价格雷达"
   },
   {
@@ -57,6 +57,7 @@
    "basis": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
    "link_source": "https://aitkradar.cn/deals/manual-trae-lite-login-double/",
    "link_vendor": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
+   "days_left": 3,
    "srcs": [
     "aitkradar"
    ],
@@ -64,9 +65,8 @@
     "aitkradar:https://aitkradar.cn/deals/manual-trae-lite-login-double/"
    ],
    "is_new": false,
-   "notify": false,
-   "src_name": "AI价格雷达",
-   "days_left": null
+   "notify": true,
+   "src_name": "AI价格雷达"
   },
   {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-trae-kuka-t-free/",
@@ -2075,6 +2075,28 @@
    "days_left": null
   },
   {
+   "key": "welfare:site:penguin",
+   "src": "welfare",
+   "kind": "res",
+   "title": "Penguin Go",
+   "cat": "免费额度、每日签到、人民币计价、Gemini、DeepSeek、Anthropic 兼容、OpenAI 兼容、MMSP",
+   "detail": "PenguinHarness 官方模型网关（penguin）· 注册送 ¥10 通用 + ¥40 Gemini 专用额度，每日签到领 ¥100，邀新审核通过后再各得 ¥10 通用 + ¥40 Gemini｜额度：注册 50／签到 100（cny）",
+   "deadline": "",
+   "basis": "https://go.penguin.ooo",
+   "link_source": "https://github.com/panxunying/ai-coding-welfare",
+   "link_vendor": "https://go.penguin.ooo/",
+   "srcs": [
+    "welfare"
+   ],
+   "keys": [
+    "welfare:site:penguin"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "ai-coding-welfare",
+   "days_left": null
+  },
+  {
    "key": "welfare:site:keyruo",
    "src": "welfare",
    "kind": "res",
@@ -2113,8 +2135,8 @@
    "keys": [
     "welfare:site:muse"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "ai-coding-welfare",
    "days_left": null
   },
@@ -2728,7 +2750,7 @@
    "deadline": "",
    "basis": "",
    "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
-   "link_vendor": "https://cloud.baidu.com/product/wenxinworkshop",
+   "link_vendor": "https://cloud.baidu.com/product/qianfan.html",
    "srcs": [
     "freehub"
    ],
@@ -2860,7 +2882,7 @@
    "deadline": "",
    "basis": "",
    "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
-   "link_vendor": "https://xinghuo.xfyun.cn/",
+   "link_vendor": "https://maas.xfyun.cn/",
    "srcs": [
     "freehub"
    ],
@@ -2904,7 +2926,7 @@
    "deadline": "",
    "basis": "",
    "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
-   "link_vendor": "https://www.ctyun.cn/",
+   "link_vendor": "https://ctxirang.ctyun.cn/",
    "srcs": [
     "freehub"
    ],
@@ -2926,56 +2948,12 @@
    "deadline": "",
    "basis": "",
    "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
-   "link_vendor": "https://signin.sensecore.cn/",
+   "link_vendor": "https://www.sensenova.cn/",
    "srcs": [
     "freehub"
    ],
    "keys": [
     "freehub:商汤大装置（sensenova）"
-   ],
-   "is_new": false,
-   "notify": false,
-   "src_name": "FreeLLM-API-KeyHub",
-   "days_left": null
-  },
-  {
-   "key": "freehub:dmxapi",
-   "src": "freehub",
-   "kind": "res",
-   "title": "DMXAPI",
-   "cat": "免费额度",
-   "detail": "",
-   "deadline": "",
-   "basis": "",
-   "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
-   "link_vendor": "https://www.dmxapi.cn/",
-   "srcs": [
-    "freehub"
-   ],
-   "keys": [
-    "freehub:dmxapi"
-   ],
-   "is_new": false,
-   "notify": false,
-   "src_name": "FreeLLM-API-KeyHub",
-   "days_left": null
-  },
-  {
-   "key": "freehub:零一万物(01.ai)",
-   "src": "freehub",
-   "kind": "res",
-   "title": "零一万物 (01.AI)",
-   "cat": "免费额度",
-   "detail": "",
-   "deadline": "",
-   "basis": "",
-   "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
-   "link_vendor": "https://platform.lingyiwanwu.com/",
-   "srcs": [
-    "freehub"
-   ],
-   "keys": [
-    "freehub:零一万物(01.ai)"
    ],
    "is_new": false,
    "notify": false,
@@ -2992,7 +2970,7 @@
    "deadline": "",
    "basis": "",
    "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
-   "link_vendor": "https://ecloud.10086.cn/",
+   "link_vendor": "https://ecloud.10086.cn/portal/product/MaaS",
    "srcs": [
     "freehub"
    ],
@@ -3027,28 +3005,6 @@
    "days_left": null
   },
   {
-   "key": "freehub:昆仑万维",
-   "src": "freehub",
-   "kind": "res",
-   "title": "昆仑万维",
-   "cat": "免费额度",
-   "detail": "",
-   "deadline": "",
-   "basis": "",
-   "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
-   "link_vendor": "https://model-platform.tiangong.cn/",
-   "srcs": [
-    "freehub"
-   ],
-   "keys": [
-    "freehub:昆仑万维"
-   ],
-   "is_new": false,
-   "notify": false,
-   "src_name": "FreeLLM-API-KeyHub",
-   "days_left": null
-  },
-  {
    "key": "freehub:360智脑",
    "src": "freehub",
    "kind": "res",
@@ -3071,24 +3027,24 @@
    "days_left": null
   },
   {
-   "key": "freehub:云知声(山海)",
+   "key": "freehub:云知声(山海/maas)",
    "src": "freehub",
    "kind": "res",
-   "title": "云知声 (山海)",
+   "title": "云知声 (山海 / MaaS)",
    "cat": "免费额度",
    "detail": "",
    "deadline": "",
    "basis": "",
    "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
-   "link_vendor": "https://ai.unisound.com/",
+   "link_vendor": "https://maas.unisound.com/",
    "srcs": [
     "freehub"
    ],
    "keys": [
-    "freehub:云知声(山海)"
+    "freehub:云知声(山海/maas)"
    ],
-   "is_new": false,
-   "notify": false,
+   "is_new": true,
+   "notify": true,
    "src_name": "FreeLLM-API-KeyHub",
    "days_left": null
   },
@@ -3115,54 +3071,10 @@
    "days_left": null
   },
   {
-   "key": "freehub:anyscale",
+   "key": "freehub:digitalocean(gradientai/genai)",
    "src": "freehub",
    "kind": "res",
-   "title": "Anyscale",
-   "cat": "免费额度",
-   "detail": "",
-   "deadline": "",
-   "basis": "",
-   "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
-   "link_vendor": "https://anyscale.com/",
-   "srcs": [
-    "freehub"
-   ],
-   "keys": [
-    "freehub:anyscale"
-   ],
-   "is_new": false,
-   "notify": false,
-   "src_name": "FreeLLM-API-KeyHub",
-   "days_left": null
-  },
-  {
-   "key": "freehub:ncompass",
-   "src": "freehub",
-   "kind": "res",
-   "title": "NCompass",
-   "cat": "免费额度",
-   "detail": "",
-   "deadline": "",
-   "basis": "",
-   "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
-   "link_vendor": "https://ncompass.tech/",
-   "srcs": [
-    "freehub"
-   ],
-   "keys": [
-    "freehub:ncompass"
-   ],
-   "is_new": false,
-   "notify": false,
-   "src_name": "FreeLLM-API-KeyHub",
-   "days_left": null
-  },
-  {
-   "key": "freehub:digitalocean(genai)",
-   "src": "freehub",
-   "kind": "res",
-   "title": "DigitalOcean (GenAI)",
+   "title": "DigitalOcean (Gradient AI / GenAI)",
    "cat": "免费额度",
    "detail": "",
    "deadline": "",
@@ -3173,10 +3085,10 @@
     "freehub"
    ],
    "keys": [
-    "freehub:digitalocean(genai)"
+    "freehub:digitalocean(gradientai/genai)"
    ],
-   "is_new": false,
-   "notify": false,
+   "is_new": true,
+   "notify": true,
    "src_name": "FreeLLM-API-KeyHub",
    "days_left": null
   },
@@ -3269,28 +3181,6 @@
    "days_left": null
   },
   {
-   "key": "freehub:mistralai",
-   "src": "freehub",
-   "kind": "res",
-   "title": "Mistral AI",
-   "cat": "免费额度",
-   "detail": "",
-   "deadline": "",
-   "basis": "",
-   "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
-   "link_vendor": "https://console.mistral.ai/",
-   "srcs": [
-    "freehub"
-   ],
-   "keys": [
-    "freehub:mistralai"
-   ],
-   "is_new": false,
-   "notify": false,
-   "src_name": "FreeLLM-API-KeyHub",
-   "days_left": null
-  },
-  {
    "key": "freehub:modal",
    "src": "freehub",
    "kind": "res",
@@ -3306,50 +3196,6 @@
    ],
    "keys": [
     "freehub:modal"
-   ],
-   "is_new": false,
-   "notify": false,
-   "src_name": "FreeLLM-API-KeyHub",
-   "days_left": null
-  },
-  {
-   "key": "freehub:baseten",
-   "src": "freehub",
-   "kind": "res",
-   "title": "BaseTen",
-   "cat": "免费额度",
-   "detail": "",
-   "deadline": "",
-   "basis": "",
-   "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
-   "link_vendor": "https://baseten.co/",
-   "srcs": [
-    "freehub"
-   ],
-   "keys": [
-    "freehub:baseten"
-   ],
-   "is_new": false,
-   "notify": false,
-   "src_name": "FreeLLM-API-KeyHub",
-   "days_left": null
-  },
-  {
-   "key": "freehub:bentocloud",
-   "src": "freehub",
-   "kind": "res",
-   "title": "BentoCloud",
-   "cat": "免费额度",
-   "detail": "",
-   "deadline": "",
-   "basis": "",
-   "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
-   "link_vendor": "https://bentoml.com/cloud",
-   "srcs": [
-    "freehub"
-   ],
-   "keys": [
-    "freehub:bentocloud"
    ],
    "is_new": false,
    "notify": false,
@@ -3521,28 +3367,6 @@
    "days_left": null
   },
   {
-   "key": "freehub:mara",
-   "src": "freehub",
-   "kind": "res",
-   "title": "Mara",
-   "cat": "免费额度",
-   "detail": "",
-   "deadline": "",
-   "basis": "",
-   "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
-   "link_vendor": "https://mara.com/",
-   "srcs": [
-    "freehub"
-   ],
-   "keys": [
-    "freehub:mara"
-   ],
-   "is_new": false,
-   "notify": false,
-   "src_name": "FreeLLM-API-KeyHub",
-   "days_left": null
-  },
-  {
    "key": "freehub:poolside",
    "src": "freehub",
    "kind": "res",
@@ -3675,6 +3499,28 @@
    "days_left": null
   },
   {
+   "key": "freehub:opencsg传神",
+   "src": "freehub",
+   "kind": "res",
+   "title": "OpenCSG 传神",
+   "cat": "免费额度",
+   "detail": "",
+   "deadline": "",
+   "basis": "",
+   "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
+   "link_vendor": "https://opencsg.com/",
+   "srcs": [
+    "freehub"
+   ],
+   "keys": [
+    "freehub:opencsg传神"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "FreeLLM-API-KeyHub",
+   "days_left": null
+  },
+  {
    "key": "freehub:火山方舟codingplan",
    "src": "freehub",
    "kind": "res",
@@ -3697,24 +3543,24 @@
    "days_left": null
   },
   {
-   "key": "freehub:minimaxtokenplan(原编程套餐)",
+   "key": "freehub:minimaxmplan(原tokenplan/编程套餐)",
    "src": "freehub",
    "kind": "res",
-   "title": "MiniMax Token Plan (原编程套餐)",
+   "title": "MiniMax M Plan (原 Token Plan / 编程套餐)",
    "cat": "免费额度",
    "detail": "",
    "deadline": "",
    "basis": "",
    "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
-   "link_vendor": "https://minimaxi.com/",
+   "link_vendor": "https://minimax.cn/m-plan",
    "srcs": [
     "freehub"
    ],
    "keys": [
-    "freehub:minimaxtokenplan(原编程套餐)"
+    "freehub:minimaxmplan(原tokenplan/编程套餐)"
    ],
-   "is_new": false,
-   "notify": false,
+   "is_new": true,
+   "notify": true,
    "src_name": "FreeLLM-API-KeyHub",
    "days_left": null
   },
@@ -3750,7 +3596,7 @@
    "deadline": "",
    "basis": "",
    "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
-   "link_vendor": "https://cloud.tencent.com/product/hunyuan",
+   "link_vendor": "https://cloud.tencent.com/act/pro/tokenplan",
    "srcs": [
     "freehub"
    ],
@@ -3763,32 +3609,32 @@
    "days_left": null
   },
   {
-   "key": "freehub:科大讯飞星火codingplan",
+   "key": "freehub:科大讯飞星火codingplan(astron)",
    "src": "freehub",
    "kind": "res",
-   "title": "科大讯飞星火 Coding Plan",
+   "title": "科大讯飞星火 Coding Plan (Astron)",
    "cat": "免费额度",
    "detail": "",
    "deadline": "",
    "basis": "",
    "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
-   "link_vendor": "https://xinghuo.xfyun.cn/",
+   "link_vendor": "https://maas.xfyun.cn/packageSubscription/subscription",
    "srcs": [
     "freehub"
    ],
    "keys": [
-    "freehub:科大讯飞星火codingplan"
+    "freehub:科大讯飞星火codingplan(astron)"
    ],
-   "is_new": false,
-   "notify": false,
+   "is_new": true,
+   "notify": true,
    "src_name": "FreeLLM-API-KeyHub",
    "days_left": null
   },
   {
-   "key": "freehub:白嫖推荐top4",
+   "key": "freehub:白嫖推荐top5",
    "src": "freehub",
    "kind": "res",
-   "title": "白嫖推荐 TOP 4",
+   "title": "白嫖推荐 TOP 5",
    "cat": "免费额度",
    "detail": "",
    "deadline": "",
@@ -3799,10 +3645,10 @@
     "freehub"
    ],
    "keys": [
-    "freehub:白嫖推荐top4"
+    "freehub:白嫖推荐top5"
    ],
-   "is_new": false,
-   "notify": false,
+   "is_new": true,
+   "notify": true,
    "src_name": "FreeLLM-API-KeyHub",
    "days_left": null
   },
@@ -3812,7 +3658,7 @@
    "kind": "res",
    "title": "编程订阅推荐",
    "cat": "免费额度",
-   "detail": "管理这么多平台的免费API Key太麻烦？推荐使用以下项目，将所有Key统一接入和管理，实现额度最大化利用。",
+   "detail": "- **[One-API](https://github.com/songquanpeng/one-api)**：开源 API 接口管理与分发系统，统一管理多平台 Key。",
    "deadline": "",
    "basis": "",
    "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
@@ -4817,6 +4663,7 @@
    "basis": "",
    "link_source": "https://token-fbi.com/table/",
    "link_vendor": "https://www.teleai.com.cn/",
+   "days_left": 3,
    "srcs": [
     "tokfbi"
    ],
@@ -4824,9 +4671,8 @@
     "tokfbi:天翼ai开放平台（星辰xing4.1preview）"
    ],
    "is_new": false,
-   "notify": false,
-   "src_name": "Token FBI",
-   "days_left": null
+   "notify": true,
+   "src_name": "Token FBI"
   },
   {
    "key": "tokfbi:智谱autoclaw（澳龙）新用户注册送token",
@@ -5347,6 +5193,7 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://cloud.tencent.com/document/product/1823/140042",
+   "days_left": 3,
    "srcs": [
     "tokentab"
    ],
@@ -5354,9 +5201,8 @@
     "tokentab:tencent-tp-dec"
    ],
    "is_new": false,
-   "notify": false,
-   "src_name": "TokenTab 次元塔",
-   "days_left": null
+   "notify": true,
+   "src_name": "TokenTab 次元塔"
   },
   {
    "key": "tokentab:yuanqi",

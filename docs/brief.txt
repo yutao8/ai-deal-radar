@@ -1,9 +1,18 @@
-【AI 优惠雷达】12-11 19:57
+【AI 优惠雷达】12-12 20:13
 
 ■ 即将截止
-腾讯云：WorkBuddy 国际版 DS V4.1 Flash 免费两周 ｜ 剩 3 天 ｜ https://www.workbuddy.cn/
+Qoder MiniMax M4 限时免费 5 天 ｜ 今天截止 ｜ https://docs.qoder.cn/events/minimax-m4-discount
+Trae（字节）：扣子升级 TRAE 轻量版：登录积分翻倍 ｜ 剩 3 天 ｜ https://docs.coze.cn/coze-brand-upgrade-for-personal
+天翼 AI 开放平台（星辰 Xing4.1-Preview） ｜ 剩 3 天 ｜ https://www.teleai.com.cn/
+腾讯云 Token Plan 折扣季 ｜ 剩 3 天 ｜ https://cloud.tencent.com/document/product/1823/140042
 
 ■ 新增免费资源
-Muse ｜ https://muse.ai/
+Penguin Go ｜ https://go.penguin.ooo/
+云知声 (山海 / MaaS) ｜ https://maas.unisound.com/
+DigitalOcean (Gradient AI / GenAI) ｜ https://www.digitalocean.com/
+OpenCSG 传神 ｜ https://opencsg.com/
+MiniMax M Plan (原 Token Plan / 编程套餐) ｜ https://minimax.cn/m-plan
+科大讯飞星火 Coding Plan (Astron) ｜ https://maas.xfyun.cn/packageSubscription/subscription
+白嫖推荐 TOP 5 ｜ https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub
 
 ⚠ 来源异常：DevTk.AI，本次结果可能不完整

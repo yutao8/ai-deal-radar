@@ -392,7 +392,14 @@
   "aitkradar:https://aitkradar.cn/deals/manual-trae-lite-login-double/": "2026-12-09",
   "welfare:site:keyruo": "2026-12-10",
   "tokfbi:jigsawstack（结构化输出api）": "2026-12-10",
-  "welfare:site:muse": "2026-12-11"
+  "welfare:site:muse": "2026-12-11",
+  "welfare:site:penguin": "2026-12-12",
+  "freehub:云知声(山海/maas)": "2026-12-12",
+  "freehub:digitalocean(gradientai/genai)": "2026-12-12",
+  "freehub:opencsg传神": "2026-12-12",
+  "freehub:minimaxmplan(原tokenplan/编程套餐)": "2026-12-12",
+  "freehub:科大讯飞星火codingplan(astron)": "2026-12-12",
+  "freehub:白嫖推荐top5": "2026-12-12"
  },
  "expiring_notified": {
   "tokfbi:workbuddy": 0,
@@ -408,9 +415,12 @@
   "tokentab:tencent-hy4-half": 0,
   "tokentab:bailian-tp": 0,
   "tokfbi:千问办公（qwenwork，阿里）": 3,
-  "aitkradar:https://aitkradar.cn/deals/manual-qoder-minimax-m4-free5/": 3,
-  "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-ds41free/": 3
+  "aitkradar:https://aitkradar.cn/deals/manual-qoder-minimax-m4-free5/": 0,
+  "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-ds41free/": 3,
+  "aitkradar:https://aitkradar.cn/deals/manual-trae-lite-login-double/": 3,
+  "tokfbi:天翼ai开放平台（星辰xing4.1preview）": 3,
+  "tokentab:tencent-tp-dec": 3
  },
- "last_run": "2026-12-11T19:57:30+08:00",
+ "last_run": "2026-12-12T20:13:58+08:00",
  "first_run": "2026-10-30T14:13:34+08:00"
 }

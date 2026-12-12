@@ -1,16 +1,16 @@
 {
  "stage": 3,
  "title": "文案：手机可读纯文本，推送端直接发送",
- "generated_at": "2026-12-11T19:57:30+08:00",
+ "generated_at": "2026-12-12T20:13:58+08:00",
  "meta": {
-  "chars": 162,
+  "chars": 794,
   "dropped": 0,
-  "items": 2,
+  "items": 11,
   "blocks": {
-   "即将截止": 1,
-   "新增免费资源": 1
+   "即将截止": 4,
+   "新增免费资源": 7
   },
   "limit": 1500
  },
- "brief": "【AI 优惠雷达】12-11 19:57\n\n■ 即将截止\n腾讯云：WorkBuddy 国际版 DS V4.1 Flash 免费两周 ｜ 剩 3 天 ｜ https://www.workbuddy.cn/\n\n■ 新增免费资源\nMuse ｜ https://muse.ai/\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
+ "brief": "【AI 优惠雷达】12-12 20:13\n\n■ 即将截止\nQoder MiniMax M4 限时免费 5 天 ｜ 今天截止 ｜ https://docs.qoder.cn/events/minimax-m4-discount\nTrae（字节）：扣子升级 TRAE 轻量版：登录积分翻倍 ｜ 剩 3 天 ｜ https://docs.coze.cn/coze-brand-upgrade-for-personal\n天翼 AI 开放平台（星辰 Xing4.1-Preview） ｜ 剩 3 天 ｜ https://www.teleai.com.cn/\n腾讯云 Token Plan 折扣季 ｜ 剩 3 天 ｜ https://cloud.tencent.com/document/product/1823/140042\n\n■ 新增免费资源\nPenguin Go ｜ https://go.penguin.ooo/\n云知声 (山海 / MaaS) ｜ https://maas.unisound.com/\nDigitalOcean (Gradient AI / GenAI) ｜ https://www.digitalocean.com/\nOpenCSG 传神 ｜ https://opencsg.com/\nMiniMax M Plan (原 Token Plan / 编程套餐) ｜ https://minimax.cn/m-plan\n科大讯飞星火 Coding Plan (Astron) ｜ https://maas.xfyun.cn/packageSubscription/subscription\n白嫖推荐 TOP 5 ｜ https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
 }
