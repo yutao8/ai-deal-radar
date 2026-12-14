@@ -1,11 +1,11 @@
 {
  "stage": 2,
  "title": "筛选去重：剔除非当前有效条目，跨站同活动合并为一条",
- "generated_at": "2026-12-13T17:56:01+08:00",
- "count": 267,
+ "generated_at": "2026-12-14T18:34:57+08:00",
+ "count": 271,
  "split": {
   "deal": 31,
-  "res": 236
+  "res": 240
  },
  "items": [
   {
@@ -41,7 +41,7 @@
    "basis": "https://www.workbuddy.cn/",
    "link_source": "https://aitkradar.cn/deals/manual-workbuddy-ds41free/",
    "link_vendor": "https://www.workbuddy.cn/",
-   "days_left": 1,
+   "days_left": 0,
    "srcs": [
     "aitkradar"
    ],
@@ -49,7 +49,7 @@
     "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-ds41free/"
    ],
    "is_new": false,
-   "notify": false,
+   "notify": true,
    "src_name": "AI价格雷达"
   },
   {
@@ -63,7 +63,7 @@
    "basis": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
    "link_source": "https://aitkradar.cn/deals/manual-trae-lite-login-double/",
    "link_vendor": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "aitkradar"
    ],
@@ -85,6 +85,7 @@
    "basis": "https://docs.trae.cn/",
    "link_source": "https://aitkradar.cn/deals/manual-trae-kuka-t-free/",
    "link_vendor": "https://docs.trae.cn/",
+   "days_left": 3,
    "srcs": [
     "aitkradar"
    ],
@@ -92,9 +93,8 @@
     "aitkradar:https://aitkradar.cn/deals/manual-trae-kuka-t-free/"
    ],
    "is_new": false,
-   "notify": false,
-   "src_name": "AI价格雷达",
-   "days_left": null
+   "notify": true,
+   "src_name": "AI价格雷达"
   },
   {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-qbot-free/",
@@ -107,6 +107,7 @@
    "basis": "https://docs.qoder.cn/events/qbot",
    "link_source": "https://aitkradar.cn/deals/manual-qoder-qbot-free/",
    "link_vendor": "https://docs.qoder.cn/events/qbot",
+   "days_left": 3,
    "srcs": [
     "aitkradar"
    ],
@@ -114,9 +115,8 @@
     "aitkradar:https://aitkradar.cn/deals/manual-qoder-qbot-free/"
    ],
    "is_new": false,
-   "notify": false,
-   "src_name": "AI价格雷达",
-   "days_left": null
+   "notify": true,
+   "src_name": "AI价格雷达"
   },
   {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-task-rewards/",
@@ -462,14 +462,16 @@
    "link_source": "https://aitkradar.cn/deals/deal-volc-ark-97b5c1e5/",
    "link_vendor": "https://www.volcengine.com/activity/ark",
    "srcs": [
-    "aitkradar"
+    "aitkradar",
+    "tokentab"
    ],
    "keys": [
     "aitkradar:https://aitkradar.cn/deals/deal-volc-ark-97b5c1e5/",
-    "aitkradar:https://aitkradar.cn/deals/manual-volc-ds41-monthpack/"
+    "aitkradar:https://aitkradar.cn/deals/manual-volc-ds41-monthpack/",
+    "tokentab:ark-ds-flash-5off"
    ],
-   "is_new": false,
-   "notify": false,
+   "is_new": true,
+   "notify": true,
    "src_name": "AI价格雷达",
    "days_left": null
   },
@@ -2077,6 +2079,28 @@
    ],
    "is_new": false,
    "notify": false,
+   "src_name": "ai-coding-welfare",
+   "days_left": null
+  },
+  {
+   "key": "welfare:site:jarvis",
+   "src": "welfare",
+   "kind": "res",
+   "title": "贾维斯",
+   "cat": "公益站、每日签到、Codex、OpenAI Responses、GPT-6.1 Sol、GPT-6.3 Astra、GP",
+   "detail": "Codex 专用公益站 · 通过邀请链接注册后每日签到约 $300，支持 GPT-6.1 Sol / GPT-6.3 Astra｜额度：签到 300（usd）",
+   "deadline": "",
+   "basis": "https://jarvisai.to",
+   "link_source": "https://github.com/panxunying/ai-coding-welfare",
+   "link_vendor": "https://jarvisai.to/",
+   "srcs": [
+    "welfare"
+   ],
+   "keys": [
+    "welfare:site:jarvis"
+   ],
+   "is_new": true,
+   "notify": true,
    "src_name": "ai-coding-welfare",
    "days_left": null
   },
@@ -4669,7 +4693,7 @@
    "basis": "",
    "link_source": "https://token-fbi.com/table/",
    "link_vendor": "https://www.teleai.com.cn/",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "tokfbi"
    ],
@@ -4765,6 +4789,28 @@
    ],
    "is_new": false,
    "notify": false,
+   "src_name": "Token FBI",
+   "days_left": null
+  },
+  {
+   "key": "tokfbi:priorlabstabpfnapi（free档）",
+   "src": "tokfbi",
+   "kind": "res",
+   "title": "Prior Labs TabPFN API（Free 档）",
+   "cat": "Prior Labs·免费层",
+   "detail": "Free 档每日/每月各 500 万 tokens（新户前 14 天每月 2000 万），无截止日，含 TabPFN-4-Plus。",
+   "deadline": "",
+   "basis": "https://priorlabs.ai/pricing",
+   "link_source": "https://token-fbi.com/table/",
+   "link_vendor": "https://priorlabs.ai/pricing",
+   "srcs": [
+    "tokfbi"
+   ],
+   "keys": [
+    "tokfbi:priorlabstabpfnapi（free档）"
+   ],
+   "is_new": true,
+   "notify": true,
    "src_name": "Token FBI",
    "days_left": null
   },
@@ -5199,7 +5245,7 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://cloud.tencent.com/document/product/1823/140042",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "tokentab"
    ],
@@ -5273,6 +5319,28 @@
    ],
    "is_new": false,
    "notify": false,
+   "src_name": "TokenTab 次元塔",
+   "days_left": null
+  },
+  {
+   "key": "tokentab:ark-new-5off",
+   "src": "tokentab",
+   "kind": "res",
+   "title": "火山方舟 新客 5 折包",
+   "cat": "大模型 API",
+   "detail": "40 元 ≈ 880 万 Tokens｜仅新客一次，豆包 2.1 递减包 1 个月",
+   "deadline": "",
+   "basis": "",
+   "link_source": "https://www.tokentab.cn/deals.html",
+   "link_vendor": "https://www.volcengine.com/activity/ark",
+   "srcs": [
+    "tokentab"
+   ],
+   "keys": [
+    "tokentab:ark-new-5off"
+   ],
+   "is_new": true,
+   "notify": true,
    "src_name": "TokenTab 次元塔",
    "days_left": null
   },
@@ -5757,6 +5825,28 @@
    ],
    "is_new": false,
    "notify": false,
+   "src_name": "TokenTab 次元塔",
+   "days_left": null
+  },
+  {
+   "key": "tokentab:g-elevenlabs-starter",
+   "src": "tokentab",
+   "kind": "res",
+   "title": "ElevenLabs Starter 首月 1 美元",
+   "cat": "海外",
+   "detail": "首月 ¥7.2 · 次月 ¥43.2｜含商用授权与声音克隆，每月 3 万点",
+   "deadline": "",
+   "basis": "",
+   "link_source": "https://www.tokentab.cn/deals.html",
+   "link_vendor": "https://elevenlabs.io/pricing",
+   "srcs": [
+    "tokentab"
+   ],
+   "keys": [
+    "tokentab:g-elevenlabs-starter"
+   ],
+   "is_new": true,
+   "notify": true,
    "src_name": "TokenTab 次元塔",
    "days_left": null
   },
