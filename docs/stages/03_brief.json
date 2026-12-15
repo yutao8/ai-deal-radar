@@ -1,16 +1,15 @@
 {
  "stage": 3,
  "title": "文案：手机可读纯文本，推送端直接发送",
- "generated_at": "2026-12-14T18:34:57+08:00",
+ "generated_at": "2026-12-16T00:33:36+08:00",
  "meta": {
-  "chars": 558,
+  "chars": 209,
   "dropped": 0,
-  "items": 8,
+  "items": 2,
   "blocks": {
-   "即将截止": 3,
-   "新增免费资源": 5
+   "新增免费资源": 2
   },
   "limit": 1500
  },
- "brief": "【AI 优惠雷达】12-14 18:34\n\n■ 即将截止\n腾讯云：WorkBuddy 国际版 DS V4.1 Flash 免费两周 ｜ 今天截止 ｜ https://www.workbuddy.cn/\nQoder（阿里）：QBot 限时免费（1000 QBot Credits） ｜ 剩 3 天 ｜ https://docs.qoder.cn/events/qbot\nTRAE Kuka-T 匿名模型限时免费两周 ｜ 剩 3 天 ｜ https://docs.trae.cn/\n\n■ 新增免费资源\n火山引擎：火山方舟 DeepSeek-V4.1-Flash 月包 5 折抵扣 ｜ https://www.volcengine.com/activity/ark\n贾维斯 ｜ https://jarvisai.to/\nPrior Labs TabPFN API（Free 档） ｜ https://priorlabs.ai/pricing\n火山方舟 新客 5 折包 ｜ https://www.volcengine.com/activity/ark\nElevenLabs Starter 首月 1 美元 ｜ https://elevenlabs.io/pricing\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
+ "brief": "【AI 优惠雷达】12-16 00:33\n\n■ 新增免费资源\nopenKylin（开放麒麟 Token 中心） ｜ https://www.openkylin.top/downloads/\n面壁智能 ModelBest 开放平台（MiniCPM-V 限时免费） ｜ https://platform.modelbest.ai/console/docs/models\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
 }
