@@ -1,15 +1,15 @@
 {
  "schema": 2,
  "source": "docs/deals.xml",
- "generated_at": "2026-12-16T00:33:36+08:00",
+ "generated_at": "2026-12-16T18:07:51+08:00",
  "generated_date": "2026-12-16",
  "near_days": 3,
  "has_changes": true,
  "counts": {
   "total": 273,
-  "new": 2,
+  "new": 1,
   "new_deals": 0,
-  "new_resources": 2,
+  "new_resources": 1,
   "expiring": 2,
   "expiring_new": 0,
   "failed_sources": 1
@@ -17,34 +17,16 @@
  "new_deals": [],
  "new_resources": [
   {
-   "key": "freehub:openkylin（开放麒麟token中心）",
-   "title": "openKylin（开放麒麟 Token 中心）",
+   "key": "freehub:玻尔科学空间（bohrium/深势科技）",
+   "title": "玻尔科学空间（Bohrium / 深势科技）",
    "detail": "",
    "cat": "免费额度",
-   "link": "https://www.openkylin.top/downloads/",
+   "link": "https://www.bohrium.com/",
    "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
-   "link_vendor": "https://www.openkylin.top/downloads/",
+   "link_vendor": "https://www.bohrium.com/",
    "src_name": "FreeLLM-API-KeyHub",
    "srcs": [
     "freehub"
-   ],
-   "deadline": "",
-   "kind": "res",
-   "days_left": null,
-   "is_new": true,
-   "notify": true
-  },
-  {
-   "key": "tokfbi:面壁智能modelbest开放平台（minicpmv限时免费）",
-   "title": "面壁智能 ModelBest 开放平台（MiniCPM-V 限时免费）",
-   "detail": "MiniCPM-V-4.7-1B/35B-A3B 与 MiniCPM-OCR-1.0/Jev 输入输出限时免费、不扣积分，256K 上下文；新户另送 100 积分，官方变动前一周公告、无明确截止日。",
-   "cat": "面壁智能（ModelBest）·免费层",
-   "link": "https://platform.modelbest.ai/console/docs/models",
-   "link_source": "https://token-fbi.com/table/",
-   "link_vendor": "https://platform.modelbest.ai/console/docs/models",
-   "src_name": "Token FBI",
-   "srcs": [
-    "tokfbi"
    ],
    "deadline": "",
    "kind": "res",
@@ -92,14 +74,7 @@
   }
  ],
  "expiring_new": [],
- "events": [
-  {
-   "at": "2026-12-15T13:54:19.620Z",
-   "type": "site_added",
-   "text": "新收录 ChatflowsAI：每日签到 50 站内刀",
-   "severity": "major"
-  }
- ],
+ "events": [],
  "failed_sources": [
   {
    "source": "devtk",
@@ -107,16 +82,16 @@
    "reason": "解析到 0 条，疑似页面结构变动"
   }
  ],
- "brief": "【AI 优惠雷达】12-16 00:33\n\n■ 新增免费资源\nopenKylin（开放麒麟 Token 中心） ｜ https://www.openkylin.top/downloads/\n面壁智能 ModelBest 开放平台（MiniCPM-V 限时免费） ｜ https://platform.modelbest.ai/console/docs/models\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整",
+ "brief": "【AI 优惠雷达】12-16 18:07\n\n■ 新增免费资源\n玻尔科学空间（Bohrium / 深势科技） ｜ https://www.bohrium.com/\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整",
  "brief_meta": {
-  "chars": 209,
+  "chars": 107,
   "dropped": 0,
-  "items": 2,
+  "items": 1,
   "blocks": {
-   "新增免费资源": 2
+   "新增免费资源": 1
   },
   "limit": 1500
  },
  "should_push": true,
- "report_md": "# AI 优惠雷达 · 2026-12-16（00:33）\n\n### 新增免费资源 2 条\n\n- openKylin（开放麒麟 Token 中心）〔免费额度〕\n  来源 https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub\n  官方 https://www.openkylin.top/downloads/\n\n- 面壁智能 ModelBest 开放平台（MiniCPM-V 限时免费）〔面壁智能（ModelBest）·免费层〕\n  MiniCPM-V-4.7-1B/35B-A3B 与 MiniCPM-OCR-1.0/Jev 输入输出限时免费、不扣积分，256K 上下文；新户另送 100 积分，官方变动前一周公告、无明确截止日。\n  来源 https://token-fbi.com/table/\n  官方 https://platform.modelbest.ai/console/docs/models\n\n### 免费站状态变化 1 条\n\n- 2026-12-15 13:54｜新收录 ChatflowsAI：每日签到 50 站内刀\n\n### 来源异常\n\n- DevTk.AI：解析到 0 条，疑似页面结构变动\n\n"
+ "report_md": "# AI 优惠雷达 · 2026-12-16（18:07）\n\n### 新增免费资源 1 条\n\n- 玻尔科学空间（Bohrium / 深势科技）〔免费额度〕\n  来源 https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub\n  官方 https://www.bohrium.com/\n\n### 来源异常\n\n- DevTk.AI：解析到 0 条，疑似页面结构变动\n\n"
 }

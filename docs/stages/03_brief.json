@@ -1,15 +1,15 @@
 {
  "stage": 3,
  "title": "文案：手机可读纯文本，推送端直接发送",
- "generated_at": "2026-12-16T00:33:36+08:00",
+ "generated_at": "2026-12-16T18:07:51+08:00",
  "meta": {
-  "chars": 209,
+  "chars": 107,
   "dropped": 0,
-  "items": 2,
+  "items": 1,
   "blocks": {
-   "新增免费资源": 2
+   "新增免费资源": 1
   },
   "limit": 1500
  },
- "brief": "【AI 优惠雷达】12-16 00:33\n\n■ 新增免费资源\nopenKylin（开放麒麟 Token 中心） ｜ https://www.openkylin.top/downloads/\n面壁智能 ModelBest 开放平台（MiniCPM-V 限时免费） ｜ https://platform.modelbest.ai/console/docs/models\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
+ "brief": "【AI 优惠雷达】12-16 18:07\n\n■ 新增免费资源\n玻尔科学空间（Bohrium / 深势科技） ｜ https://www.bohrium.com/\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
 }
