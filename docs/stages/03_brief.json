@@ -1,15 +1,15 @@
 {
  "stage": 3,
  "title": "文案：手机可读纯文本，推送端直接发送",
- "generated_at": "2026-12-16T18:07:51+08:00",
+ "generated_at": "2026-12-17T11:06:22+08:00",
  "meta": {
-  "chars": 107,
+  "chars": 191,
   "dropped": 0,
-  "items": 1,
+  "items": 2,
   "blocks": {
-   "新增免费资源": 1
+   "即将截止": 2
   },
   "limit": 1500
  },
- "brief": "【AI 优惠雷达】12-16 18:07\n\n■ 新增免费资源\n玻尔科学空间（Bohrium / 深势科技） ｜ https://www.bohrium.com/\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
+ "brief": "【AI 优惠雷达】12-17 11:06\n\n■ 即将截止\nQoder（阿里）：QBot 限时免费（1000 QBot Credits） ｜ 今天截止 ｜ https://docs.qoder.cn/events/qbot\nTRAE Kuka-T 匿名模型限时免费两周 ｜ 今天截止 ｜ https://docs.trae.cn/\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
 }

@@ -1,7 +1,7 @@
 {
  "stage": 2,
  "title": "筛选去重：剔除非当前有效条目，跨站同活动合并为一条",
- "generated_at": "2026-12-16T18:07:51+08:00",
+ "generated_at": "2026-12-17T11:06:22+08:00",
  "count": 273,
  "split": {
   "deal": 30,
@@ -85,7 +85,7 @@
    "basis": "https://docs.trae.cn/",
    "link_source": "https://aitkradar.cn/deals/manual-trae-kuka-t-free/",
    "link_vendor": "https://docs.trae.cn/",
-   "days_left": 1,
+   "days_left": 0,
    "srcs": [
     "aitkradar"
    ],
@@ -93,7 +93,7 @@
     "aitkradar:https://aitkradar.cn/deals/manual-trae-kuka-t-free/"
    ],
    "is_new": false,
-   "notify": false,
+   "notify": true,
    "src_name": "AI价格雷达"
   },
   {
@@ -107,7 +107,7 @@
    "basis": "https://docs.qoder.cn/events/qbot",
    "link_source": "https://aitkradar.cn/deals/manual-qoder-qbot-free/",
    "link_vendor": "https://docs.qoder.cn/events/qbot",
-   "days_left": 1,
+   "days_left": 0,
    "srcs": [
     "aitkradar"
    ],
@@ -115,7 +115,7 @@
     "aitkradar:https://aitkradar.cn/deals/manual-qoder-qbot-free/"
    ],
    "is_new": false,
-   "notify": false,
+   "notify": true,
    "src_name": "AI价格雷达"
   },
   {
@@ -3589,8 +3589,8 @@
    "keys": [
     "freehub:玻尔科学空间（bohrium/深势科技）"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "FreeLLM-API-KeyHub",
    "days_left": null
   },
