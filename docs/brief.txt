@@ -1,7 +1,9 @@
-【AI 优惠雷达】12-17 11:06
+【AI 优惠雷达】12-18 09:59
 
 ■ 即将截止
-Qoder（阿里）：QBot 限时免费（1000 QBot Credits） ｜ 今天截止 ｜ https://docs.qoder.cn/events/qbot
-TRAE Kuka-T 匿名模型限时免费两周 ｜ 今天截止 ｜ https://docs.trae.cn/
+Qoder 新人任务：猫超卡+咖啡券+抽 iPhone ｜ 剩 3 天 ｜ https://docs.qoder.cn/events/task-rewards
+
+■ 新增免费资源
+哔哩哔哩 Index-Translate（免费翻译 API） ｜ https://index-translate.bilibili.com/
 
 ⚠ 来源异常：DevTk.AI，本次结果可能不完整

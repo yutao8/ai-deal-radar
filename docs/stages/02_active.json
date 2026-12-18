@@ -1,7 +1,7 @@
 {
  "stage": 2,
  "title": "筛选去重：剔除非当前有效条目，跨站同活动合并为一条",
- "generated_at": "2026-12-17T11:06:22+08:00",
+ "generated_at": "2026-12-18T09:59:44+08:00",
  "count": 273,
  "split": {
   "deal": 30,
@@ -85,7 +85,6 @@
    "basis": "https://docs.trae.cn/",
    "link_source": "https://aitkradar.cn/deals/manual-trae-kuka-t-free/",
    "link_vendor": "https://docs.trae.cn/",
-   "days_left": 0,
    "srcs": [
     "aitkradar"
    ],
@@ -93,8 +92,9 @@
     "aitkradar:https://aitkradar.cn/deals/manual-trae-kuka-t-free/"
    ],
    "is_new": false,
-   "notify": true,
-   "src_name": "AI价格雷达"
+   "notify": false,
+   "src_name": "AI价格雷达",
+   "days_left": null
   },
   {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-qbot-free/",
@@ -107,7 +107,6 @@
    "basis": "https://docs.qoder.cn/events/qbot",
    "link_source": "https://aitkradar.cn/deals/manual-qoder-qbot-free/",
    "link_vendor": "https://docs.qoder.cn/events/qbot",
-   "days_left": 0,
    "srcs": [
     "aitkradar"
    ],
@@ -115,8 +114,9 @@
     "aitkradar:https://aitkradar.cn/deals/manual-qoder-qbot-free/"
    ],
    "is_new": false,
-   "notify": true,
-   "src_name": "AI价格雷达"
+   "notify": false,
+   "src_name": "AI价格雷达",
+   "days_left": null
   },
   {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-task-rewards/",
@@ -129,6 +129,7 @@
    "basis": "https://docs.qoder.cn/events/task-rewards",
    "link_source": "https://aitkradar.cn/deals/manual-qoder-task-rewards/",
    "link_vendor": "https://docs.qoder.cn/events/task-rewards",
+   "days_left": 3,
    "srcs": [
     "aitkradar"
    ],
@@ -136,9 +137,8 @@
     "aitkradar:https://aitkradar.cn/deals/manual-qoder-task-rewards/"
    ],
    "is_new": false,
-   "notify": false,
-   "src_name": "AI价格雷达",
-   "days_left": null
+   "notify": true,
+   "src_name": "AI价格雷达"
   },
   {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-flova-challenge/",
@@ -3330,7 +3330,7 @@
    "kind": "res",
    "title": "Groq 免费层",
    "cat": "免费额度",
-   "detail": "每天 1,000 次调用｜按调用次数算；gpt-oss-120b、qwen-3.8-27b 每分钟 30 次",
+   "detail": "每天 100 次调用｜gpt-oss-120b、qwen3.8-27b 每分钟 10 次",
    "deadline": "",
    "basis": "",
    "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
@@ -3566,28 +3566,6 @@
    ],
    "keys": [
     "freehub:openkylin（开放麒麟token中心）"
-   ],
-   "is_new": false,
-   "notify": false,
-   "src_name": "FreeLLM-API-KeyHub",
-   "days_left": null
-  },
-  {
-   "key": "freehub:玻尔科学空间（bohrium/深势科技）",
-   "src": "freehub",
-   "kind": "res",
-   "title": "玻尔科学空间（Bohrium / 深势科技）",
-   "cat": "免费额度",
-   "detail": "",
-   "deadline": "",
-   "basis": "",
-   "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
-   "link_vendor": "https://www.bohrium.com/",
-   "srcs": [
-    "freehub"
-   ],
-   "keys": [
-    "freehub:玻尔科学空间（bohrium/深势科技）"
    ],
    "is_new": false,
    "notify": false,
@@ -4859,6 +4837,28 @@
    "days_left": null
   },
   {
+   "key": "tokfbi:哔哩哔哩indextranslate（免费翻译api）",
+   "src": "tokfbi",
+   "kind": "res",
+   "title": "哔哩哔哩 Index-Translate（免费翻译 API）",
+   "cat": "哔哩哔哩·长期免费",
+   "detail": "免费公网 API（OpenAI 兼容）调用 35B-A3B，文本+图片翻译、覆盖 150 种语言，无需注册/Key/绑卡；官方未公布期限。",
+   "deadline": "",
+   "basis": "",
+   "link_source": "https://token-fbi.com/table/",
+   "link_vendor": "https://index-translate.bilibili.com/",
+   "srcs": [
+    "tokfbi"
+   ],
+   "keys": [
+    "tokfbi:哔哩哔哩indextranslate（免费翻译api）"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "Token FBI",
+   "days_left": null
+  },
+  {
    "key": "tokentab:wb-invite",
    "src": "tokentab",
    "kind": "res",
@@ -5284,8 +5284,8 @@
    "kind": "deal",
    "title": "腾讯云 Token Plan 折扣季",
    "cat": "大模型 API",
-   "detail": "Hy4 五折 · DeepSeek 低至三折｜积分抵扣价，通用与 Hy 套餐同享",
-   "deadline": "2026-12-15",
+   "detail": "Kimi K2.8 八折 · DeepSeek 三折｜积分抵扣价，仅限通用 Token Plan",
+   "deadline": "2026-12-31",
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://cloud.tencent.com/document/product/1823/140042",

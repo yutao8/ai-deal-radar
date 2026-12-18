@@ -407,7 +407,8 @@
   "tokentab:g-elevenlabs-starter": "2026-12-14",
   "freehub:openkylin（开放麒麟token中心）": "2026-12-16",
   "tokfbi:面壁智能modelbest开放平台（minicpmv限时免费）": "2026-12-16",
-  "freehub:玻尔科学空间（bohrium/深势科技）": "2026-12-16"
+  "freehub:玻尔科学空间（bohrium/深势科技）": "2026-12-16",
+  "tokfbi:哔哩哔哩indextranslate（免费翻译api）": "2026-12-18"
  },
  "expiring_notified": {
   "tokfbi:workbuddy": 0,
@@ -428,8 +429,9 @@
   "aitkradar:https://aitkradar.cn/deals/manual-trae-lite-login-double/": 3,
   "tokentab:tencent-tp-dec": 3,
   "aitkradar:https://aitkradar.cn/deals/manual-qoder-qbot-free/": 0,
-  "aitkradar:https://aitkradar.cn/deals/manual-trae-kuka-t-free/": 0
+  "aitkradar:https://aitkradar.cn/deals/manual-trae-kuka-t-free/": 0,
+  "aitkradar:https://aitkradar.cn/deals/manual-qoder-task-rewards/": 3
  },
- "last_run": "2026-12-17T11:06:22+08:00",
+ "last_run": "2026-12-18T09:59:44+08:00",
  "first_run": "2026-10-30T14:13:34+08:00"
 }

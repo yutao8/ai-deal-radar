@@ -1,15 +1,16 @@
 {
  "stage": 3,
  "title": "文案：手机可读纯文本，推送端直接发送",
- "generated_at": "2026-12-17T11:06:22+08:00",
+ "generated_at": "2026-12-18T09:59:44+08:00",
  "meta": {
-  "chars": 191,
+  "chars": 216,
   "dropped": 0,
   "items": 2,
   "blocks": {
-   "即将截止": 2
+   "即将截止": 1,
+   "新增免费资源": 1
   },
   "limit": 1500
  },
- "brief": "【AI 优惠雷达】12-17 11:06\n\n■ 即将截止\nQoder（阿里）：QBot 限时免费（1000 QBot Credits） ｜ 今天截止 ｜ https://docs.qoder.cn/events/qbot\nTRAE Kuka-T 匿名模型限时免费两周 ｜ 今天截止 ｜ https://docs.trae.cn/\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
+ "brief": "【AI 优惠雷达】12-18 09:59\n\n■ 即将截止\nQoder 新人任务：猫超卡+咖啡券+抽 iPhone ｜ 剩 3 天 ｜ https://docs.qoder.cn/events/task-rewards\n\n■ 新增免费资源\n哔哩哔哩 Index-Translate（免费翻译 API） ｜ https://index-translate.bilibili.com/\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
 }
