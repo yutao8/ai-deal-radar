@@ -1,123 +1,13 @@
 {
  "stage": 2,
  "title": "筛选去重：剔除非当前有效条目，跨站同活动合并为一条",
- "generated_at": "2026-12-18T09:59:44+08:00",
- "count": 273,
+ "generated_at": "2026-12-19T09:57:04+08:00",
+ "count": 274,
  "split": {
-  "deal": 30,
-  "res": 243
+  "deal": 28,
+  "res": 246
  },
  "items": [
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-minimax-m4-free5/",
-   "src": "aitkradar",
-   "kind": "deal",
-   "title": "Qoder MiniMax M4 限时免费 5 天",
-   "cat": "免费额度",
-   "detail": "每日专属免费额度，0× 计费不耗 Credits",
-   "deadline": "2026-12-12",
-   "basis": "https://docs.qoder.cn/events/minimax-m4-discount",
-   "link_source": "https://aitkradar.cn/deals/manual-qoder-minimax-m4-free5/",
-   "link_vendor": "https://docs.qoder.cn/events/minimax-m4-discount",
-   "srcs": [
-    "aitkradar"
-   ],
-   "keys": [
-    "aitkradar:https://aitkradar.cn/deals/manual-qoder-minimax-m4-free5/"
-   ],
-   "is_new": false,
-   "notify": false,
-   "src_name": "AI价格雷达",
-   "days_left": null
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-ds41free/",
-   "src": "aitkradar",
-   "kind": "deal",
-   "title": "腾讯云：WorkBuddy 国际版 DS V4.1 Flash 免费两周",
-   "cat": "免费额度",
-   "detail": "12月1日至14日免费使用",
-   "deadline": "2026-12-14",
-   "basis": "https://www.workbuddy.cn/",
-   "link_source": "https://aitkradar.cn/deals/manual-workbuddy-ds41free/",
-   "link_vendor": "https://www.workbuddy.cn/",
-   "srcs": [
-    "aitkradar"
-   ],
-   "keys": [
-    "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-ds41free/"
-   ],
-   "is_new": false,
-   "notify": false,
-   "src_name": "AI价格雷达",
-   "days_left": null
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-trae-lite-login-double/",
-   "src": "aitkradar",
-   "kind": "deal",
-   "title": "Trae（字节）：扣子升级 TRAE 轻量版：登录积分翻倍",
-   "cat": "免费额度",
-   "detail": "每日登录领 120 积分，每账号 1 次",
-   "deadline": "2026-12-15",
-   "basis": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
-   "link_source": "https://aitkradar.cn/deals/manual-trae-lite-login-double/",
-   "link_vendor": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
-   "srcs": [
-    "aitkradar"
-   ],
-   "keys": [
-    "aitkradar:https://aitkradar.cn/deals/manual-trae-lite-login-double/"
-   ],
-   "is_new": false,
-   "notify": false,
-   "src_name": "AI价格雷达",
-   "days_left": null
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-trae-kuka-t-free/",
-   "src": "aitkradar",
-   "kind": "deal",
-   "title": "TRAE Kuka-T 匿名模型限时免费两周",
-   "cat": "免费额度",
-   "detail": "每日限额内 0 积分，不占套餐额度",
-   "deadline": "2026-12-17",
-   "basis": "https://docs.trae.cn/",
-   "link_source": "https://aitkradar.cn/deals/manual-trae-kuka-t-free/",
-   "link_vendor": "https://docs.trae.cn/",
-   "srcs": [
-    "aitkradar"
-   ],
-   "keys": [
-    "aitkradar:https://aitkradar.cn/deals/manual-trae-kuka-t-free/"
-   ],
-   "is_new": false,
-   "notify": false,
-   "src_name": "AI价格雷达",
-   "days_left": null
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-qbot-free/",
-   "src": "aitkradar",
-   "kind": "deal",
-   "title": "Qoder（阿里）：QBot 限时免费（1000 QBot Credits）",
-   "cat": "免费额度",
-   "detail": "限时送 1000 QBot 专属 Credits",
-   "deadline": "2026-12-17",
-   "basis": "https://docs.qoder.cn/events/qbot",
-   "link_source": "https://aitkradar.cn/deals/manual-qoder-qbot-free/",
-   "link_vendor": "https://docs.qoder.cn/events/qbot",
-   "srcs": [
-    "aitkradar"
-   ],
-   "keys": [
-    "aitkradar:https://aitkradar.cn/deals/manual-qoder-qbot-free/"
-   ],
-   "is_new": false,
-   "notify": false,
-   "src_name": "AI价格雷达",
-   "days_left": null
-  },
   {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-task-rewards/",
    "src": "aitkradar",
@@ -129,7 +19,7 @@
    "basis": "https://docs.qoder.cn/events/task-rewards",
    "link_source": "https://aitkradar.cn/deals/manual-qoder-task-rewards/",
    "link_vendor": "https://docs.qoder.cn/events/task-rewards",
-   "days_left": 3,
+   "days_left": 2,
    "srcs": [
     "aitkradar"
    ],
@@ -137,6 +27,28 @@
     "aitkradar:https://aitkradar.cn/deals/manual-qoder-task-rewards/"
    ],
    "is_new": false,
+   "notify": false,
+   "src_name": "AI价格雷达"
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-intl-ultimate-free/",
+   "src": "aitkradar",
+   "kind": "deal",
+   "title": "Qoder 国际站 Ultimate 限时免费 + 6 折",
+   "cat": "限时特价",
+   "detail": "Ultimate 每日免费额度 0×；超额 0.8×",
+   "deadline": "2026-12-21",
+   "basis": "https://docs.qoder.com/events/ultimatefreedec",
+   "link_source": "https://aitkradar.cn/deals/manual-qoder-intl-ultimate-free/",
+   "link_vendor": "https://docs.qoder.com/events/ultimatefreedec",
+   "days_left": 2,
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-qoder-intl-ultimate-free/"
+   ],
+   "is_new": true,
    "notify": true,
    "src_name": "AI价格雷达"
   },
@@ -151,6 +63,7 @@
    "basis": "https://docs.qoder.cn/events/flova-video-challenge",
    "link_source": "https://aitkradar.cn/deals/manual-qoder-flova-challenge/",
    "link_vendor": "https://docs.qoder.cn/events/flova-video-challenge",
+   "days_left": 3,
    "srcs": [
     "aitkradar"
    ],
@@ -158,9 +71,8 @@
     "aitkradar:https://aitkradar.cn/deals/manual-qoder-flova-challenge/"
    ],
    "is_new": false,
-   "notify": false,
-   "src_name": "AI价格雷达",
-   "days_left": null
+   "notify": true,
+   "src_name": "AI价格雷达"
   },
   {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/",
@@ -181,6 +93,28 @@
    ],
    "is_new": false,
    "notify": false,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-trae-seed22-turbo/",
+   "src": "aitkradar",
+   "kind": "deal",
+   "title": "TRAE 内置 Seed-2.2-Turbo 全量 5 折",
+   "cat": "限时特价",
+   "detail": "全量 5 折、会员 2.5 折，至 12-30",
+   "deadline": "2026-12-30",
+   "basis": "https://www.trae.cn/",
+   "link_source": "https://aitkradar.cn/deals/manual-trae-seed22-turbo/",
+   "link_vendor": "https://www.trae.cn/",
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-trae-seed22-turbo/"
+   ],
+   "is_new": true,
+   "notify": true,
    "src_name": "AI价格雷达",
    "days_left": null
   },
@@ -291,6 +225,28 @@
    ],
    "is_new": false,
    "notify": false,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-qiniu-conatus-free/",
+   "src": "aitkradar",
+   "kind": "deal",
+   "title": "七牛云 Conatus 限时免费：每日 1 亿 Token",
+   "cat": "免费额度",
+   "detail": "认证每日 1 亿；充值>100 后 10 亿",
+   "deadline": "2026-12-31",
+   "basis": "https://www.qiniu.com/ai/free-models/conatus-2026",
+   "link_source": "https://aitkradar.cn/deals/manual-qiniu-conatus-free/",
+   "link_vendor": "https://www.qiniu.com/ai/free-models/conatus-2026",
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-qiniu-conatus-free/"
+   ],
+   "is_new": true,
+   "notify": true,
    "src_name": "AI价格雷达",
    "days_left": null
   },
@@ -951,9 +907,9 @@
    "key": "aitkradar:https://aitkradar.cn/deals/manual-trae-newuser-4000/",
    "src": "aitkradar",
    "kind": "res",
-   "title": "Trae 新用户注册赠 2000 积分",
+   "title": "Trae 新用户注册赠 1000 积分",
    "cat": "赠送额度",
-   "detail": "新用户注册一次性赠送 2000 积分，31 个自然日有效",
+   "detail": "一次性赠 1000 积分，31 天有效",
    "deadline": "",
    "basis": "https://www.trae.cn/pricing",
    "link_source": "https://aitkradar.cn/deals/manual-trae-newuser-4000/",
@@ -975,7 +931,7 @@
    "kind": "res",
    "title": "Trae 每日签到赠积分",
    "cat": "赠送额度",
-   "detail": "每日签到送 100 积分，可累计用于模型调用",
+   "detail": "免费用户 50/天，会员 150/天",
    "deadline": "",
    "basis": "https://www.trae.cn/pricing",
    "link_source": "https://aitkradar.cn/deals/manual-trae-daily-checkin/",
@@ -1632,6 +1588,72 @@
    ],
    "is_new": false,
    "notify": false,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-trae-coze22-free/",
+   "src": "aitkradar",
+   "kind": "res",
+   "title": "TRAE 内置 Coze-2.2-Turbo 限时免费",
+   "cat": "免费额度",
+   "detail": "限时免费，0× 倍率",
+   "deadline": "",
+   "basis": "https://www.trae.cn/",
+   "link_source": "https://aitkradar.cn/deals/manual-trae-coze22-free/",
+   "link_vendor": "https://www.trae.cn/",
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-trae-coze22-free/"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-cn-invite-friends/",
+   "src": "aitkradar",
+   "kind": "res",
+   "title": "Qoder CN 邀请好友完成任务得积分",
+   "cat": "赠送额度",
+   "detail": "邀好友完成注册/使用/首购，双方得积分",
+   "deadline": "",
+   "basis": "https://docs.qoder.cn/events/invite-friends",
+   "link_source": "https://aitkradar.cn/deals/manual-qoder-cn-invite-friends/",
+   "link_vendor": "https://docs.qoder.cn/events/invite-friends",
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-qoder-cn-invite-friends/"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-intl-renewal-3000/",
+   "src": "aitkradar",
+   "kind": "res",
+   "title": "Qoder 国际站续费/升级加赠最高 3000 Credits",
+   "cat": "赠送额度",
+   "detail": "月付续费/升级/重开加赠，最高 3,000 Credits",
+   "deadline": "",
+   "basis": "https://docs.qoder.com/events/december-renewal",
+   "link_source": "https://aitkradar.cn/deals/manual-qoder-intl-renewal-3000/",
+   "link_vendor": "https://docs.qoder.com/events/december-renewal",
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-qoder-intl-renewal-3000/"
+   ],
+   "is_new": true,
+   "notify": true,
    "src_name": "AI价格雷达",
    "days_left": null
   },
@@ -4853,8 +4875,8 @@
    "keys": [
     "tokfbi:哔哩哔哩indextranslate（免费翻译api）"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "Token FBI",
    "days_left": null
   },
