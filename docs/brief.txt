@@ -1,16 +1,11 @@
-【AI 优惠雷达】12-19 09:57
-
-■ 新活动
-TRAE 内置 Seed-2.2-Turbo 全量 5 折 ｜ https://www.trae.cn/
-七牛云 Conatus 限时免费：每日 1 亿 Token ｜ https://www.qiniu.com/ai/free-models/conatus-2026
-Qoder 国际站 Ultimate 限时免费 + 6 折 ｜ 剩 2 天 ｜ https://docs.qoder.com/events/ultimatefreedec
+【AI 优惠雷达】12-20 09:44
 
 ■ 即将截止
-Qoder×Flova 无限创造计划（领200积分） ｜ 剩 3 天 ｜ https://docs.qoder.cn/events/flova-video-challenge
+智谱：ZCode 周末包 GLM-5.4 1 亿 Tokens（不定期） ｜ 剩 1 天 ｜ https://zcode.z.ai/cn/
 
 ■ 新增免费资源
-TRAE 内置 Coze-2.2-Turbo 限时免费 ｜ https://www.trae.cn/
-Qoder CN 邀请好友完成任务得积分 ｜ https://docs.qoder.cn/events/invite-friends
-Qoder 国际站续费/升级加赠最高 3000 Credits ｜ https://docs.qoder.com/events/december-renewal
+智谱 AI：ZCode 个人套餐：Lite 94.4/Pro 430.4/Max 862.4 ｜ https://zcode.z.ai/cn/
+无限可能 API ｜ https://api.wuxiankeneng.top/
+蚂蚁数科 DTMaaS（蚂蚁 MaaS） ｜ https://maas.antdigital.com/
 
 ⚠ 来源异常：DevTk.AI，本次结果可能不完整

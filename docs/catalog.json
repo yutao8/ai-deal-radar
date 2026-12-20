@@ -1,7 +1,29 @@
 {
- "generated_at": "2026-12-19T09:57:04+08:00",
- "total": 274,
+ "generated_at": "2026-12-20T09:44:25+08:00",
+ "total": 277,
  "items": [
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-zcode-daily-300m/",
+   "src": "aitkradar",
+   "kind": "deal",
+   "title": "智谱：ZCode 周末包 GLM-5.4 1 亿 Tokens（不定期）",
+   "cat": "赠送额度",
+   "detail": "不定期发放，每期 1 亿 GLM-5.4 tokens",
+   "deadline": "2026-12-21",
+   "basis": "https://zcode.z.ai/cn/",
+   "link_source": "https://aitkradar.cn/deals/manual-zcode-daily-300m/",
+   "link_vendor": "https://zcode.z.ai/cn/",
+   "days_left": 1,
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-zcode-daily-300m/"
+   ],
+   "is_new": false,
+   "notify": true,
+   "src_name": "AI价格雷达"
+  },
   {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-task-rewards/",
    "src": "aitkradar",
@@ -13,7 +35,7 @@
    "basis": "https://docs.qoder.cn/events/task-rewards",
    "link_source": "https://aitkradar.cn/deals/manual-qoder-task-rewards/",
    "link_vendor": "https://docs.qoder.cn/events/task-rewards",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "aitkradar"
    ],
@@ -35,15 +57,15 @@
    "basis": "https://docs.qoder.com/events/ultimatefreedec",
    "link_source": "https://aitkradar.cn/deals/manual-qoder-intl-ultimate-free/",
    "link_vendor": "https://docs.qoder.com/events/ultimatefreedec",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "aitkradar"
    ],
    "keys": [
     "aitkradar:https://aitkradar.cn/deals/manual-qoder-intl-ultimate-free/"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "AI价格雷达"
   },
   {
@@ -57,7 +79,7 @@
    "basis": "https://docs.qoder.cn/events/flova-video-challenge",
    "link_source": "https://aitkradar.cn/deals/manual-qoder-flova-challenge/",
    "link_vendor": "https://docs.qoder.cn/events/flova-video-challenge",
-   "days_left": 3,
+   "days_left": 2,
    "srcs": [
     "aitkradar"
    ],
@@ -65,7 +87,7 @@
     "aitkradar:https://aitkradar.cn/deals/manual-qoder-flova-challenge/"
    ],
    "is_new": false,
-   "notify": true,
+   "notify": false,
    "src_name": "AI价格雷达"
   },
   {
@@ -107,8 +129,8 @@
    "keys": [
     "aitkradar:https://aitkradar.cn/deals/manual-trae-seed22-turbo/"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "AI价格雷达",
    "days_left": null
   },
@@ -239,8 +261,8 @@
    "keys": [
     "aitkradar:https://aitkradar.cn/deals/manual-qiniu-conatus-free/"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "AI价格雷达",
    "days_left": null
   },
@@ -1250,28 +1272,6 @@
    "days_left": null
   },
   {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-zcode-daily-300m/",
-   "src": "aitkradar",
-   "kind": "res",
-   "title": "智谱：ZCode 每天免费领 3 亿 GLM-5.3-Flash Tokens",
-   "cat": "赠送额度",
-   "detail": "每天领 3 亿 Tokens（19 点领，23 点起 10 小时可用）",
-   "deadline": "",
-   "basis": "https://zcode.z.ai/cn/",
-   "link_source": "https://aitkradar.cn/deals/manual-zcode-daily-300m/",
-   "link_vendor": "https://zcode.z.ai/cn/",
-   "srcs": [
-    "aitkradar"
-   ],
-   "keys": [
-    "aitkradar:https://aitkradar.cn/deals/manual-zcode-daily-300m/"
-   ],
-   "is_new": false,
-   "notify": false,
-   "src_name": "AI价格雷达",
-   "days_left": null
-  },
-  {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-buddyone-100/",
    "src": "aitkradar",
    "kind": "res",
@@ -1481,7 +1481,7 @@
    "kind": "res",
    "title": "智谱：ZCode 新用户 5 天体验（每日 800 万 Token）",
    "cat": "试用",
-   "detail": "每日 800 万：5.4 三百万 + Flash 五百万",
+   "detail": "每日 800 万：5.3 三百万 + Flash 五百万",
    "deadline": "",
    "basis": "https://zcode.z.ai/cn/",
    "link_source": "https://aitkradar.cn/deals/manual-zcode-startplan-5day/",
@@ -1602,8 +1602,8 @@
    "keys": [
     "aitkradar:https://aitkradar.cn/deals/manual-trae-coze22-free/"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "AI价格雷达",
    "days_left": null
   },
@@ -1624,8 +1624,8 @@
    "keys": [
     "aitkradar:https://aitkradar.cn/deals/manual-qoder-cn-invite-friends/"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "AI价格雷达",
    "days_left": null
   },
@@ -1645,6 +1645,28 @@
    ],
    "keys": [
     "aitkradar:https://aitkradar.cn/deals/manual-qoder-intl-renewal-3000/"
+   ],
+   "is_new": false,
+   "notify": false,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-zcode-plans/",
+   "src": "aitkradar",
+   "kind": "res",
+   "title": "智谱 AI：ZCode 个人套餐：Lite 94.4/Pro 430.4/Max 862.4",
+   "cat": "组合权益",
+   "detail": "Lite 94.4 元/月，Pro 430.4，Max 862.4",
+   "deadline": "",
+   "basis": "https://zcode.z.ai/cn/",
+   "link_source": "https://aitkradar.cn/deals/manual-zcode-plans/",
+   "link_vendor": "https://zcode.z.ai/cn/",
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-zcode-plans/"
    ],
    "is_new": true,
    "notify": true,
@@ -2030,6 +2052,28 @@
    "days_left": null
   },
   {
+   "key": "welfare:site:wuxiankeneng",
+   "src": "welfare",
+   "kind": "res",
+   "title": "无限可能 API",
+   "cat": "Sub2API、每日签到、0.12 倍率、OpenAI Responses、Codex、GPT-6.3-Astra、AI",
+   "detail": "Sub2API 平台 · 注册送 0.5 + 每日签到 0.5 站内刀，文本组默认 0.12 倍率，支持 GPT-6.3-Astra / Codex / DSH / AI 绘图｜额度：注册 0.5／签到 0.5（site-usd）",
+   "deadline": "",
+   "basis": "https://api.wuxiankeneng.top",
+   "link_source": "https://github.com/panxunying/ai-coding-welfare",
+   "link_vendor": "https://api.wuxiankeneng.top/",
+   "srcs": [
+    "welfare"
+   ],
+   "keys": [
+    "welfare:site:wuxiankeneng"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "ai-coding-welfare",
+   "days_left": null
+  },
+  {
    "key": "welfare:site:docode",
    "src": "welfare",
    "kind": "res",
@@ -2117,6 +2161,30 @@
    ],
    "is_new": false,
    "notify": false,
+   "src_name": "ai-coding-welfare",
+   "days_left": null
+  },
+  {
+   "key": "welfare:site:antdigital",
+   "src": "welfare",
+   "kind": "res",
+   "title": "蚂蚁数科 DTMaaS（蚂蚁 MaaS）",
+   "cat": "积分制、免费额度、Anthropic 兼容、OpenAI 兼容、Claude Code、Codex",
+   "detail": "Token Plan for Agent 免费版 1,000 积分 + 邀请绑定双方各得 2,000 积分 · 兼容 Anthropic / OpenAI 双协议｜额度：注册 1000／邀请 2000（point）",
+   "deadline": "",
+   "basis": "https://maas.antdigital.com",
+   "link_source": "https://github.com/panxunying/ai-coding-welfare",
+   "link_vendor": "https://maas.antdigital.com/",
+   "srcs": [
+    "freehub",
+    "welfare"
+   ],
+   "keys": [
+    "welfare:site:antdigital",
+    "freehub:蚂蚁数科dtmaas（蚂蚁maas）"
+   ],
+   "is_new": true,
+   "notify": true,
    "src_name": "ai-coding-welfare",
    "days_left": null
   },

@@ -1,84 +1,29 @@
 {
  "schema": 2,
  "source": "docs/deals.xml",
- "generated_at": "2026-12-19T09:57:04+08:00",
- "generated_date": "2026-12-19",
+ "generated_at": "2026-12-20T09:44:25+08:00",
+ "generated_date": "2026-12-20",
  "near_days": 3,
  "has_changes": true,
  "counts": {
-  "total": 274,
-  "new": 6,
-  "new_deals": 3,
+  "total": 277,
+  "new": 3,
+  "new_deals": 0,
   "new_resources": 3,
-  "expiring": 3,
-  "expiring_new": 2,
+  "expiring": 4,
+  "expiring_new": 1,
   "failed_sources": 1
  },
- "new_deals": [
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-intl-ultimate-free/",
-   "title": "Qoder 国际站 Ultimate 限时免费 + 6 折",
-   "detail": "Ultimate 每日免费额度 0×；超额 0.8×",
-   "cat": "限时特价",
-   "link": "https://docs.qoder.com/events/ultimatefreedec",
-   "link_source": "https://aitkradar.cn/deals/manual-qoder-intl-ultimate-free/",
-   "link_vendor": "https://docs.qoder.com/events/ultimatefreedec",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "2026-12-21",
-   "kind": "deal",
-   "days_left": 2,
-   "is_new": true,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-trae-seed22-turbo/",
-   "title": "TRAE 内置 Seed-2.2-Turbo 全量 5 折",
-   "detail": "全量 5 折、会员 2.5 折，至 12-30",
-   "cat": "限时特价",
-   "link": "https://www.trae.cn/",
-   "link_source": "https://aitkradar.cn/deals/manual-trae-seed22-turbo/",
-   "link_vendor": "https://www.trae.cn/",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "2026-12-30",
-   "kind": "deal",
-   "days_left": null,
-   "is_new": true,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qiniu-conatus-free/",
-   "title": "七牛云 Conatus 限时免费：每日 1 亿 Token",
-   "detail": "认证每日 1 亿；充值>100 后 10 亿",
-   "cat": "免费额度",
-   "link": "https://www.qiniu.com/ai/free-models/conatus-2026",
-   "link_source": "https://aitkradar.cn/deals/manual-qiniu-conatus-free/",
-   "link_vendor": "https://www.qiniu.com/ai/free-models/conatus-2026",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": null,
-   "is_new": true,
-   "notify": true
-  }
- ],
+ "new_deals": [],
  "new_resources": [
   {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-trae-coze22-free/",
-   "title": "TRAE 内置 Coze-2.2-Turbo 限时免费",
-   "detail": "限时免费，0× 倍率",
-   "cat": "免费额度",
-   "link": "https://www.trae.cn/",
-   "link_source": "https://aitkradar.cn/deals/manual-trae-coze22-free/",
-   "link_vendor": "https://www.trae.cn/",
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-zcode-plans/",
+   "title": "智谱 AI：ZCode 个人套餐：Lite 94.4/Pro 430.4/Max 862.4",
+   "detail": "Lite 94.4 元/月，Pro 430.4，Max 862.4",
+   "cat": "组合权益",
+   "link": "https://zcode.z.ai/cn/",
+   "link_source": "https://aitkradar.cn/deals/manual-zcode-plans/",
+   "link_vendor": "https://zcode.z.ai/cn/",
    "src_name": "AI价格雷达",
    "srcs": [
     "aitkradar"
@@ -90,16 +35,16 @@
    "notify": true
   },
   {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-cn-invite-friends/",
-   "title": "Qoder CN 邀请好友完成任务得积分",
-   "detail": "邀好友完成注册/使用/首购，双方得积分",
-   "cat": "赠送额度",
-   "link": "https://docs.qoder.cn/events/invite-friends",
-   "link_source": "https://aitkradar.cn/deals/manual-qoder-cn-invite-friends/",
-   "link_vendor": "https://docs.qoder.cn/events/invite-friends",
-   "src_name": "AI价格雷达",
+   "key": "welfare:site:wuxiankeneng",
+   "title": "无限可能 API",
+   "detail": "Sub2API 平台 · 注册送 0.5 + 每日签到 0.5 站内刀，文本组默认 0.12 倍率，支持 GPT-6.3-Astra / Codex / DSH / AI 绘图｜额度：注册 0.5／签到 0.5（site-usd）",
+   "cat": "Sub2API、每日签到、0.12 倍率、OpenAI Responses、Codex、GPT-6.3-Astra、AI",
+   "link": "https://api.wuxiankeneng.top/",
+   "link_source": "https://github.com/panxunying/ai-coding-welfare",
+   "link_vendor": "https://api.wuxiankeneng.top/",
+   "src_name": "ai-coding-welfare",
    "srcs": [
-    "aitkradar"
+    "welfare"
    ],
    "deadline": "",
    "kind": "res",
@@ -108,16 +53,17 @@
    "notify": true
   },
   {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-intl-renewal-3000/",
-   "title": "Qoder 国际站续费/升级加赠最高 3000 Credits",
-   "detail": "月付续费/升级/重开加赠，最高 3,000 Credits",
-   "cat": "赠送额度",
-   "link": "https://docs.qoder.com/events/december-renewal",
-   "link_source": "https://aitkradar.cn/deals/manual-qoder-intl-renewal-3000/",
-   "link_vendor": "https://docs.qoder.com/events/december-renewal",
-   "src_name": "AI价格雷达",
+   "key": "welfare:site:antdigital",
+   "title": "蚂蚁数科 DTMaaS（蚂蚁 MaaS）",
+   "detail": "Token Plan for Agent 免费版 1,000 积分 + 邀请绑定双方各得 2,000 积分 · 兼容 Anthropic / OpenAI 双协议｜额度：注册 1000／邀请 2000（point）",
+   "cat": "积分制、免费额度、Anthropic 兼容、OpenAI 兼容、Claude Code、Codex",
+   "link": "https://maas.antdigital.com/",
+   "link_source": "https://github.com/panxunying/ai-coding-welfare",
+   "link_vendor": "https://maas.antdigital.com/",
+   "src_name": "ai-coding-welfare",
    "srcs": [
-    "aitkradar"
+    "freehub",
+    "welfare"
    ],
    "deadline": "",
    "kind": "res",
@@ -141,9 +87,9 @@
    ],
    "deadline": "2026-12-21",
    "kind": "deal",
-   "days_left": 2,
-   "is_new": true,
-   "notify": true
+   "days_left": 1,
+   "is_new": false,
+   "notify": false
   },
   {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-task-rewards/",
@@ -159,46 +105,26 @@
    ],
    "deadline": "2026-12-21",
    "kind": "deal",
-   "days_left": 2,
+   "days_left": 1,
    "is_new": false,
    "notify": false
   },
   {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-flova-challenge/",
-   "title": "Qoder×Flova 无限创造计划（领200积分）",
-   "detail": "领 200 Flova 积分；视频赛奖金池 5 万起",
-   "cat": "免费额度",
-   "link": "https://docs.qoder.cn/events/flova-video-challenge",
-   "link_source": "https://aitkradar.cn/deals/manual-qoder-flova-challenge/",
-   "link_vendor": "https://docs.qoder.cn/events/flova-video-challenge",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "2026-12-22",
-   "kind": "deal",
-   "days_left": 3,
-   "is_new": false,
-   "notify": true
-  }
- ],
- "expiring_new": [
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-intl-ultimate-free/",
-   "title": "Qoder 国际站 Ultimate 限时免费 + 6 折",
-   "detail": "Ultimate 每日免费额度 0×；超额 0.8×",
-   "cat": "限时特价",
-   "link": "https://docs.qoder.com/events/ultimatefreedec",
-   "link_source": "https://aitkradar.cn/deals/manual-qoder-intl-ultimate-free/",
-   "link_vendor": "https://docs.qoder.com/events/ultimatefreedec",
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-zcode-daily-300m/",
+   "title": "智谱：ZCode 周末包 GLM-5.4 1 亿 Tokens（不定期）",
+   "detail": "不定期发放，每期 1 亿 GLM-5.4 tokens",
+   "cat": "赠送额度",
+   "link": "https://zcode.z.ai/cn/",
+   "link_source": "https://aitkradar.cn/deals/manual-zcode-daily-300m/",
+   "link_vendor": "https://zcode.z.ai/cn/",
    "src_name": "AI价格雷达",
    "srcs": [
     "aitkradar"
    ],
    "deadline": "2026-12-21",
    "kind": "deal",
-   "days_left": 2,
-   "is_new": true,
+   "days_left": 1,
+   "is_new": false,
    "notify": true
   },
   {
@@ -215,12 +141,45 @@
    ],
    "deadline": "2026-12-22",
    "kind": "deal",
-   "days_left": 3,
+   "days_left": 2,
+   "is_new": false,
+   "notify": false
+  }
+ ],
+ "expiring_new": [
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-zcode-daily-300m/",
+   "title": "智谱：ZCode 周末包 GLM-5.4 1 亿 Tokens（不定期）",
+   "detail": "不定期发放，每期 1 亿 GLM-5.4 tokens",
+   "cat": "赠送额度",
+   "link": "https://zcode.z.ai/cn/",
+   "link_source": "https://aitkradar.cn/deals/manual-zcode-daily-300m/",
+   "link_vendor": "https://zcode.z.ai/cn/",
+   "src_name": "AI价格雷达",
+   "srcs": [
+    "aitkradar"
+   ],
+   "deadline": "2026-12-21",
+   "kind": "deal",
+   "days_left": 1,
    "is_new": false,
    "notify": true
   }
  ],
- "events": [],
+ "events": [
+  {
+   "at": "2026-12-19T04:42:30.094Z",
+   "type": "site_added",
+   "text": "新收录 无限可能 API：注册送 0.5 站内刀，每日签到 0.5 站内刀",
+   "severity": "major"
+  },
+  {
+   "at": "2026-12-19T04:17:24.890Z",
+   "type": "site_added",
+   "text": "新收录 蚂蚁数科MaaS：注册送 1000 积分，邀请再加 2000 积分",
+   "severity": "major"
+  }
+ ],
  "failed_sources": [
   {
    "source": "devtk",
@@ -228,18 +187,17 @@
    "reason": "解析到 0 条，疑似页面结构变动"
   }
  ],
- "brief": "【AI 优惠雷达】12-19 09:57\n\n■ 新活动\nTRAE 内置 Seed-2.2-Turbo 全量 5 折 ｜ https://www.trae.cn/\n七牛云 Conatus 限时免费：每日 1 亿 Token ｜ https://www.qiniu.com/ai/free-models/conatus-2026\nQoder 国际站 Ultimate 限时免费 + 6 折 ｜ 剩 2 天 ｜ https://docs.qoder.com/events/ultimatefreedec\n\n■ 即将截止\nQoder×Flova 无限创造计划（领200积分） ｜ 剩 3 天 ｜ https://docs.qoder.cn/events/flova-video-challenge\n\n■ 新增免费资源\nTRAE 内置 Coze-2.2-Turbo 限时免费 ｜ https://www.trae.cn/\nQoder CN 邀请好友完成任务得积分 ｜ https://docs.qoder.cn/events/invite-friends\nQoder 国际站续费/升级加赠最高 3000 Credits ｜ https://docs.qoder.com/events/december-renewal\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整",
+ "brief": "【AI 优惠雷达】12-20 09:44\n\n■ 即将截止\n智谱：ZCode 周末包 GLM-5.4 1 亿 Tokens（不定期） ｜ 剩 1 天 ｜ https://zcode.z.ai/cn/\n\n■ 新增免费资源\n智谱 AI：ZCode 个人套餐：Lite 94.4/Pro 430.4/Max 862.4 ｜ https://zcode.z.ai/cn/\n无限可能 API ｜ https://api.wuxiankeneng.top/\n蚂蚁数科 DTMaaS（蚂蚁 MaaS） ｜ https://maas.antdigital.com/\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整",
  "brief_meta": {
-  "chars": 580,
+  "chars": 300,
   "dropped": 0,
-  "items": 7,
+  "items": 4,
   "blocks": {
-   "新活动": 3,
    "即将截止": 1,
    "新增免费资源": 3
   },
   "limit": 1500
  },
  "should_push": true,
- "report_md": "# AI 优惠雷达 · 2026-12-19（09:57）\n\n### 新活动 3 条\n\n- Qoder 国际站 Ultimate 限时免费 + 6 折｜截止 2026-12-21\n  Ultimate 每日免费额度 0×；超额 0.8×\n  来源 https://aitkradar.cn/deals/manual-qoder-intl-ultimate-free/\n  官方 https://docs.qoder.com/events/ultimatefreedec\n\n- TRAE 内置 Seed-2.2-Turbo 全量 5 折｜截止 2026-12-30\n  全量 5 折、会员 2.5 折，至 12-30\n  来源 https://aitkradar.cn/deals/manual-trae-seed22-turbo/\n  官方 https://www.trae.cn/\n\n- 七牛云 Conatus 限时免费：每日 1 亿 Token｜截止 2026-12-31\n  认证每日 1 亿；充值>100 后 10 亿\n  来源 https://aitkradar.cn/deals/manual-qiniu-conatus-free/\n  官方 https://www.qiniu.com/ai/free-models/conatus-2026\n\n### 即将截止 1 条\n\n- Qoder×Flova 无限创造计划（领200积分） — 2026-12-22（剩 3 天）\n  领 200 Flova 积分；视频赛奖金池 5 万起\n  来源 https://aitkradar.cn/deals/manual-qoder-flova-challenge/\n  官方 https://docs.qoder.cn/events/flova-video-challenge\n\n### 新增免费资源 3 条\n\n- TRAE 内置 Coze-2.2-Turbo 限时免费〔免费额度〕\n  限时免费，0× 倍率\n  来源 https://aitkradar.cn/deals/manual-trae-coze22-free/\n  官方 https://www.trae.cn/\n\n- Qoder CN 邀请好友完成任务得积分〔赠送额度〕\n  邀好友完成注册/使用/首购，双方得积分\n  来源 https://aitkradar.cn/deals/manual-qoder-cn-invite-friends/\n  官方 https://docs.qoder.cn/events/invite-friends\n\n- Qoder 国际站续费/升级加赠最高 3000 Credits〔赠送额度〕\n  月付续费/升级/重开加赠，最高 3,000 Credits\n  来源 https://aitkradar.cn/deals/manual-qoder-intl-renewal-3000/\n  官方 https://docs.qoder.com/events/december-renewal\n\n### 来源异常\n\n- DevTk.AI：解析到 0 条，疑似页面结构变动\n\n"
+ "report_md": "# AI 优惠雷达 · 2026-12-20（09:44）\n\n### 即将截止 1 条\n\n- 智谱：ZCode 周末包 GLM-5.4 1 亿 Tokens（不定期） — 2026-12-21（剩 1 天）\n  不定期发放，每期 1 亿 GLM-5.4 tokens\n  来源 https://aitkradar.cn/deals/manual-zcode-daily-300m/\n  官方 https://zcode.z.ai/cn/\n\n### 新增免费资源 4 条\n\n- 智谱 AI：ZCode 个人套餐：Lite 94.4/Pro 430.4/Max 862.4〔组合权益〕\n  Lite 94.4 元/月，Pro 430.4，Max 862.4\n  来源 https://aitkradar.cn/deals/manual-zcode-plans/\n  官方 https://zcode.z.ai/cn/\n\n- 无限可能 API〔Sub2API、每日签到、0.12 倍率、OpenAI Responses、Codex、GPT-6.3-Astra、AI〕\n  Sub2API 平台 · 注册送 0.5 + 每日签到 0.5 站内刀，文本组默认 0.12 倍率，支持 GPT-6.3-Astra / Codex / DSH / AI 绘图｜额度：注册 0.5／签到 0.5（site-usd）\n  来源 https://github.com/panxunying/ai-coding-welfare\n  官方 https://api.wuxiankeneng.top/\n\n- 蚂蚁数科MaaS〔积分制、免费额度、Anthropic 兼容、OpenAI 兼容、Claude Code、Codex〕\n  Token Plan for Agent 免费版 1,000 积分 + 邀请绑定双方各得 2,000 积分 · 兼容 Anthropic / OpenAI 双协议｜额度：注册 1000／邀请 2000（point）\n  来源 https://github.com/panxunying/ai-coding-welfare\n  官方 https://maas.antdigital.com/\n\n- 蚂蚁数科 DTMaaS（蚂蚁 MaaS）〔免费额度〕\n  来源 https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub\n  官方 https://maas.antdigital.com/\n\n### 免费站状态变化 2 条\n\n- 2026-12-19 04:42｜新收录 无限可能 API：注册送 0.5 站内刀，每日签到 0.5 站内刀\n- 2026-12-19 04:17｜新收录 蚂蚁数科MaaS：注册送 1000 积分，邀请再加 2000 积分\n\n### 来源异常\n\n- DevTk.AI：解析到 0 条，疑似页面结构变动\n\n"
 }

@@ -1,17 +1,16 @@
 {
  "stage": 3,
  "title": "文案：手机可读纯文本，推送端直接发送",
- "generated_at": "2026-12-19T09:57:04+08:00",
+ "generated_at": "2026-12-20T09:44:25+08:00",
  "meta": {
-  "chars": 580,
+  "chars": 300,
   "dropped": 0,
-  "items": 7,
+  "items": 4,
   "blocks": {
-   "新活动": 3,
    "即将截止": 1,
    "新增免费资源": 3
   },
   "limit": 1500
  },
- "brief": "【AI 优惠雷达】12-19 09:57\n\n■ 新活动\nTRAE 内置 Seed-2.2-Turbo 全量 5 折 ｜ https://www.trae.cn/\n七牛云 Conatus 限时免费：每日 1 亿 Token ｜ https://www.qiniu.com/ai/free-models/conatus-2026\nQoder 国际站 Ultimate 限时免费 + 6 折 ｜ 剩 2 天 ｜ https://docs.qoder.com/events/ultimatefreedec\n\n■ 即将截止\nQoder×Flova 无限创造计划（领200积分） ｜ 剩 3 天 ｜ https://docs.qoder.cn/events/flova-video-challenge\n\n■ 新增免费资源\nTRAE 内置 Coze-2.2-Turbo 限时免费 ｜ https://www.trae.cn/\nQoder CN 邀请好友完成任务得积分 ｜ https://docs.qoder.cn/events/invite-friends\nQoder 国际站续费/升级加赠最高 3000 Credits ｜ https://docs.qoder.com/events/december-renewal\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
+ "brief": "【AI 优惠雷达】12-20 09:44\n\n■ 即将截止\n智谱：ZCode 周末包 GLM-5.4 1 亿 Tokens（不定期） ｜ 剩 1 天 ｜ https://zcode.z.ai/cn/\n\n■ 新增免费资源\n智谱 AI：ZCode 个人套餐：Lite 94.4/Pro 430.4/Max 862.4 ｜ https://zcode.z.ai/cn/\n无限可能 API ｜ https://api.wuxiankeneng.top/\n蚂蚁数科 DTMaaS（蚂蚁 MaaS） ｜ https://maas.antdigital.com/\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
 }
