@@ -1,11 +1,23 @@
-【AI 优惠雷达】12-20 09:44
+【AI 优惠雷达】12-21 09:55
+
+■ 新活动
+JetBrains Junie Lite（Air / CLI） ｜ https://www.jetbrains.com/junie/
+超算互联网新人 1 亿 Token ｜ https://www.scnet.cn/home/subject/double11/index.html
 
 ■ 即将截止
-智谱：ZCode 周末包 GLM-5.4 1 亿 Tokens（不定期） ｜ 剩 1 天 ｜ https://zcode.z.ai/cn/
+Qoder 国际站 Ultimate 限时免费 + 6 折 ｜ 今天截止 ｜ https://docs.qoder.com/events/ultimatefreedec
+Qoder 新人任务：猫超卡+咖啡券+抽 iPhone ｜ 今天截止 ｜ https://docs.qoder.cn/events/task-rewards
+智谱：ZCode 周末包 GLM-5.4 1 亿 Tokens（不定期） ｜ 今天截止 ｜ https://zcode.z.ai/cn/
+QClaw 老用户迁移补贴 ｜ 剩 3 天 ｜ https://curl.qcloud.com/XWKzfPNG
+智谱：GLM-5.3-Flash 限时 2 倍用量（11-24~12-24） ｜ 剩 3 天 ｜ https://docs.bigmodel.cn/cn/coding-plan/overview
 
 ■ 新增免费资源
-智谱 AI：ZCode 个人套餐：Lite 94.4/Pro 430.4/Max 862.4 ｜ https://zcode.z.ai/cn/
-无限可能 API ｜ https://api.wuxiankeneng.top/
-蚂蚁数科 DTMaaS（蚂蚁 MaaS） ｜ https://maas.antdigital.com/
+NVIDIA NIM 免费 API ｜ https://build.nvidia.com/
+腾讯 EdgeOne Makers（AI 网关） ｜ https://pages.edgeone.ai/zh
+华为云 ModelArts 预置模型免费额度 ｜ https://www.huaweicloud.com/product/modelarts/studio.html
+小米 MiMo 新客赠金 ｜ https://mimo.mi.com/docs/zh-CN/quick-start/promotions/new%20user
+PPIO 注册代金券 ｜ https://ppio.com/
+Kiro 首升 Pro 免当月 ｜ https://kiro.dev/docs/billing/
+AMD Token Factory 免费模型 API ｜ https://developer.amd.com.cn/radeon/tokenfactory
 
 ⚠ 来源异常：DevTk.AI，本次结果可能不完整
