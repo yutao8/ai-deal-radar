@@ -1,73 +1,7 @@
 {
- "generated_at": "2026-12-21T09:55:25+08:00",
- "total": 284,
+ "generated_at": "2026-12-22T11:44:00+08:00",
+ "total": 282,
  "items": [
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-zcode-daily-300m/",
-   "src": "aitkradar",
-   "kind": "deal",
-   "title": "智谱：ZCode 周末包 GLM-5.4 1 亿 Tokens（不定期）",
-   "cat": "赠送额度",
-   "detail": "不定期发放，每期 1 亿 GLM-5.4 tokens",
-   "deadline": "2026-12-21",
-   "basis": "https://zcode.z.ai/cn/",
-   "link_source": "https://aitkradar.cn/deals/manual-zcode-daily-300m/",
-   "link_vendor": "https://zcode.z.ai/cn/",
-   "days_left": 0,
-   "srcs": [
-    "aitkradar"
-   ],
-   "keys": [
-    "aitkradar:https://aitkradar.cn/deals/manual-zcode-daily-300m/"
-   ],
-   "is_new": false,
-   "notify": true,
-   "src_name": "AI价格雷达"
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-task-rewards/",
-   "src": "aitkradar",
-   "kind": "deal",
-   "title": "Qoder 新人任务：猫超卡+咖啡券+抽 iPhone",
-   "cat": "组合权益",
-   "detail": "完成 Word/Excel 任务领 10 元猫超卡",
-   "deadline": "2026-12-21",
-   "basis": "https://docs.qoder.cn/events/task-rewards",
-   "link_source": "https://aitkradar.cn/deals/manual-qoder-task-rewards/",
-   "link_vendor": "https://docs.qoder.cn/events/task-rewards",
-   "days_left": 0,
-   "srcs": [
-    "aitkradar"
-   ],
-   "keys": [
-    "aitkradar:https://aitkradar.cn/deals/manual-qoder-task-rewards/"
-   ],
-   "is_new": false,
-   "notify": true,
-   "src_name": "AI价格雷达"
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-intl-ultimate-free/",
-   "src": "aitkradar",
-   "kind": "deal",
-   "title": "Qoder 国际站 Ultimate 限时免费 + 6 折",
-   "cat": "限时特价",
-   "detail": "Ultimate 每日免费额度 0×；超额 0.8×",
-   "deadline": "2026-12-21",
-   "basis": "https://docs.qoder.com/events/ultimatefreedec",
-   "link_source": "https://aitkradar.cn/deals/manual-qoder-intl-ultimate-free/",
-   "link_vendor": "https://docs.qoder.com/events/ultimatefreedec",
-   "days_left": 0,
-   "srcs": [
-    "aitkradar"
-   ],
-   "keys": [
-    "aitkradar:https://aitkradar.cn/deals/manual-qoder-intl-ultimate-free/"
-   ],
-   "is_new": false,
-   "notify": true,
-   "src_name": "AI价格雷达"
-  },
   {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-flova-challenge/",
    "src": "aitkradar",
@@ -79,7 +13,7 @@
    "basis": "https://docs.qoder.cn/events/flova-video-challenge",
    "link_source": "https://aitkradar.cn/deals/manual-qoder-flova-challenge/",
    "link_vendor": "https://docs.qoder.cn/events/flova-video-challenge",
-   "days_left": 1,
+   "days_left": 0,
    "srcs": [
     "aitkradar"
    ],
@@ -87,7 +21,7 @@
     "aitkradar:https://aitkradar.cn/deals/manual-qoder-flova-challenge/"
    ],
    "is_new": false,
-   "notify": false,
+   "notify": true,
    "src_name": "AI价格雷达"
   },
   {
@@ -101,7 +35,7 @@
    "basis": "https://docs.bigmodel.cn/cn/coding-plan/overview",
    "link_source": "https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/",
    "link_vendor": "https://docs.bigmodel.cn/cn/coding-plan/overview",
-   "days_left": 3,
+   "days_left": 2,
    "srcs": [
     "aitkradar"
    ],
@@ -109,7 +43,7 @@
     "aitkradar:https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/"
    ],
    "is_new": false,
-   "notify": true,
+   "notify": false,
    "src_name": "AI价格雷达"
   },
   {
@@ -2121,6 +2055,28 @@
    "days_left": null
   },
   {
+   "key": "welfare:site:12zx",
+   "src": "welfare",
+   "kind": "res",
+   "title": "12ZX",
+   "cat": "公益站、OpenAI Responses、GPT-6.3-Astra、Codex、每日签到、算力兑换、限编程用途",
+   "detail": "限编程用途公益中转 · OpenAI Responses 协议（GPT-6.3-Astra / 6.2 / 6.1）· 邀请注册送约 300 站内刀，主站每日签到领算力按 1:10 兑换（约 100–1,000 站内刀/天）｜额度：邀请 300／签到 100（site-usd）",
+   "deadline": "",
+   "basis": "https://api.12zx.net",
+   "link_source": "https://github.com/panxunying/ai-coding-welfare",
+   "link_vendor": "https://api.12zx.net/",
+   "srcs": [
+    "welfare"
+   ],
+   "keys": [
+    "welfare:site:12zx"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "ai-coding-welfare",
+   "days_left": null
+  },
+  {
    "key": "welfare:site:chatflowsai",
    "src": "welfare",
    "kind": "res",
@@ -2158,30 +2114,6 @@
    ],
    "keys": [
     "welfare:site:omniai"
-   ],
-   "is_new": false,
-   "notify": false,
-   "src_name": "ai-coding-welfare",
-   "days_left": null
-  },
-  {
-   "key": "welfare:site:antdigital",
-   "src": "welfare",
-   "kind": "res",
-   "title": "蚂蚁数科 DTMaaS（蚂蚁 MaaS）",
-   "cat": "积分制、免费额度、Anthropic 兼容、OpenAI 兼容、Claude Code、Codex",
-   "detail": "Token Plan for Agent 免费版 1,000 积分 + 邀请绑定双方各得 2,000 积分 · 兼容 Anthropic / OpenAI 双协议｜额度：注册 1000／邀请 2000（point）",
-   "deadline": "",
-   "basis": "https://maas.antdigital.com",
-   "link_source": "https://github.com/panxunying/ai-coding-welfare",
-   "link_vendor": "https://maas.antdigital.com/",
-   "srcs": [
-    "freehub",
-    "welfare"
-   ],
-   "keys": [
-    "welfare:site:antdigital",
-    "freehub:蚂蚁数科dtmaas（蚂蚁maas）"
    ],
    "is_new": false,
    "notify": false,
@@ -2764,6 +2696,28 @@
    "days_left": null
   },
   {
+   "key": "freehub:蚂蚁数科dtmaas（蚂蚁maas）",
+   "src": "freehub",
+   "kind": "res",
+   "title": "蚂蚁数科 DTMaaS（蚂蚁 MaaS）",
+   "cat": "免费额度",
+   "detail": "",
+   "deadline": "",
+   "basis": "",
+   "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
+   "link_vendor": "https://maas.antdigital.com/",
+   "srcs": [
+    "freehub"
+   ],
+   "keys": [
+    "freehub:蚂蚁数科dtmaas（蚂蚁maas）"
+   ],
+   "is_new": false,
+   "notify": false,
+   "src_name": "FreeLLM-API-KeyHub",
+   "days_left": null
+  },
+  {
    "key": "freehub:智谱ai（glm）",
    "src": "freehub",
    "kind": "res",
@@ -3234,7 +3188,7 @@
    "kind": "res",
    "title": "NVIDIA NIM 免费 API",
    "cat": "免费额度",
-   "detail": "限速 40 次/分钟｜build.nvidia.com 标注 Free Endpoint 的模型可免费原型调用、不按 Token 计费；需开发者账号与手机验证，输入输出会被记录用于改进服务",
+   "detail": "限速 40 次/分钟｜Free Endpoint 模型免费原型调用，不按 Token 计费；需注册并验证账号",
    "deadline": "",
    "basis": "",
    "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
@@ -3247,8 +3201,8 @@
     "freehub:nvidianim",
     "tokentab:g-nvidia-nim"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "FreeLLM-API-KeyHub",
    "days_left": null
   },
@@ -4653,8 +4607,8 @@
     "tokfbi:腾讯edgeonemakers（ai网关）",
     "tokentab:edgeone-makers"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "Token FBI",
    "days_left": null
   },
@@ -4963,8 +4917,8 @@
    "keys": [
     "tokfbi:jetbrainsjunielite（air/cli）"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "Token FBI",
    "days_left": null
   },
@@ -5047,7 +5001,7 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://curl.qcloud.com/XWKzfPNG",
-   "days_left": 3,
+   "days_left": 2,
    "srcs": [
     "tokentab"
    ],
@@ -5055,7 +5009,7 @@
     "tokentab:qclaw-move"
    ],
    "is_new": false,
-   "notify": true,
+   "notify": false,
    "src_name": "TokenTab 次元塔"
   },
   {
@@ -5768,7 +5722,7 @@
    "kind": "res",
    "title": "华为云 ModelArts 预置模型免费额度",
    "cat": "大模型 API",
-   "detail": "每模型 200 万 Token｜ModelArts Studio「预置服务 · 免费服务」逐模型领取，仅西南-贵阳一；一般按自然月发、各模型分开算，以控制台用量统计为准",
+   "detail": "每模型 200 万 Token｜ModelArts Studio 预置服务免费额度，仅限西南贵阳一领取",
    "deadline": "",
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
@@ -5779,8 +5733,8 @@
    "keys": [
     "tokentab:modelarts"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "TokenTab 次元塔",
    "days_left": null
   },
@@ -5790,7 +5744,7 @@
    "kind": "deal",
    "title": "超算互联网新人 1 亿 Token",
    "cat": "大模型 API",
-   "detail": "1 亿 Token · 30 天有效｜11-06 至 12-31 新注册，下载客户端在「新人专享」领，每个新号一次、每日限量；首期默认 GLM-5.3-Flash，实际模型以到账为准",
+   "detail": "1 亿 Token · 30 天有效｜新注册号下载客户端，在「新人专享」里领；每日限量，到账后 30 天有效",
    "deadline": "2026-12-31",
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
@@ -5801,8 +5755,8 @@
    "keys": [
     "tokentab:scnet-new"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "TokenTab 次元塔",
    "days_left": null
   },
@@ -5812,7 +5766,7 @@
    "kind": "res",
    "title": "小米 MiMo 新客赠金",
    "cat": "大模型 API",
-   "detail": "¥5 · 40 天有效｜注册后首次实名认证才发，仅完成注册不发；邀请注册 3 天内的新号绑定，双方各得 ¥10",
+   "detail": "¥5 · 40 天有效｜首次实名认证才发，仅注册不发；受邀新号注册 3 天内绑定，双方各得 ¥10",
    "deadline": "",
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
@@ -5823,8 +5777,8 @@
    "keys": [
     "tokentab:mimo-new"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "TokenTab 次元塔",
    "days_left": null
   },
@@ -5834,7 +5788,7 @@
    "kind": "res",
    "title": "PPIO 注册代金券",
    "cat": "大模型 API",
-   "detail": "¥15 代金券｜官方快速入门写注册即送，需实名；邀请人得 ¥30（180 天）、被邀请人再得 ¥15（90 天）",
+   "detail": "¥15 代金券｜注册即送；邀请好友完成实名认证，邀请人得 ¥30、被邀请人再得 ¥15",
    "deadline": "",
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
@@ -5845,8 +5799,8 @@
    "keys": [
     "tokentab:ppio-new"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "TokenTab 次元塔",
    "days_left": null
   },
@@ -5878,7 +5832,7 @@
    "kind": "res",
    "title": "Grok Build 免费档（原 Cursor）",
    "cat": "海外",
-   "detail": "免费 · 有限用量｜原 Cursor，11-30 更名并入 The X 订阅；免费档限次用 Grok、Composer，Claude、GPT 等第三方 Premium 起预付另计",
+   "detail": "免费 · 有限用量｜原 Cursor，免费档限次用 Grok；Claude、GPT 等第三方模型需另付费",
    "deadline": "",
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
@@ -5922,7 +5876,7 @@
    "kind": "res",
    "title": "Kiro 免费档",
    "cat": "海外",
-   "detail": "每月 50 积分｜官方 FAQ 称长期免费档：50 credits/月，开放权重模型与 Claude Sonnet 4.5，有额度限制",
+   "detail": "每月 50 积分｜可用 Sonnet 4.5 与 Haiku 4.5，及开放权重模型",
    "deadline": "",
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
@@ -5955,8 +5909,8 @@
    "keys": [
     "tokentab:g-kiro-trial"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "TokenTab 次元塔",
    "days_left": null
   },
@@ -6054,7 +6008,7 @@
    "kind": "res",
    "title": "AMD Token Factory 免费模型 API",
    "cat": "海外",
-   "detail": "每日额度 · 0 点重置｜中国站 Radeon Cloud，国内直连：免绑卡，OpenAI 与 Anthropic 双协议，含 DeepSeek-V4.1-Flash、GLM-5.3-Flash 等；额度按账号 pts、北京时间 0 点重置，仅限试用与开发，请求会记录约两天",
+   "detail": "每日额度 · 0 点重置｜免绑卡，兼容 OpenAI 与 Anthropic；按 pts 每日重置，仅限试用与开发",
    "deadline": "",
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
@@ -6065,8 +6019,8 @@
    "keys": [
     "tokentab:g-amd-tf"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "TokenTab 次元塔",
    "days_left": null
   },

@@ -1,179 +1,32 @@
 {
  "schema": 2,
  "source": "docs/deals.xml",
- "generated_at": "2026-12-21T09:55:25+08:00",
- "generated_date": "2026-12-21",
+ "generated_at": "2026-12-22T11:44:00+08:00",
+ "generated_date": "2026-12-22",
  "near_days": 3,
  "has_changes": true,
  "counts": {
-  "total": 284,
-  "new": 9,
-  "new_deals": 2,
-  "new_resources": 7,
-  "expiring": 6,
-  "expiring_new": 5,
+  "total": 282,
+  "new": 1,
+  "new_deals": 0,
+  "new_resources": 1,
+  "expiring": 3,
+  "expiring_new": 1,
   "failed_sources": 1
  },
- "new_deals": [
-  {
-   "key": "tokfbi:jetbrainsjunielite（air/cli）",
-   "title": "JetBrains Junie Lite（Air / CLI）",
-   "detail": "JetBrains 账号免费使用 Junie Lite 基础模型档（当前 GPT-6 Luna），无需绑卡；不消耗 AI 积分，官方未公布额度，offer 至 2026-12-31。",
-   "cat": "JetBrains·限时活动",
-   "link": "https://www.jetbrains.com/junie/",
-   "link_source": "https://token-fbi.com/table/",
-   "link_vendor": "https://www.jetbrains.com/junie/",
-   "src_name": "Token FBI",
-   "srcs": [
-    "tokfbi"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": null,
-   "is_new": true,
-   "notify": true
-  },
-  {
-   "key": "tokentab:scnet-new",
-   "title": "超算互联网新人 1 亿 Token",
-   "detail": "1 亿 Token · 30 天有效｜11-06 至 12-31 新注册，下载客户端在「新人专享」领，每个新号一次、每日限量；首期默认 GLM-5.3-Flash，实际模型以到账为准",
-   "cat": "大模型 API",
-   "link": "https://www.scnet.cn/home/subject/double11/index.html",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://www.scnet.cn/home/subject/double11/index.html",
-   "src_name": "TokenTab 次元塔",
-   "srcs": [
-    "tokentab"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": null,
-   "is_new": true,
-   "notify": true
-  }
- ],
+ "new_deals": [],
  "new_resources": [
   {
-   "key": "freehub:nvidianim",
-   "title": "NVIDIA NIM 免费 API",
-   "detail": "限速 40 次/分钟｜build.nvidia.com 标注 Free Endpoint 的模型可免费原型调用、不按 Token 计费；需开发者账号与手机验证，输入输出会被记录用于改进服务",
-   "cat": "免费额度",
-   "link": "https://build.nvidia.com/",
-   "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
-   "link_vendor": "https://build.nvidia.com/",
-   "src_name": "FreeLLM-API-KeyHub",
+   "key": "welfare:site:12zx",
+   "title": "12ZX",
+   "detail": "限编程用途公益中转 · OpenAI Responses 协议（GPT-6.3-Astra / 6.2 / 6.1）· 邀请注册送约 300 站内刀，主站每日签到领算力按 1:10 兑换（约 100–1,000 站内刀/天）｜额度：邀请 300／签到 100（site-usd）",
+   "cat": "公益站、OpenAI Responses、GPT-6.3-Astra、Codex、每日签到、算力兑换、限编程用途",
+   "link": "https://api.12zx.net/",
+   "link_source": "https://github.com/panxunying/ai-coding-welfare",
+   "link_vendor": "https://api.12zx.net/",
+   "src_name": "ai-coding-welfare",
    "srcs": [
-    "freehub",
-    "tokentab"
-   ],
-   "deadline": "",
-   "kind": "res",
-   "days_left": null,
-   "is_new": true,
-   "notify": true
-  },
-  {
-   "key": "tokfbi:腾讯edgeonemakers（ai网关）",
-   "title": "腾讯 EdgeOne Makers（AI 网关）",
-   "detail": "新账号赠 50 万 Token（账号内项目共享、免绑卡），网关内置 DeepSeek/MiniMax/混元；英文口径每月 50 万，以控制台为准。",
-   "cat": "免费层",
-   "link": "https://pages.edgeone.ai/zh",
-   "link_source": "https://token-fbi.com/table/",
-   "link_vendor": "https://pages.edgeone.ai/zh",
-   "src_name": "Token FBI",
-   "srcs": [
-    "tokentab",
-    "tokfbi"
-   ],
-   "deadline": "",
-   "kind": "res",
-   "days_left": null,
-   "is_new": true,
-   "notify": true
-  },
-  {
-   "key": "tokentab:modelarts",
-   "title": "华为云 ModelArts 预置模型免费额度",
-   "detail": "每模型 200 万 Token｜ModelArts Studio「预置服务 · 免费服务」逐模型领取，仅西南-贵阳一；一般按自然月发、各模型分开算，以控制台用量统计为准",
-   "cat": "大模型 API",
-   "link": "https://www.huaweicloud.com/product/modelarts/studio.html",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://www.huaweicloud.com/product/modelarts/studio.html",
-   "src_name": "TokenTab 次元塔",
-   "srcs": [
-    "tokentab"
-   ],
-   "deadline": "",
-   "kind": "res",
-   "days_left": null,
-   "is_new": true,
-   "notify": true
-  },
-  {
-   "key": "tokentab:mimo-new",
-   "title": "小米 MiMo 新客赠金",
-   "detail": "¥5 · 40 天有效｜注册后首次实名认证才发，仅完成注册不发；邀请注册 3 天内的新号绑定，双方各得 ¥10",
-   "cat": "大模型 API",
-   "link": "https://mimo.mi.com/docs/zh-CN/quick-start/promotions/new%20user",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://mimo.mi.com/docs/zh-CN/quick-start/promotions/new%20user",
-   "src_name": "TokenTab 次元塔",
-   "srcs": [
-    "tokentab"
-   ],
-   "deadline": "",
-   "kind": "res",
-   "days_left": null,
-   "is_new": true,
-   "notify": true
-  },
-  {
-   "key": "tokentab:ppio-new",
-   "title": "PPIO 注册代金券",
-   "detail": "¥15 代金券｜官方快速入门写注册即送，需实名；邀请人得 ¥30（180 天）、被邀请人再得 ¥15（90 天）",
-   "cat": "大模型 API",
-   "link": "https://ppio.com/",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://ppio.com/",
-   "src_name": "TokenTab 次元塔",
-   "srcs": [
-    "tokentab"
-   ],
-   "deadline": "",
-   "kind": "res",
-   "days_left": null,
-   "is_new": true,
-   "notify": true
-  },
-  {
-   "key": "tokentab:g-kiro-trial",
-   "title": "Kiro 首升 Pro 免当月",
-   "detail": "当月全免 + 500 点试用｜要绑信用卡，次月 1 号按 20 美元扣费；500 点只给首升，12 个月有效",
-   "cat": "海外",
-   "link": "https://kiro.dev/docs/billing/",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://kiro.dev/docs/billing/",
-   "src_name": "TokenTab 次元塔",
-   "srcs": [
-    "tokentab"
-   ],
-   "deadline": "",
-   "kind": "res",
-   "days_left": null,
-   "is_new": true,
-   "notify": true
-  },
-  {
-   "key": "tokentab:g-amd-tf",
-   "title": "AMD Token Factory 免费模型 API",
-   "detail": "每日额度 · 0 点重置｜中国站 Radeon Cloud，国内直连：免绑卡，OpenAI 与 Anthropic 双协议，含 DeepSeek-V4.1-Flash、GLM-5.3-Flash 等；额度按账号 pts、北京时间 0 点重置，仅限试用与开发，请求会记录约两天",
-   "cat": "海外",
-   "link": "https://developer.amd.com.cn/radeon/tokenfactory",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://developer.amd.com.cn/radeon/tokenfactory",
-   "src_name": "TokenTab 次元塔",
-   "srcs": [
-    "tokentab"
+    "welfare"
    ],
    "deadline": "",
    "kind": "res",
@@ -183,60 +36,6 @@
   }
  ],
  "expiring": [
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-intl-ultimate-free/",
-   "title": "Qoder 国际站 Ultimate 限时免费 + 6 折",
-   "detail": "Ultimate 每日免费额度 0×；超额 0.8×",
-   "cat": "限时特价",
-   "link": "https://docs.qoder.com/events/ultimatefreedec",
-   "link_source": "https://aitkradar.cn/deals/manual-qoder-intl-ultimate-free/",
-   "link_vendor": "https://docs.qoder.com/events/ultimatefreedec",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "2026-12-21",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-task-rewards/",
-   "title": "Qoder 新人任务：猫超卡+咖啡券+抽 iPhone",
-   "detail": "完成 Word/Excel 任务领 10 元猫超卡",
-   "cat": "组合权益",
-   "link": "https://docs.qoder.cn/events/task-rewards",
-   "link_source": "https://aitkradar.cn/deals/manual-qoder-task-rewards/",
-   "link_vendor": "https://docs.qoder.cn/events/task-rewards",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "2026-12-21",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-zcode-daily-300m/",
-   "title": "智谱：ZCode 周末包 GLM-5.4 1 亿 Tokens（不定期）",
-   "detail": "不定期发放，每期 1 亿 GLM-5.4 tokens",
-   "cat": "赠送额度",
-   "link": "https://zcode.z.ai/cn/",
-   "link_source": "https://aitkradar.cn/deals/manual-zcode-daily-300m/",
-   "link_vendor": "https://zcode.z.ai/cn/",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "2026-12-21",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
   {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-flova-challenge/",
    "title": "Qoder×Flova 无限创造计划（领200积分）",
@@ -251,29 +50,29 @@
    ],
    "deadline": "2026-12-22",
    "kind": "deal",
-   "days_left": 1,
+   "days_left": 0,
+   "is_new": false,
+   "notify": true
+  },
+  {
+   "key": "tokentab:qclaw-move",
+   "title": "QClaw 老用户迁移补贴",
+   "detail": "约 1,000 积分｜QClaw 12-24 停运，官网顶部迁移，1 个月内可领",
+   "cat": "Agent/编程助手",
+   "link": "https://curl.qcloud.com/XWKzfPNG",
+   "link_source": "https://www.tokentab.cn/deals.html",
+   "link_vendor": "https://curl.qcloud.com/XWKzfPNG",
+   "src_name": "TokenTab 次元塔",
+   "srcs": [
+    "tokentab"
+   ],
+   "deadline": "2026-12-24",
+   "kind": "deal",
+   "days_left": 2,
    "is_new": false,
    "notify": false
   },
   {
-   "key": "tokentab:qclaw-move",
-   "title": "QClaw 老用户迁移补贴",
-   "detail": "约 1,000 积分｜QClaw 12-24 停运，官网顶部迁移，1 个月内可领",
-   "cat": "Agent/编程助手",
-   "link": "https://curl.qcloud.com/XWKzfPNG",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://curl.qcloud.com/XWKzfPNG",
-   "src_name": "TokenTab 次元塔",
-   "srcs": [
-    "tokentab"
-   ],
-   "deadline": "2026-12-24",
-   "kind": "deal",
-   "days_left": 3,
-   "is_new": false,
-   "notify": true
-  },
-  {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/",
    "title": "智谱：GLM-5.3-Flash 限时 2 倍用量（11-24~12-24）",
    "detail": "套餐额度消耗减半，等于 2 倍用量",
@@ -287,104 +86,45 @@
    ],
    "deadline": "2026-12-24",
    "kind": "deal",
-   "days_left": 3,
+   "days_left": 2,
    "is_new": false,
-   "notify": true
+   "notify": false
   }
  ],
  "expiring_new": [
   {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-intl-ultimate-free/",
-   "title": "Qoder 国际站 Ultimate 限时免费 + 6 折",
-   "detail": "Ultimate 每日免费额度 0×；超额 0.8×",
-   "cat": "限时特价",
-   "link": "https://docs.qoder.com/events/ultimatefreedec",
-   "link_source": "https://aitkradar.cn/deals/manual-qoder-intl-ultimate-free/",
-   "link_vendor": "https://docs.qoder.com/events/ultimatefreedec",
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-flova-challenge/",
+   "title": "Qoder×Flova 无限创造计划（领200积分）",
+   "detail": "领 200 Flova 积分；视频赛奖金池 5 万起",
+   "cat": "免费额度",
+   "link": "https://docs.qoder.cn/events/flova-video-challenge",
+   "link_source": "https://aitkradar.cn/deals/manual-qoder-flova-challenge/",
+   "link_vendor": "https://docs.qoder.cn/events/flova-video-challenge",
    "src_name": "AI价格雷达",
    "srcs": [
     "aitkradar"
    ],
-   "deadline": "2026-12-21",
+   "deadline": "2026-12-22",
    "kind": "deal",
    "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-task-rewards/",
-   "title": "Qoder 新人任务：猫超卡+咖啡券+抽 iPhone",
-   "detail": "完成 Word/Excel 任务领 10 元猫超卡",
-   "cat": "组合权益",
-   "link": "https://docs.qoder.cn/events/task-rewards",
-   "link_source": "https://aitkradar.cn/deals/manual-qoder-task-rewards/",
-   "link_vendor": "https://docs.qoder.cn/events/task-rewards",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "2026-12-21",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-zcode-daily-300m/",
-   "title": "智谱：ZCode 周末包 GLM-5.4 1 亿 Tokens（不定期）",
-   "detail": "不定期发放，每期 1 亿 GLM-5.4 tokens",
-   "cat": "赠送额度",
-   "link": "https://zcode.z.ai/cn/",
-   "link_source": "https://aitkradar.cn/deals/manual-zcode-daily-300m/",
-   "link_vendor": "https://zcode.z.ai/cn/",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "2026-12-21",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "tokentab:qclaw-move",
-   "title": "QClaw 老用户迁移补贴",
-   "detail": "约 1,000 积分｜QClaw 12-24 停运，官网顶部迁移，1 个月内可领",
-   "cat": "Agent/编程助手",
-   "link": "https://curl.qcloud.com/XWKzfPNG",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://curl.qcloud.com/XWKzfPNG",
-   "src_name": "TokenTab 次元塔",
-   "srcs": [
-    "tokentab"
-   ],
-   "deadline": "2026-12-24",
-   "kind": "deal",
-   "days_left": 3,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/",
-   "title": "智谱：GLM-5.3-Flash 限时 2 倍用量（11-24~12-24）",
-   "detail": "套餐额度消耗减半，等于 2 倍用量",
-   "cat": "限时特价",
-   "link": "https://docs.bigmodel.cn/cn/coding-plan/overview",
-   "link_source": "https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/",
-   "link_vendor": "https://docs.bigmodel.cn/cn/coding-plan/overview",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "2026-12-24",
-   "kind": "deal",
-   "days_left": 3,
    "is_new": false,
    "notify": true
   }
  ],
- "events": [],
+ "events": [
+  {
+   "at": "2026-12-21T04:21:50.121Z",
+   "type": "site_removed",
+   "text": "移除收录 antdigital",
+   "severity": "major"
+  },
+  {
+   "at": "2026-12-21T03:01:01.486Z",
+   "type": "site_added",
+   "text": "新收录 12ZX：邀请再加 300 站内刀，每日签到 100 站内刀",
+   "severity": "major"
+  }
+ ],
  "failed_sources": [
   {
    "source": "devtk",
@@ -392,18 +132,17 @@
    "reason": "解析到 0 条，疑似页面结构变动"
   }
  ],
- "brief": "【AI 优惠雷达】12-21 09:55\n\n■ 新活动\nJetBrains Junie Lite（Air / CLI） ｜ https://www.jetbrains.com/junie/\n超算互联网新人 1 亿 Token ｜ https://www.scnet.cn/home/subject/double11/index.html\n\n■ 即将截止\nQoder 国际站 Ultimate 限时免费 + 6 折 ｜ 今天截止 ｜ https://docs.qoder.com/events/ultimatefreedec\nQoder 新人任务：猫超卡+咖啡券+抽 iPhone ｜ 今天截止 ｜ https://docs.qoder.cn/events/task-rewards\n智谱：ZCode 周末包 GLM-5.4 1 亿 Tokens（不定期） ｜ 今天截止 ｜ https://zcode.z.ai/cn/\nQClaw 老用户迁移补贴 ｜ 剩 3 天 ｜ https://curl.qcloud.com/XWKzfPNG\n智谱：GLM-5.3-Flash 限时 2 倍用量（11-24~12-24） ｜ 剩 3 天 ｜ https://docs.bigmodel.cn/cn/coding-plan/overview\n\n■ 新增免费资源\nNVIDIA NIM 免费 API ｜ https://build.nvidia.com/\n腾讯 EdgeOne Makers（AI 网关） ｜ https://pages.edgeone.ai/zh\n华为云 ModelArts 预置模型免费额度 ｜ https://www.huaweicloud.com/product/modelarts/studio.html\n小米 MiMo 新客赠金 ｜ https://mimo.mi.com/docs/zh-CN/quick-start/promotions/new%20user\nPPIO 注册代金券 ｜ https://ppio.com/\nKiro 首升 Pro 免当月 ｜ https://kiro.dev/docs/billing/\nAMD Token Factory 免费模型 API ｜ https://developer.amd.com.cn/radeon/tokenfactory\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整",
+ "brief": "【AI 优惠雷达】12-22 11:44\n\n■ 即将截止\nQoder×Flova 无限创造计划（领200积分） ｜ 今天截止 ｜ https://docs.qoder.cn/events/flova-video-challenge\n\n■ 新增免费资源\n12ZX ｜ https://api.12zx.net/\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整",
  "brief_meta": {
-  "chars": 1023,
+  "chars": 181,
   "dropped": 0,
-  "items": 14,
+  "items": 2,
   "blocks": {
-   "新活动": 2,
-   "即将截止": 5,
-   "新增免费资源": 7
+   "即将截止": 1,
+   "新增免费资源": 1
   },
   "limit": 1500
  },
  "should_push": true,
- "report_md": "# AI 优惠雷达 · 2026-12-21（09:55）\n\n### 新活动 2 条\n\n- JetBrains Junie Lite（Air / CLI）｜截止 2026-12-31\n  JetBrains 账号免费使用 Junie Lite 基础模型档（当前 GPT-6 Luna），无需绑卡；不消耗 AI 积分，官方未公布额度，offer 至 2026-12-31。\n  来源 https://token-fbi.com/table/\n  官方 https://www.jetbrains.com/junie/\n\n- 超算互联网新人 1 亿 Token｜截止 2026-12-31\n  1 亿 Token · 30 天有效｜11-06 至 12-31 新注册，下载客户端在「新人专享」领，每个新号一次、每日限量；首期默认 GLM-5.3-Flash，实际模型以到账为准\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://www.scnet.cn/home/subject/double11/index.html\n\n### 即将截止 5 条\n\n- Qoder 国际站 Ultimate 限时免费 + 6 折 — 2026-12-21（今天截止）\n  Ultimate 每日免费额度 0×；超额 0.8×\n  来源 https://aitkradar.cn/deals/manual-qoder-intl-ultimate-free/\n  官方 https://docs.qoder.com/events/ultimatefreedec\n- Qoder 新人任务：猫超卡+咖啡券+抽 iPhone — 2026-12-21（今天截止）\n  完成 Word/Excel 任务领 10 元猫超卡\n  来源 https://aitkradar.cn/deals/manual-qoder-task-rewards/\n  官方 https://docs.qoder.cn/events/task-rewards\n- 智谱：ZCode 周末包 GLM-5.4 1 亿 Tokens（不定期） — 2026-12-21（今天截止）\n  不定期发放，每期 1 亿 GLM-5.4 tokens\n  来源 https://aitkradar.cn/deals/manual-zcode-daily-300m/\n  官方 https://zcode.z.ai/cn/\n- QClaw 老用户迁移补贴 — 2026-12-24（剩 3 天）\n  约 1,000 积分｜QClaw 12-24 停运，官网顶部迁移，1 个月内可领\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://curl.qcloud.com/XWKzfPNG\n- 智谱：GLM-5.3-Flash 限时 2 倍用量（11-24~12-24） — 2026-12-24（剩 3 天）\n  套餐额度消耗减半，等于 2 倍用量\n  来源 https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/\n  官方 https://docs.bigmodel.cn/cn/coding-plan/overview\n\n### 新增免费资源 7 条\n\n- 华为云 ModelArts 预置模型免费额度〔大模型 API〕\n  每模型 200 万 Token｜ModelArts Studio「预置服务 · 免费服务」逐模型领取，仅西南-贵阳一；一般按自然月发、各模型分开算，以控制台用量统计为准\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://www.huaweicloud.com/product/modelarts/studio.html\n\n- EdgeOne Makers 内置模型额度〔大模型 API〕\n  每月 50 万 Token｜所有 Makers 用户自动下发、不用手领；另送 Edge Functions 300 万次/月，官方注商业化后配额可能调整\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://cloud.tencent.com/document/product/213/132789\n\n- 小米 MiMo 新客赠金〔大模型 API〕\n  ¥5 · 40 天有效｜注册后首次实名认证才发，仅完成注册不发；邀请注册 3 天内的新号绑定，双方各得 ¥10\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://mimo.mi.com/docs/zh-CN/quick-start/promotions/new%20user\n\n- PPIO 注册代金券〔大模型 API〕\n  ¥15 代金券｜官方快速入门写注册即送，需实名；邀请人得 ¥30（180 天）、被邀请人再得 ¥15（90 天）\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://ppio.com/\n\n- Kiro 首升 Pro 免当月〔海外〕\n  当月全免 + 500 点试用｜要绑信用卡，次月 1 号按 20 美元扣费；500 点只给首升，12 个月有效\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://kiro.dev/docs/billing/\n\n- AMD Token Factory 免费模型 API〔海外〕\n  每日额度 · 0 点重置｜中国站 Radeon Cloud，国内直连：免绑卡，OpenAI 与 Anthropic 双协议，含 DeepSeek-V4.1-Flash、GLM-5.3-Flash 等；额度按账号 pts、北京时间 0 点重置，仅限试用与开发，请求会记录约两天\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://developer.amd.com.cn/radeon/tokenfactory\n\n- NVIDIA NIM 免费 API〔海外〕\n  限速 40 次/分钟｜build.nvidia.com 标注 Free Endpoint 的模型可免费原型调用、不按 Token 计费；需开发者账号与手机验证，输入输出会被记录用于改进服务\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://build.nvidia.com/\n\n### 来源异常\n\n- DevTk.AI：解析到 0 条，疑似页面结构变动\n\n"
+ "report_md": "# AI 优惠雷达 · 2026-12-22（11:44）\n\n### 即将截止 1 条\n\n- Qoder×Flova 无限创造计划（领200积分） — 2026-12-22（今天截止）\n  领 200 Flova 积分；视频赛奖金池 5 万起\n  来源 https://aitkradar.cn/deals/manual-qoder-flova-challenge/\n  官方 https://docs.qoder.cn/events/flova-video-challenge\n\n### 新增免费资源 1 条\n\n- 12ZX〔公益站、OpenAI Responses、GPT-6.3-Astra、Codex、每日签到、算力兑换、限编程用途〕\n  限编程用途公益中转 · OpenAI Responses 协议（GPT-6.3-Astra / 6.2 / 6.1）· 邀请注册送约 300 站内刀，主站每日签到领算力按 1:10 兑换（约 100–1,000 站内刀/天）｜额度：邀请 300／签到 100（site-usd）\n  来源 https://github.com/panxunying/ai-coding-welfare\n  官方 https://api.12zx.net/\n\n### 免费站状态变化 2 条\n\n- 2026-12-21 04:21｜移除收录 antdigital\n- 2026-12-21 03:01｜新收录 12ZX：邀请再加 300 站内刀，每日签到 100 站内刀\n\n### 来源异常\n\n- DevTk.AI：解析到 0 条，疑似页面结构变动\n\n"
 }
