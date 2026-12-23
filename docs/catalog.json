@@ -1,29 +1,7 @@
 {
- "generated_at": "2026-12-22T11:44:00+08:00",
- "total": 282,
+ "generated_at": "2026-12-23T11:11:50+08:00",
+ "total": 283,
  "items": [
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qoder-flova-challenge/",
-   "src": "aitkradar",
-   "kind": "deal",
-   "title": "Qoder×Flova 无限创造计划（领200积分）",
-   "cat": "免费额度",
-   "detail": "领 200 Flova 积分；视频赛奖金池 5 万起",
-   "deadline": "2026-12-22",
-   "basis": "https://docs.qoder.cn/events/flova-video-challenge",
-   "link_source": "https://aitkradar.cn/deals/manual-qoder-flova-challenge/",
-   "link_vendor": "https://docs.qoder.cn/events/flova-video-challenge",
-   "days_left": 0,
-   "srcs": [
-    "aitkradar"
-   ],
-   "keys": [
-    "aitkradar:https://aitkradar.cn/deals/manual-qoder-flova-challenge/"
-   ],
-   "is_new": false,
-   "notify": true,
-   "src_name": "AI价格雷达"
-  },
   {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/",
    "src": "aitkradar",
@@ -35,7 +13,7 @@
    "basis": "https://docs.bigmodel.cn/cn/coding-plan/overview",
    "link_source": "https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/",
    "link_vendor": "https://docs.bigmodel.cn/cn/coding-plan/overview",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "aitkradar"
    ],
@@ -197,6 +175,28 @@
    ],
    "is_new": false,
    "notify": false,
+   "src_name": "AI价格雷达",
+   "days_left": null
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-newyear-2027/",
+   "src": "aitkradar",
+   "kind": "deal",
+   "title": "WorkBuddy 辞旧迎新：升级套餐加赠积分+必中盲盒（12.21-1.4）",
+   "cat": "赠送额度",
+   "detail": "升级套餐首月加赠 100/200/800 积分，再拆必中盲盒",
+   "deadline": "2027-01-04",
+   "basis": "https://www.workbuddy.cn/act/new-year-promotion-2027",
+   "link_source": "https://aitkradar.cn/deals/manual-workbuddy-newyear-2027/",
+   "link_vendor": "https://www.workbuddy.cn/act/new-year-promotion-2027",
+   "srcs": [
+    "aitkradar"
+   ],
+   "keys": [
+    "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-newyear-2027/"
+   ],
+   "is_new": true,
+   "notify": true,
    "src_name": "AI价格雷达",
    "days_left": null
   },
@@ -1589,7 +1589,7 @@
    "key": "aitkradar:https://aitkradar.cn/deals/manual-zcode-plans/",
    "src": "aitkradar",
    "kind": "res",
-   "title": "智谱 AI：ZCode 个人套餐：Lite 94.4/Pro 430.4/Max 862.4",
+   "title": "智谱：ZCode 个人套餐：Lite 94.4/Pro 430.4/Max 862.4",
    "cat": "组合权益",
    "detail": "Lite 94.4 元/月，Pro 430.4，Max 862.4",
    "deadline": "",
@@ -2008,6 +2008,32 @@
    "days_left": null
   },
   {
+   "key": "welfare:site:opendesign-router",
+   "src": "welfare",
+   "kind": "res",
+   "title": "OpenDesign Router",
+   "cat": "100+ 模型、Anthropic 兼容、OpenAI 兼容、Claude Code、Codex、CC Switch、多",
+   "detail": "GitHub 100K+ Star 开源团队出品 · 一把 Key 调用 100+ 文本/代码/多模态模型，Go 套餐首月 $8 起，按量 DeepSeek V4.1 Flash 低至 2 折｜额度：Go 订阅按 5h / 7 天周期自动刷新；按量 DeepSeek V4.1 Flash 低至 2 折（usd）",
+   "deadline": "",
+   "basis": "https://router.open-design.ai",
+   "link_source": "https://github.com/panxunying/ai-coding-welfare",
+   "link_vendor": "https://router.open-design.ai/",
+   "srcs": [
+    "freehub",
+    "tokfbi",
+    "welfare"
+   ],
+   "keys": [
+    "welfare:site:opendesign-router",
+    "freehub:openrouter",
+    "tokfbi:openrouter"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "ai-coding-welfare",
+   "days_left": null
+  },
+  {
    "key": "welfare:site:docode",
    "src": "welfare",
    "kind": "res",
@@ -2071,8 +2097,8 @@
    "keys": [
     "welfare:site:12zx"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "ai-coding-welfare",
    "days_left": null
   },
@@ -3382,32 +3408,6 @@
    "keys": [
     "freehub:groq",
     "tokentab:g-groq"
-   ],
-   "is_new": false,
-   "notify": false,
-   "src_name": "FreeLLM-API-KeyHub",
-   "days_left": null
-  },
-  {
-   "key": "freehub:openrouter",
-   "src": "freehub",
-   "kind": "res",
-   "title": "OpenRouter 免费模型",
-   "cat": "免费额度",
-   "detail": "免费模型（:free 后缀）每分钟 20 次、每日 50 次；账户累计充值满 $10 后每日上限提至 1000 次；永久免费、无截止时间。",
-   "deadline": "",
-   "basis": "",
-   "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
-   "link_vendor": "https://openrouter.ai/",
-   "srcs": [
-    "freehub",
-    "tokentab",
-    "tokfbi"
-   ],
-   "keys": [
-    "freehub:openrouter",
-    "tokfbi:openrouter",
-    "tokentab:g-openrouter"
    ],
    "is_new": false,
    "notify": false,
@@ -5001,7 +5001,7 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://curl.qcloud.com/XWKzfPNG",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "tokentab"
    ],
@@ -6106,6 +6106,28 @@
    ],
    "keys": [
     "tokentab:g-suno"
+   ],
+   "is_new": false,
+   "notify": false,
+   "src_name": "TokenTab 次元塔",
+   "days_left": null
+  },
+  {
+   "key": "tokentab:g-openrouter",
+   "src": "tokentab",
+   "kind": "res",
+   "title": "OpenRouter 免费模型",
+   "cat": "海外",
+   "detail": "0 元模型 · 每天 50 次｜20 次/分钟；充过 10 美元后每天 1,000 次",
+   "deadline": "",
+   "basis": "",
+   "link_source": "https://www.tokentab.cn/deals.html",
+   "link_vendor": "https://openrouter.ai/docs/api/reference/limits",
+   "srcs": [
+    "tokentab"
+   ],
+   "keys": [
+    "tokentab:g-openrouter"
    ],
    "is_new": false,
    "notify": false,
