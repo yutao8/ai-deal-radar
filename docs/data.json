@@ -1,61 +1,21 @@
 {
  "schema": 2,
  "source": "docs/deals.xml",
- "generated_at": "2026-12-23T11:11:50+08:00",
- "generated_date": "2026-12-23",
+ "generated_at": "2026-12-24T11:03:30+08:00",
+ "generated_date": "2026-12-24",
  "near_days": 3,
  "has_changes": true,
  "counts": {
   "total": 283,
-  "new": 2,
-  "new_deals": 1,
-  "new_resources": 1,
+  "new": 0,
+  "new_deals": 0,
+  "new_resources": 0,
   "expiring": 2,
-  "expiring_new": 0,
+  "expiring_new": 2,
   "failed_sources": 1
  },
- "new_deals": [
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-newyear-2027/",
-   "title": "WorkBuddy 辞旧迎新：升级套餐加赠积分+必中盲盒（12.21-1.4）",
-   "detail": "升级套餐首月加赠 100/200/800 积分，再拆必中盲盒",
-   "cat": "赠送额度",
-   "link": "https://www.workbuddy.cn/act/new-year-promotion-2027",
-   "link_source": "https://aitkradar.cn/deals/manual-workbuddy-newyear-2027/",
-   "link_vendor": "https://www.workbuddy.cn/act/new-year-promotion-2027",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "2027-01-04",
-   "kind": "deal",
-   "days_left": null,
-   "is_new": true,
-   "notify": true
-  }
- ],
- "new_resources": [
-  {
-   "key": "welfare:site:opendesign-router",
-   "title": "OpenDesign Router",
-   "detail": "GitHub 100K+ Star 开源团队出品 · 一把 Key 调用 100+ 文本/代码/多模态模型，Go 套餐首月 $8 起，按量 DeepSeek V4.1 Flash 低至 2 折｜额度：Go 订阅按 5h / 7 天周期自动刷新；按量 DeepSeek V4.1 Flash 低至 2 折（usd）",
-   "cat": "100+ 模型、Anthropic 兼容、OpenAI 兼容、Claude Code、Codex、CC Switch、多",
-   "link": "https://router.open-design.ai/",
-   "link_source": "https://github.com/panxunying/ai-coding-welfare",
-   "link_vendor": "https://router.open-design.ai/",
-   "src_name": "ai-coding-welfare",
-   "srcs": [
-    "freehub",
-    "tokfbi",
-    "welfare"
-   ],
-   "deadline": "",
-   "kind": "res",
-   "days_left": null,
-   "is_new": true,
-   "notify": true
-  }
- ],
+ "new_deals": [],
+ "new_resources": [],
  "expiring": [
   {
    "key": "tokentab:qclaw-move",
@@ -71,9 +31,9 @@
    ],
    "deadline": "2026-12-24",
    "kind": "deal",
-   "days_left": 1,
+   "days_left": 0,
    "is_new": false,
-   "notify": false
+   "notify": true
   },
   {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/",
@@ -89,24 +49,61 @@
    ],
    "deadline": "2026-12-24",
    "kind": "deal",
-   "days_left": 1,
+   "days_left": 0,
    "is_new": false,
-   "notify": false
+   "notify": true
   }
  ],
- "expiring_new": [],
+ "expiring_new": [
+  {
+   "key": "tokentab:qclaw-move",
+   "title": "QClaw 老用户迁移补贴",
+   "detail": "约 1,000 积分｜QClaw 12-24 停运，官网顶部迁移，1 个月内可领",
+   "cat": "Agent/编程助手",
+   "link": "https://curl.qcloud.com/XWKzfPNG",
+   "link_source": "https://www.tokentab.cn/deals.html",
+   "link_vendor": "https://curl.qcloud.com/XWKzfPNG",
+   "src_name": "TokenTab 次元塔",
+   "srcs": [
+    "tokentab"
+   ],
+   "deadline": "2026-12-24",
+   "kind": "deal",
+   "days_left": 0,
+   "is_new": false,
+   "notify": true
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/",
+   "title": "智谱：GLM-5.3-Flash 限时 2 倍用量（11-24~12-24）",
+   "detail": "套餐额度消耗减半，等于 2 倍用量",
+   "cat": "限时特价",
+   "link": "https://docs.bigmodel.cn/cn/coding-plan/overview",
+   "link_source": "https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/",
+   "link_vendor": "https://docs.bigmodel.cn/cn/coding-plan/overview",
+   "src_name": "AI价格雷达",
+   "srcs": [
+    "aitkradar"
+   ],
+   "deadline": "2026-12-24",
+   "kind": "deal",
+   "days_left": 0,
+   "is_new": false,
+   "notify": true
+  }
+ ],
  "events": [
   {
-   "at": "2026-12-22T13:06:38.388Z",
-   "type": "site_added",
-   "text": "新收录 OpenDesign Router：通过本页专属链接注册并完成首单付费（Go 套餐首月 $8 起，每月最高 $220 Coding Plan 额度），额外获赠 1 张额度重置卡；独立 API 钱包余额永不过期。",
+   "at": "2026-12-23T06:25:10.171Z",
+   "type": "site_removed",
+   "text": "移入历史区 Penguin Go：按维护者要求下架，移入历史区，不再推荐注册",
    "severity": "major"
   },
   {
-   "at": "2026-12-22T13:06:38.388Z",
-   "type": "announcement",
-   "text": "DoCode 发了公告：🎉claude最新模型：claude-sonnet-5-6和claude-opus-5-6模型已上架站点，价格同对应 5.5 模型 📌 更新方式： 在终端输入 claude update，完成后重启终端即可生效。",
-   "severity": "minor"
+   "at": "2026-12-23T06:25:10.171Z",
+   "type": "site_removed",
+   "text": "移入历史区 Muse：按维护者要求下架，移入历史区，不再推荐注册",
+   "severity": "major"
   }
  ],
  "failed_sources": [
@@ -116,17 +113,16 @@
    "reason": "解析到 0 条，疑似页面结构变动"
   }
  ],
- "brief": "【AI 优惠雷达】12-23 11:11\n\n■ 新活动\nWorkBuddy 辞旧迎新：升级套餐加赠积分+必中盲盒（12.21-1.4） ｜ https://www.workbuddy.cn/act/new-year-promotion-2027\n\n■ 新增免费资源\nOpenDesign Router ｜ https://router.open-design.ai/\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整",
+ "brief": "【AI 优惠雷达】12-24 11:03\n\n■ 即将截止\nQClaw 老用户迁移补贴 ｜ 今天截止 ｜ https://curl.qcloud.com/XWKzfPNG\n智谱：GLM-5.3-Flash 限时 2 倍用量（11-24~12-24） ｜ 今天截止 ｜ https://docs.bigmodel.cn/cn/coding-plan/overview\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整",
  "brief_meta": {
-  "chars": 210,
+  "chars": 208,
   "dropped": 0,
   "items": 2,
   "blocks": {
-   "新活动": 1,
-   "新增免费资源": 1
+   "即将截止": 2
   },
   "limit": 1500
  },
  "should_push": true,
- "report_md": "# AI 优惠雷达 · 2026-12-23（11:11）\n\n### 新活动 1 条\n\n- WorkBuddy 辞旧迎新：升级套餐加赠积分+必中盲盒（12.21-1.4）｜截止 2027-01-04\n  升级套餐首月加赠 100/200/800 积分，再拆必中盲盒\n  来源 https://aitkradar.cn/deals/manual-workbuddy-newyear-2027/\n  官方 https://www.workbuddy.cn/act/new-year-promotion-2027\n\n### 新增免费资源 1 条\n\n- OpenDesign Router〔100+ 模型、Anthropic 兼容、OpenAI 兼容、Claude Code、Codex、CC Switch、多〕\n  GitHub 100K+ Star 开源团队出品 · 一把 Key 调用 100+ 文本/代码/多模态模型，Go 套餐首月 $8 起，按量 DeepSeek V4.1 Flash 低至 2 折｜额度：Go 订阅按 5h / 7 天周期自动刷新；按量 DeepSeek V4.1 Flash 低至 2 \n  来源 https://github.com/panxunying/ai-coding-welfare\n  官方 https://router.open-design.ai/\n\n### 免费站状态变化 2 条\n\n- 2026-12-22 13:06｜新收录 OpenDesign Router：通过本页专属链接注册并完成首单付费（Go 套餐首月 $8 起，每月最高 $220 Coding Plan 额度），额外获赠 1 张额度重置卡；独立 API 钱包余额永不过期。\n- 2026-12-22 13:06｜DoCode 发了公告：🎉claude最新模型：claude-sonnet-5-6和claude-opus-5-6模型已上架站点，价格同对应 5.5 模型 📌 更新方式： 在终端输入 claude update，完成后重启终端即可生效。\n\n### 来源异常\n\n- DevTk.AI：解析到 0 条，疑似页面结构变动\n\n"
+ "report_md": "# AI 优惠雷达 · 2026-12-24（11:03）\n\n### 即将截止 2 条\n\n- QClaw 老用户迁移补贴 — 2026-12-24（今天截止）\n  约 1,000 积分｜QClaw 12-24 停运，官网顶部迁移，1 个月内可领\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://curl.qcloud.com/XWKzfPNG\n- 智谱：GLM-5.3-Flash 限时 2 倍用量（11-24~12-24） — 2026-12-24（今天截止）\n  套餐额度消耗减半，等于 2 倍用量\n  来源 https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/\n  官方 https://docs.bigmodel.cn/cn/coding-plan/overview\n\n### 免费站状态变化 2 条\n\n- 2026-12-23 06:25｜移入历史区 Penguin Go：按维护者要求下架，移入历史区，不再推荐注册\n- 2026-12-23 06:25｜移入历史区 Muse：按维护者要求下架，移入历史区，不再推荐注册\n\n### 来源异常\n\n- DevTk.AI：解析到 0 条，疑似页面结构变动\n\n"
 }

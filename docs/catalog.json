@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:11:50+08:00",
+ "generated_at": "2026-12-24T11:03:30+08:00",
  "total": 283,
  "items": [
   {
@@ -13,7 +13,7 @@
    "basis": "https://docs.bigmodel.cn/cn/coding-plan/overview",
    "link_source": "https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/",
    "link_vendor": "https://docs.bigmodel.cn/cn/coding-plan/overview",
-   "days_left": 1,
+   "days_left": 0,
    "srcs": [
     "aitkradar"
    ],
@@ -21,7 +21,7 @@
     "aitkradar:https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/"
    ],
    "is_new": false,
-   "notify": false,
+   "notify": true,
    "src_name": "AI价格雷达"
   },
   {
@@ -195,8 +195,8 @@
    "keys": [
     "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-newyear-2027/"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "AI价格雷达",
    "days_left": null
   },
@@ -2028,8 +2028,8 @@
     "freehub:openrouter",
     "tokfbi:openrouter"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "ai-coding-welfare",
    "days_left": null
   },
@@ -5001,7 +5001,7 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://curl.qcloud.com/XWKzfPNG",
-   "days_left": 1,
+   "days_left": 0,
    "srcs": [
     "tokentab"
    ],
@@ -5009,7 +5009,7 @@
     "tokentab:qclaw-move"
    ],
    "is_new": false,
-   "notify": false,
+   "notify": true,
    "src_name": "TokenTab 次元塔"
   },
   {

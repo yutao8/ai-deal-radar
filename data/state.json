@@ -447,9 +447,9 @@
   "tokentab:bailian-tp": 0,
   "tokfbi:千问办公（qwenwork，阿里）": 3,
   "tokentab:tencent-tp-dec": 3,
-  "tokentab:qclaw-move": 3,
-  "aitkradar:https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/": 3
+  "tokentab:qclaw-move": 0,
+  "aitkradar:https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/": 0
  },
- "last_run": "2026-12-23T11:11:50+08:00",
+ "last_run": "2026-12-24T11:03:30+08:00",
  "first_run": "2026-10-30T14:13:34+08:00"
 }
