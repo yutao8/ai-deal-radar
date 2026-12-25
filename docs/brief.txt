@@ -1,7 +1,11 @@
-【AI 优惠雷达】12-24 11:03
+【AI 优惠雷达】12-25 10:56
 
-■ 即将截止
-QClaw 老用户迁移补贴 ｜ 今天截止 ｜ https://curl.qcloud.com/XWKzfPNG
-智谱：GLM-5.3-Flash 限时 2 倍用量（11-24~12-24） ｜ 今天截止 ｜ https://docs.bigmodel.cn/cn/coding-plan/overview
+■ 新活动
+ScaleDown（5 款任务型模型 12 月免费） ｜ https://scaledown.ai/
+Sakana Code 启动额度 ｜ https://sakana.ai/code/
+
+■ 新增免费资源
+Pirten 开发者计划 ｜ https://free.pirten.com/
+LiveKit Cloud（Build 免费推理积分） ｜ https://livekit.io/pricing
 
 ⚠ 来源异常：DevTk.AI，本次结果可能不完整

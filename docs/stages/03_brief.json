@@ -1,15 +1,16 @@
 {
  "stage": 3,
  "title": "文案：手机可读纯文本，推送端直接发送",
- "generated_at": "2026-12-24T11:03:30+08:00",
+ "generated_at": "2026-12-25T10:56:10+08:00",
  "meta": {
-  "chars": 208,
+  "chars": 255,
   "dropped": 0,
-  "items": 2,
+  "items": 4,
   "blocks": {
-   "即将截止": 2
+   "新活动": 2,
+   "新增免费资源": 2
   },
   "limit": 1500
  },
- "brief": "【AI 优惠雷达】12-24 11:03\n\n■ 即将截止\nQClaw 老用户迁移补贴 ｜ 今天截止 ｜ https://curl.qcloud.com/XWKzfPNG\n智谱：GLM-5.3-Flash 限时 2 倍用量（11-24~12-24） ｜ 今天截止 ｜ https://docs.bigmodel.cn/cn/coding-plan/overview\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
+ "brief": "【AI 优惠雷达】12-25 10:56\n\n■ 新活动\nScaleDown（5 款任务型模型 12 月免费） ｜ https://scaledown.ai/\nSakana Code 启动额度 ｜ https://sakana.ai/code/\n\n■ 新增免费资源\nPirten 开发者计划 ｜ https://free.pirten.com/\nLiveKit Cloud（Build 免费推理积分） ｜ https://livekit.io/pricing\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
 }

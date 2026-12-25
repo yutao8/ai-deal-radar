@@ -1,108 +1,103 @@
 {
  "schema": 2,
  "source": "docs/deals.xml",
- "generated_at": "2026-12-24T11:03:30+08:00",
- "generated_date": "2026-12-24",
+ "generated_at": "2026-12-25T10:56:10+08:00",
+ "generated_date": "2026-12-25",
  "near_days": 3,
  "has_changes": true,
  "counts": {
-  "total": 283,
-  "new": 0,
-  "new_deals": 0,
-  "new_resources": 0,
-  "expiring": 2,
-  "expiring_new": 2,
+  "total": 284,
+  "new": 4,
+  "new_deals": 2,
+  "new_resources": 2,
+  "expiring": 0,
+  "expiring_new": 0,
   "failed_sources": 1
  },
- "new_deals": [],
- "new_resources": [],
- "expiring": [
+ "new_deals": [
   {
-   "key": "tokentab:qclaw-move",
-   "title": "QClaw 老用户迁移补贴",
-   "detail": "约 1,000 积分｜QClaw 12-24 停运，官网顶部迁移，1 个月内可领",
-   "cat": "Agent/编程助手",
-   "link": "https://curl.qcloud.com/XWKzfPNG",
+   "key": "tokfbi:scaledown（5款任务型模型12月免费）",
+   "title": "ScaleDown（5 款任务型模型 12 月免费）",
+   "detail": "5 款任务型模型（Classify/Extract/Toolcall/Summarize/Compress）2026 年 12 月全月免费；新账号另送 5,000 万 tokens、免绑卡。",
+   "cat": "ScaleDown·限时活动",
+   "link": "https://scaledown.ai/",
+   "link_source": "https://token-fbi.com/table/",
+   "link_vendor": "https://scaledown.ai/",
+   "src_name": "Token FBI",
+   "srcs": [
+    "tokentab",
+    "tokfbi"
+   ],
+   "deadline": "2026-12-31",
+   "kind": "deal",
+   "days_left": null,
+   "is_new": true,
+   "notify": true
+  },
+  {
+   "key": "tokentab:g-sakana-code",
+   "title": "Sakana Code 启动额度",
+   "detail": "10 美元 · 约 ¥72｜限 macOS/Linux；新老号每号一次，前 5,000 名，到账 1 个月内有效",
+   "cat": "海外",
+   "link": "https://sakana.ai/code/",
    "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://curl.qcloud.com/XWKzfPNG",
+   "link_vendor": "https://sakana.ai/code/",
    "src_name": "TokenTab 次元塔",
    "srcs": [
     "tokentab"
    ],
-   "deadline": "2026-12-24",
+   "deadline": "2027-01-31",
    "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/",
-   "title": "智谱：GLM-5.3-Flash 限时 2 倍用量（11-24~12-24）",
-   "detail": "套餐额度消耗减半，等于 2 倍用量",
-   "cat": "限时特价",
-   "link": "https://docs.bigmodel.cn/cn/coding-plan/overview",
-   "link_source": "https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/",
-   "link_vendor": "https://docs.bigmodel.cn/cn/coding-plan/overview",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "2026-12-24",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
+   "days_left": null,
+   "is_new": true,
    "notify": true
   }
  ],
- "expiring_new": [
+ "new_resources": [
   {
-   "key": "tokentab:qclaw-move",
-   "title": "QClaw 老用户迁移补贴",
-   "detail": "约 1,000 积分｜QClaw 12-24 停运，官网顶部迁移，1 个月内可领",
-   "cat": "Agent/编程助手",
-   "link": "https://curl.qcloud.com/XWKzfPNG",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://curl.qcloud.com/XWKzfPNG",
-   "src_name": "TokenTab 次元塔",
+   "key": "welfare:site:pirten",
+   "title": "Pirten 开发者计划",
+   "detail": "免费无限额度 gpt-6.3-astra · 商业编程对话数据授权合作模式（非公益站），支持 Anthropic Messages + OpenAI Responses（HTTP / WS），仅 QQ 邮箱注册｜额度：默认无限额度（初始 2 并发，按通过率最高升至 32 并发；无签到）（usd）",
+   "cat": "无限额度、GPT-6.3-Astra、数据授权合作、Anthropic 兼容、OpenAI Responses、Clau",
+   "link": "https://free.pirten.com/",
+   "link_source": "https://github.com/panxunying/ai-coding-welfare",
+   "link_vendor": "https://free.pirten.com/",
+   "src_name": "ai-coding-welfare",
    "srcs": [
-    "tokentab"
+    "welfare"
    ],
-   "deadline": "2026-12-24",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
+   "deadline": "",
+   "kind": "res",
+   "days_left": null,
+   "is_new": true,
    "notify": true
   },
   {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/",
-   "title": "智谱：GLM-5.3-Flash 限时 2 倍用量（11-24~12-24）",
-   "detail": "套餐额度消耗减半，等于 2 倍用量",
-   "cat": "限时特价",
-   "link": "https://docs.bigmodel.cn/cn/coding-plan/overview",
-   "link_source": "https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/",
-   "link_vendor": "https://docs.bigmodel.cn/cn/coding-plan/overview",
-   "src_name": "AI价格雷达",
+   "key": "tokfbi:livekitcloud（build免费推理积分）",
+   "title": "LiveKit Cloud（Build 免费推理积分）",
+   "detail": "Build 免费档每月 $2.50 推理积分，可调用 LLM/STT/TTS 等模型（单一 Key）；每模型 100 RPM、5 并发，超额即停不扣费，每月 1 日重置不结转。",
+   "cat": "LiveKit·免费层",
+   "link": "https://livekit.io/pricing",
+   "link_source": "https://token-fbi.com/table/",
+   "link_vendor": "https://livekit.io/pricing",
+   "src_name": "Token FBI",
    "srcs": [
-    "aitkradar"
+    "tokfbi"
    ],
-   "deadline": "2026-12-24",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
+   "deadline": "",
+   "kind": "res",
+   "days_left": null,
+   "is_new": true,
    "notify": true
   }
  ],
+ "expiring": [],
+ "expiring_new": [],
  "events": [
   {
-   "at": "2026-12-23T06:25:10.171Z",
-   "type": "site_removed",
-   "text": "移入历史区 Penguin Go：按维护者要求下架，移入历史区，不再推荐注册",
-   "severity": "major"
-  },
-  {
-   "at": "2026-12-23T06:25:10.171Z",
-   "type": "site_removed",
-   "text": "移入历史区 Muse：按维护者要求下架，移入历史区，不再推荐注册",
+   "at": "2026-12-25T01:33:08.093Z",
+   "type": "site_added",
+   "text": "新收录 Pirten 开发者计划：默认无限额度免费使用 gpt-6.3-astra（商业数据授权合作模式，须签署编程对话录制与第三方有偿许可协议后开通；无充值，不计入跨站美元合计）",
    "severity": "major"
   }
  ],
@@ -113,16 +108,17 @@
    "reason": "解析到 0 条，疑似页面结构变动"
   }
  ],
- "brief": "【AI 优惠雷达】12-24 11:03\n\n■ 即将截止\nQClaw 老用户迁移补贴 ｜ 今天截止 ｜ https://curl.qcloud.com/XWKzfPNG\n智谱：GLM-5.3-Flash 限时 2 倍用量（11-24~12-24） ｜ 今天截止 ｜ https://docs.bigmodel.cn/cn/coding-plan/overview\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整",
+ "brief": "【AI 优惠雷达】12-25 10:56\n\n■ 新活动\nScaleDown（5 款任务型模型 12 月免费） ｜ https://scaledown.ai/\nSakana Code 启动额度 ｜ https://sakana.ai/code/\n\n■ 新增免费资源\nPirten 开发者计划 ｜ https://free.pirten.com/\nLiveKit Cloud（Build 免费推理积分） ｜ https://livekit.io/pricing\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整",
  "brief_meta": {
-  "chars": 208,
+  "chars": 255,
   "dropped": 0,
-  "items": 2,
+  "items": 4,
   "blocks": {
-   "即将截止": 2
+   "新活动": 2,
+   "新增免费资源": 2
   },
   "limit": 1500
  },
  "should_push": true,
- "report_md": "# AI 优惠雷达 · 2026-12-24（11:03）\n\n### 即将截止 2 条\n\n- QClaw 老用户迁移补贴 — 2026-12-24（今天截止）\n  约 1,000 积分｜QClaw 12-24 停运，官网顶部迁移，1 个月内可领\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://curl.qcloud.com/XWKzfPNG\n- 智谱：GLM-5.3-Flash 限时 2 倍用量（11-24~12-24） — 2026-12-24（今天截止）\n  套餐额度消耗减半，等于 2 倍用量\n  来源 https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/\n  官方 https://docs.bigmodel.cn/cn/coding-plan/overview\n\n### 免费站状态变化 2 条\n\n- 2026-12-23 06:25｜移入历史区 Penguin Go：按维护者要求下架，移入历史区，不再推荐注册\n- 2026-12-23 06:25｜移入历史区 Muse：按维护者要求下架，移入历史区，不再推荐注册\n\n### 来源异常\n\n- DevTk.AI：解析到 0 条，疑似页面结构变动\n\n"
+ "report_md": "# AI 优惠雷达 · 2026-12-25（10:56）\n\n### 新活动 2 条\n\n- Sakana Code 启动额度｜截止 2027-01-31\n  10 美元 · 约 ¥72｜限 macOS/Linux；新老号每号一次，前 5,000 名，到账 1 个月内有效\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://sakana.ai/code/\n\n- ScaleDown 任务模型 12 月免费｜截止 2026-12-31\n  12 月不限量免费｜分类、抽取、摘要、压缩、工具调用 5 款任务模型，非通用聊天\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://www.scaledown.ai/pricing\n\n### 新增免费资源 2 条\n\n- Pirten 开发者计划〔无限额度、GPT-6.3-Astra、数据授权合作、Anthropic 兼容、OpenAI Responses、Clau〕\n  免费无限额度 gpt-6.3-astra · 商业编程对话数据授权合作模式（非公益站），支持 Anthropic Messages + OpenAI Responses（HTTP / WS），仅 QQ 邮箱注册｜额度：默认无限额度（初始 2 并发，按通过率最高升至 32 并发；无签到）（usd）\n  来源 https://github.com/panxunying/ai-coding-welfare\n  官方 https://free.pirten.com/\n\n- LiveKit Cloud（Build 免费推理积分）〔LiveKit·免费层〕\n  Build 免费档每月 $2.50 推理积分，可调用 LLM/STT/TTS 等模型（单一 Key）；每模型 100 RPM、5 并发，超额即停不扣费，每月 1 日重置不结转。\n  来源 https://token-fbi.com/table/\n  官方 https://livekit.io/pricing\n\n### 免费站状态变化 1 条\n\n- 2026-12-25 01:33｜新收录 Pirten 开发者计划：默认无限额度免费使用 gpt-6.3-astra（商业数据授权合作模式，须签署编程对话录制与第三方有偿许可协议后开通；无充值，不计入跨站美元合计）\n\n### 来源异常\n\n- DevTk.AI：解析到 0 条，疑似页面结构变动\n\n"
 }

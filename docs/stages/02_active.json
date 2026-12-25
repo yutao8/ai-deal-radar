@@ -1,35 +1,13 @@
 {
  "stage": 2,
  "title": "筛选去重：剔除非当前有效条目，跨站同活动合并为一条",
- "generated_at": "2026-12-24T11:03:30+08:00",
- "count": 283,
+ "generated_at": "2026-12-25T10:56:10+08:00",
+ "count": 284,
  "split": {
-  "deal": 28,
-  "res": 255
+  "deal": 27,
+  "res": 257
  },
  "items": [
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/",
-   "src": "aitkradar",
-   "kind": "deal",
-   "title": "智谱：GLM-5.3-Flash 限时 2 倍用量（11-24~12-24）",
-   "cat": "限时特价",
-   "detail": "套餐额度消耗减半，等于 2 倍用量",
-   "deadline": "2026-12-24",
-   "basis": "https://docs.bigmodel.cn/cn/coding-plan/overview",
-   "link_source": "https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/",
-   "link_vendor": "https://docs.bigmodel.cn/cn/coding-plan/overview",
-   "days_left": 0,
-   "srcs": [
-    "aitkradar"
-   ],
-   "keys": [
-    "aitkradar:https://aitkradar.cn/deals/manual-zhipu-glm53flash-2x/"
-   ],
-   "is_new": false,
-   "notify": true,
-   "src_name": "AI价格雷达"
-  },
   {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-trae-seed22-turbo/",
    "src": "aitkradar",
@@ -2087,6 +2065,28 @@
    "days_left": null
   },
   {
+   "key": "welfare:site:pirten",
+   "src": "welfare",
+   "kind": "res",
+   "title": "Pirten 开发者计划",
+   "cat": "无限额度、GPT-6.3-Astra、数据授权合作、Anthropic 兼容、OpenAI Responses、Clau",
+   "detail": "免费无限额度 gpt-6.3-astra · 商业编程对话数据授权合作模式（非公益站），支持 Anthropic Messages + OpenAI Responses（HTTP / WS），仅 QQ 邮箱注册｜额度：默认无限额度（初始 2 并发，按通过率最高升至 32 并发；无签到）（usd）",
+   "deadline": "",
+   "basis": "https://free.pirten.com",
+   "link_source": "https://github.com/panxunying/ai-coding-welfare",
+   "link_vendor": "https://free.pirten.com/",
+   "srcs": [
+    "welfare"
+   ],
+   "keys": [
+    "welfare:site:pirten"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "ai-coding-welfare",
+   "days_left": null
+  },
+  {
    "key": "welfare:site:12zx",
    "src": "welfare",
    "kind": "res",
@@ -3822,7 +3822,7 @@
    "kind": "res",
    "title": "字节 TRAE（AI IDE）",
    "cat": "长期免费",
-   "detail": "免费档 ¥0：每月 500 积分、全部功能免费使用、2 个云端任务并发；经分享链接注册并登录桌面端另得 2,500 积分（邀请 500 + 新人 2,000，31 天有效）。",
+   "detail": "免费档 ¥0：每月 500 积分、全部功能免费使用、2 个云端任务并发。",
    "deadline": "",
    "basis": "",
    "link_source": "https://token-fbi.com/table/",
@@ -4786,13 +4786,15 @@
    "link_source": "https://token-fbi.com/table/",
    "link_vendor": "https://scaledown.ai/",
    "srcs": [
+    "tokentab",
     "tokfbi"
    ],
    "keys": [
-    "tokfbi:scaledown（5款任务型模型12月免费）"
+    "tokfbi:scaledown（5款任务型模型12月免费）",
+    "tokentab:g-scaledown"
    ],
-   "is_new": false,
-   "notify": false,
+   "is_new": true,
+   "notify": true,
    "src_name": "Token FBI",
    "days_left": null
   },
@@ -4929,6 +4931,28 @@
    "days_left": null
   },
   {
+   "key": "tokfbi:livekitcloud（build免费推理积分）",
+   "src": "tokfbi",
+   "kind": "res",
+   "title": "LiveKit Cloud（Build 免费推理积分）",
+   "cat": "LiveKit·免费层",
+   "detail": "Build 免费档每月 $2.50 推理积分，可调用 LLM/STT/TTS 等模型（单一 Key）；每模型 100 RPM、5 并发，超额即停不扣费，每月 1 日重置不结转。",
+   "deadline": "",
+   "basis": "",
+   "link_source": "https://token-fbi.com/table/",
+   "link_vendor": "https://livekit.io/pricing",
+   "srcs": [
+    "tokfbi"
+   ],
+   "keys": [
+    "tokfbi:livekitcloud（build免费推理积分）"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "Token FBI",
+   "days_left": null
+  },
+  {
    "key": "tokentab:wb-invite",
    "src": "tokentab",
    "kind": "res",
@@ -4995,28 +5019,6 @@
    "notify": false,
    "src_name": "TokenTab 次元塔",
    "days_left": null
-  },
-  {
-   "key": "tokentab:qclaw-move",
-   "src": "tokentab",
-   "kind": "deal",
-   "title": "QClaw 老用户迁移补贴",
-   "cat": "Agent/编程助手",
-   "detail": "约 1,000 积分｜QClaw 12-24 停运，官网顶部迁移，1 个月内可领",
-   "deadline": "2026-12-24",
-   "basis": "",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://curl.qcloud.com/XWKzfPNG",
-   "days_left": 0,
-   "srcs": [
-    "tokentab"
-   ],
-   "keys": [
-    "tokentab:qclaw-move"
-   ],
-   "is_new": false,
-   "notify": true,
-   "src_name": "TokenTab 次元塔"
   },
   {
    "key": "tokentab:marvis",
@@ -5354,7 +5356,7 @@
    "kind": "deal",
    "title": "腾讯云 Token Plan 折扣季",
    "cat": "大模型 API",
-   "detail": "Kimi K2.8 八折 · DeepSeek 三折｜积分抵扣价，仅限通用 Token Plan",
+   "detail": "Kimi K2.8 八折 · DeepSeek 三折｜积分抵扣价；活动1含Hy4五折至12-31 12:00，活动2/3仅通用套餐",
    "deadline": "2026-12-31",
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
@@ -5926,7 +5928,7 @@
    "kind": "res",
    "title": "Antigravity 免费档",
    "cat": "海外",
-   "detail": "0 元 · Gemini 4 Hydrogen 可用｜按周给配额，补全与 Command 不限次；免费只剩 Hydrogen 一档",
+   "detail": "0 元 · Helium 与 Hydrogen 可用｜免费档默认 Gemini Helium，按周给配额；补全与 Command 不限次",
    "deadline": "",
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
@@ -5939,6 +5941,28 @@
    ],
    "is_new": false,
    "notify": false,
+   "src_name": "TokenTab 次元塔",
+   "days_left": null
+  },
+  {
+   "key": "tokentab:g-sakana-code",
+   "src": "tokentab",
+   "kind": "deal",
+   "title": "Sakana Code 启动额度",
+   "cat": "海外",
+   "detail": "10 美元 · 约 ¥72｜限 macOS/Linux；新老号每号一次，前 5,000 名，到账 1 个月内有效",
+   "deadline": "2027-01-31",
+   "basis": "",
+   "link_source": "https://www.tokentab.cn/deals.html",
+   "link_vendor": "https://sakana.ai/code/",
+   "srcs": [
+    "tokentab"
+   ],
+   "keys": [
+    "tokentab:g-sakana-code"
+   ],
+   "is_new": true,
+   "notify": true,
    "src_name": "TokenTab 次元塔",
    "days_left": null
   },
