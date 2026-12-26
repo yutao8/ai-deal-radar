@@ -1,16 +1,17 @@
 {
  "stage": 3,
  "title": "文案：手机可读纯文本，推送端直接发送",
- "generated_at": "2026-12-25T10:56:10+08:00",
+ "generated_at": "2026-12-26T10:49:46+08:00",
  "meta": {
-  "chars": 255,
+  "chars": 325,
   "dropped": 0,
   "items": 4,
   "blocks": {
-   "新活动": 2,
+   "新活动": 1,
+   "即将截止": 1,
    "新增免费资源": 2
   },
   "limit": 1500
  },
- "brief": "【AI 优惠雷达】12-25 10:56\n\n■ 新活动\nScaleDown（5 款任务型模型 12 月免费） ｜ https://scaledown.ai/\nSakana Code 启动额度 ｜ https://sakana.ai/code/\n\n■ 新增免费资源\nPirten 开发者计划 ｜ https://free.pirten.com/\nLiveKit Cloud（Build 免费推理积分） ｜ https://livekit.io/pricing\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
+ "brief": "【AI 优惠雷达】12-26 10:49\n\n■ 新活动\nFish Audio（S3 Pro 免费 TTS API） ｜ https://fish.audio/blog/fish-audio-s3-pro\n\n■ 即将截止\nInception Labs（Mercury 3 扩散式大模型） ｜ 剩 2 天 ｜ https://platform.inceptionlabs.ai/\n\n■ 新增免费资源\nMunito AI（欧洲开放模型推理 API） ｜ https://console.munito.ai/\nCapy Free（多智能体编程免费模型） ｜ https://capy.ai/pricing\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
 }

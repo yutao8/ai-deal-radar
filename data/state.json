@@ -434,7 +434,10 @@
   "welfare:site:pirten": "2026-12-25",
   "tokfbi:livekitcloud（build免费推理积分）": "2026-12-25",
   "tokentab:g-sakana-code": "2026-12-25",
-  "tokentab:g-scaledown": "2026-12-25"
+  "tokentab:g-scaledown": "2026-12-25",
+  "tokfbi:munitoai（欧洲开放模型推理api）": "2026-12-26",
+  "tokfbi:fishaudio（s3pro免费ttsapi）": "2026-12-26",
+  "tokfbi:capyfree（多智能体编程免费模型）": "2026-12-26"
  },
  "expiring_notified": {
   "tokfbi:workbuddy": 0,
@@ -450,8 +453,9 @@
   "tokentab:tencent-hy4-half": 0,
   "tokentab:bailian-tp": 0,
   "tokfbi:千问办公（qwenwork，阿里）": 3,
-  "tokentab:tencent-tp-dec": 3
+  "tokentab:tencent-tp-dec": 3,
+  "tokfbi:inceptionlabs（mercury3扩散式大模型）": 2
  },
- "last_run": "2026-12-25T10:56:10+08:00",
+ "last_run": "2026-12-26T10:49:46+08:00",
  "first_run": "2026-10-30T14:13:34+08:00"
 }

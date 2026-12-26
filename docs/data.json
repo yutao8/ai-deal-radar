@@ -1,52 +1,33 @@
 {
  "schema": 2,
  "source": "docs/deals.xml",
- "generated_at": "2026-12-25T10:56:10+08:00",
- "generated_date": "2026-12-25",
+ "generated_at": "2026-12-26T10:49:46+08:00",
+ "generated_date": "2026-12-26",
  "near_days": 3,
  "has_changes": true,
  "counts": {
-  "total": 284,
-  "new": 4,
-  "new_deals": 2,
+  "total": 287,
+  "new": 3,
+  "new_deals": 1,
   "new_resources": 2,
-  "expiring": 0,
-  "expiring_new": 0,
+  "expiring": 1,
+  "expiring_new": 1,
   "failed_sources": 1
  },
  "new_deals": [
   {
-   "key": "tokfbi:scaledown（5款任务型模型12月免费）",
-   "title": "ScaleDown（5 款任务型模型 12 月免费）",
-   "detail": "5 款任务型模型（Classify/Extract/Toolcall/Summarize/Compress）2026 年 12 月全月免费；新账号另送 5,000 万 tokens、免绑卡。",
-   "cat": "ScaleDown·限时活动",
-   "link": "https://scaledown.ai/",
+   "key": "tokfbi:fishaudio（s3pro免费ttsapi）",
+   "title": "Fish Audio（S3 Pro 免费 TTS API）",
+   "detail": "旗舰 TTS 模型 s3-pro-free 按 $0 / 百万 UTF-8 字节免费调用（与付费 s3-pro 同一模型），限测试、原型与开发用途的合理使用范围，无需绑卡、按量付费档月费 $0、5 并发；官方博客写明可用至 2026-12-31。",
+   "cat": "Fish Audio·限时活动",
+   "link": "https://fish.audio/blog/fish-audio-s3-pro",
    "link_source": "https://token-fbi.com/table/",
-   "link_vendor": "https://scaledown.ai/",
+   "link_vendor": "https://fish.audio/blog/fish-audio-s3-pro",
    "src_name": "Token FBI",
    "srcs": [
-    "tokentab",
     "tokfbi"
    ],
    "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": null,
-   "is_new": true,
-   "notify": true
-  },
-  {
-   "key": "tokentab:g-sakana-code",
-   "title": "Sakana Code 启动额度",
-   "detail": "10 美元 · 约 ¥72｜限 macOS/Linux；新老号每号一次，前 5,000 名，到账 1 个月内有效",
-   "cat": "海外",
-   "link": "https://sakana.ai/code/",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://sakana.ai/code/",
-   "src_name": "TokenTab 次元塔",
-   "srcs": [
-    "tokentab"
-   ],
-   "deadline": "2027-01-31",
    "kind": "deal",
    "days_left": null,
    "is_new": true,
@@ -55,16 +36,16 @@
  ],
  "new_resources": [
   {
-   "key": "welfare:site:pirten",
-   "title": "Pirten 开发者计划",
-   "detail": "免费无限额度 gpt-6.3-astra · 商业编程对话数据授权合作模式（非公益站），支持 Anthropic Messages + OpenAI Responses（HTTP / WS），仅 QQ 邮箱注册｜额度：默认无限额度（初始 2 并发，按通过率最高升至 32 并发；无签到）（usd）",
-   "cat": "无限额度、GPT-6.3-Astra、数据授权合作、Anthropic 兼容、OpenAI Responses、Clau",
-   "link": "https://free.pirten.com/",
-   "link_source": "https://github.com/panxunying/ai-coding-welfare",
-   "link_vendor": "https://free.pirten.com/",
-   "src_name": "ai-coding-welfare",
+   "key": "tokfbi:munitoai（欧洲开放模型推理api）",
+   "title": "Munito AI（欧洲开放模型推理 API）",
+   "detail": "免费档按组织与模型计每日额度：DeepSeek-V4.1-Flash-1214/1017、GLM-5.3-Flash、DeepSeek-V4-Flash 各 100 万 Tokens/日，其余聊天模型各 400 万 Tokens/日；UTC 0 点重置、单次请求上限 25.6 万 Tokens，手机验证激活、免绑卡。",
+   "cat": "Munito AI·免费层",
+   "link": "https://console.munito.ai/",
+   "link_source": "https://token-fbi.com/table/",
+   "link_vendor": "https://console.munito.ai/",
+   "src_name": "Token FBI",
    "srcs": [
-    "welfare"
+    "tokfbi"
    ],
    "deadline": "",
    "kind": "res",
@@ -73,13 +54,13 @@
    "notify": true
   },
   {
-   "key": "tokfbi:livekitcloud（build免费推理积分）",
-   "title": "LiveKit Cloud（Build 免费推理积分）",
-   "detail": "Build 免费档每月 $2.50 推理积分，可调用 LLM/STT/TTS 等模型（单一 Key）；每模型 100 RPM、5 并发，超额即停不扣费，每月 1 日重置不结转。",
-   "cat": "LiveKit·免费层",
-   "link": "https://livekit.io/pricing",
+   "key": "tokfbi:capyfree（多智能体编程免费模型）",
+   "title": "Capy Free（多智能体编程免费模型）",
+   "detail": "免费档 $0/月免绑卡：4 款模型不限量（Particle-1 全球无广告；DeepSeek V4.1 Flash 1214/1017、GLM-5.3-Flash 限美加英澳并带广告卡）；每月 100 审查积分。",
+   "cat": "Scrapybara, Inc.·长期免费",
+   "link": "https://capy.ai/pricing",
    "link_source": "https://token-fbi.com/table/",
-   "link_vendor": "https://livekit.io/pricing",
+   "link_vendor": "https://capy.ai/pricing",
    "src_name": "Token FBI",
    "srcs": [
     "tokfbi"
@@ -91,13 +72,57 @@
    "notify": true
   }
  ],
- "expiring": [],
- "expiring_new": [],
+ "expiring": [
+  {
+   "key": "tokfbi:inceptionlabs（mercury3扩散式大模型）",
+   "title": "Inception Labs（Mercury 3 扩散式大模型）",
+   "detail": "每个新账户一次性赠送 1 亿 Tokens（全模型共享，不按模型分别发放），无需绑定支付方式；Mercury 3 上线 5 折：输入 $0.10 / 输出 $0.35 每百万 Tokens（原价 $0.20 / $0.70），缓存读取 $0.01。1M 上下文、单次最多 131,072 输出 Tokens。 Mercury API 将于 2026-12-28 关停，之后无法访问服务与已提交数据，免费额度须在此前用完。",
+   "cat": "Inception Labs·注册赠送",
+   "link": "https://platform.inceptionlabs.ai/",
+   "link_source": "https://token-fbi.com/table/",
+   "link_vendor": "https://platform.inceptionlabs.ai/",
+   "src_name": "Token FBI",
+   "srcs": [
+    "tokfbi"
+   ],
+   "deadline": "2026-12-28",
+   "kind": "deal",
+   "days_left": 2,
+   "is_new": false,
+   "notify": true
+  }
+ ],
+ "expiring_new": [
+  {
+   "key": "tokfbi:inceptionlabs（mercury3扩散式大模型）",
+   "title": "Inception Labs（Mercury 3 扩散式大模型）",
+   "detail": "每个新账户一次性赠送 1 亿 Tokens（全模型共享，不按模型分别发放），无需绑定支付方式；Mercury 3 上线 5 折：输入 $0.10 / 输出 $0.35 每百万 Tokens（原价 $0.20 / $0.70），缓存读取 $0.01。1M 上下文、单次最多 131,072 输出 Tokens。 Mercury API 将于 2026-12-28 关停，之后无法访问服务与已提交数据，免费额度须在此前用完。",
+   "cat": "Inception Labs·注册赠送",
+   "link": "https://platform.inceptionlabs.ai/",
+   "link_source": "https://token-fbi.com/table/",
+   "link_vendor": "https://platform.inceptionlabs.ai/",
+   "src_name": "Token FBI",
+   "srcs": [
+    "tokfbi"
+   ],
+   "deadline": "2026-12-28",
+   "kind": "deal",
+   "days_left": 2,
+   "is_new": false,
+   "notify": true
+  }
+ ],
  "events": [
   {
-   "at": "2026-12-25T01:33:08.093Z",
-   "type": "site_added",
-   "text": "新收录 Pirten 开发者计划：默认无限额度免费使用 gpt-6.3-astra（商业数据授权合作模式，须签署编程对话录制与第三方有偿许可协议后开通；无充值，不计入跨站美元合计）",
+   "at": "2026-12-25T21:25:21.186Z",
+   "type": "online",
+   "text": "Claude Agent 恢复在线",
+   "severity": "major"
+  },
+  {
+   "at": "2026-12-25T13:51:41.409Z",
+   "type": "offline",
+   "text": "Claude Agent 探测不到了：注册页与公开接口都没响应",
    "severity": "major"
   }
  ],
@@ -108,17 +133,18 @@
    "reason": "解析到 0 条，疑似页面结构变动"
   }
  ],
- "brief": "【AI 优惠雷达】12-25 10:56\n\n■ 新活动\nScaleDown（5 款任务型模型 12 月免费） ｜ https://scaledown.ai/\nSakana Code 启动额度 ｜ https://sakana.ai/code/\n\n■ 新增免费资源\nPirten 开发者计划 ｜ https://free.pirten.com/\nLiveKit Cloud（Build 免费推理积分） ｜ https://livekit.io/pricing\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整",
+ "brief": "【AI 优惠雷达】12-26 10:49\n\n■ 新活动\nFish Audio（S3 Pro 免费 TTS API） ｜ https://fish.audio/blog/fish-audio-s3-pro\n\n■ 即将截止\nInception Labs（Mercury 3 扩散式大模型） ｜ 剩 2 天 ｜ https://platform.inceptionlabs.ai/\n\n■ 新增免费资源\nMunito AI（欧洲开放模型推理 API） ｜ https://console.munito.ai/\nCapy Free（多智能体编程免费模型） ｜ https://capy.ai/pricing\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整",
  "brief_meta": {
-  "chars": 255,
+  "chars": 325,
   "dropped": 0,
   "items": 4,
   "blocks": {
-   "新活动": 2,
+   "新活动": 1,
+   "即将截止": 1,
    "新增免费资源": 2
   },
   "limit": 1500
  },
  "should_push": true,
- "report_md": "# AI 优惠雷达 · 2026-12-25（10:56）\n\n### 新活动 2 条\n\n- Sakana Code 启动额度｜截止 2027-01-31\n  10 美元 · 约 ¥72｜限 macOS/Linux；新老号每号一次，前 5,000 名，到账 1 个月内有效\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://sakana.ai/code/\n\n- ScaleDown 任务模型 12 月免费｜截止 2026-12-31\n  12 月不限量免费｜分类、抽取、摘要、压缩、工具调用 5 款任务模型，非通用聊天\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://www.scaledown.ai/pricing\n\n### 新增免费资源 2 条\n\n- Pirten 开发者计划〔无限额度、GPT-6.3-Astra、数据授权合作、Anthropic 兼容、OpenAI Responses、Clau〕\n  免费无限额度 gpt-6.3-astra · 商业编程对话数据授权合作模式（非公益站），支持 Anthropic Messages + OpenAI Responses（HTTP / WS），仅 QQ 邮箱注册｜额度：默认无限额度（初始 2 并发，按通过率最高升至 32 并发；无签到）（usd）\n  来源 https://github.com/panxunying/ai-coding-welfare\n  官方 https://free.pirten.com/\n\n- LiveKit Cloud（Build 免费推理积分）〔LiveKit·免费层〕\n  Build 免费档每月 $2.50 推理积分，可调用 LLM/STT/TTS 等模型（单一 Key）；每模型 100 RPM、5 并发，超额即停不扣费，每月 1 日重置不结转。\n  来源 https://token-fbi.com/table/\n  官方 https://livekit.io/pricing\n\n### 免费站状态变化 1 条\n\n- 2026-12-25 01:33｜新收录 Pirten 开发者计划：默认无限额度免费使用 gpt-6.3-astra（商业数据授权合作模式，须签署编程对话录制与第三方有偿许可协议后开通；无充值，不计入跨站美元合计）\n\n### 来源异常\n\n- DevTk.AI：解析到 0 条，疑似页面结构变动\n\n"
+ "report_md": "# AI 优惠雷达 · 2026-12-26（10:49）\n\n### 新活动 1 条\n\n- Fish Audio（S3 Pro 免费 TTS API）｜截止 2026-12-31\n  旗舰 TTS 模型 s3-pro-free 按 $0 / 百万 UTF-8 字节免费调用（与付费 s3-pro 同一模型），限测试、原型与开发用途的合理使用范围，无需绑卡、按量付费档月费 $0、5 并发；官方博客写明可用至 2026-12-31。\n  来源 https://token-fbi.com/table/\n  官方 https://fish.audio/blog/fish-audio-s3-pro\n\n### 即将截止 1 条\n\n- Inception Labs（Mercury 3 扩散式大模型） — 2026-12-28（剩 2 天）\n  每个新账户一次性赠送 1 亿 Tokens（全模型共享，不按模型分别发放），无需绑定支付方式；Mercury 3 上线 5 折：输入 $0.10 / 输出 $0.35 每百万 Tokens（原价 $0.20 / $0.7\n  来源 https://token-fbi.com/table/\n  官方 https://platform.inceptionlabs.ai/\n\n### 新增免费资源 2 条\n\n- Munito AI（欧洲开放模型推理 API）〔Munito AI·免费层〕\n  免费档按组织与模型计每日额度：DeepSeek-V4.1-Flash-1214/1017、GLM-5.3-Flash、DeepSeek-V4-Flash 各 100 万 Tokens/日，其余聊天模型各 400 万 Tokens/日；UTC 0 点重置、单次请求上限 25.6 万 Tokens，手机\n  来源 https://token-fbi.com/table/\n  官方 https://console.munito.ai/\n\n- Capy Free（多智能体编程免费模型）〔Scrapybara, Inc.·长期免费〕\n  免费档 $0/月免绑卡：4 款模型不限量（Particle-1 全球无广告；DeepSeek V4.1 Flash 1214/1017、GLM-5.3-Flash 限美加英澳并带广告卡）；每月 100 审查积分。\n  来源 https://token-fbi.com/table/\n  官方 https://capy.ai/pricing\n\n### 免费站状态变化 2 条\n\n- 2026-12-25 21:25｜Claude Agent 恢复在线\n- 2026-12-25 13:51｜Claude Agent 探测不到了：注册页与公开接口都没响应\n\n### 来源异常\n\n- DevTk.AI：解析到 0 条，疑似页面结构变动\n\n"
 }

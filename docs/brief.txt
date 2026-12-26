@@ -1,11 +1,13 @@
-【AI 优惠雷达】12-25 10:56
+【AI 优惠雷达】12-26 10:49
 
 ■ 新活动
-ScaleDown（5 款任务型模型 12 月免费） ｜ https://scaledown.ai/
-Sakana Code 启动额度 ｜ https://sakana.ai/code/
+Fish Audio（S3 Pro 免费 TTS API） ｜ https://fish.audio/blog/fish-audio-s3-pro
+
+■ 即将截止
+Inception Labs（Mercury 3 扩散式大模型） ｜ 剩 2 天 ｜ https://platform.inceptionlabs.ai/
 
 ■ 新增免费资源
-Pirten 开发者计划 ｜ https://free.pirten.com/
-LiveKit Cloud（Build 免费推理积分） ｜ https://livekit.io/pricing
+Munito AI（欧洲开放模型推理 API） ｜ https://console.munito.ai/
+Capy Free（多智能体编程免费模型） ｜ https://capy.ai/pricing
 
 ⚠ 来源异常：DevTk.AI，本次结果可能不完整

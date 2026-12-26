@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T10:56:10+08:00",
- "total": 284,
+ "generated_at": "2026-12-26T10:49:46+08:00",
+ "total": 287,
  "items": [
   {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-trae-seed22-turbo/",
@@ -2075,8 +2075,8 @@
    "keys": [
     "welfare:site:pirten"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "ai-coding-welfare",
    "days_left": null
   },
@@ -3794,8 +3794,8 @@
    "kind": "deal",
    "title": "WorkBuddy",
    "cat": "限时活动",
-   "detail": "Hy4 flash 限免延至 12-31（每日分配免费额度、订阅用户更高，用尽转积分）；免费档每月 500 积分、签到每日补 100。",
-   "deadline": "2026-12-31",
+   "detail": "Hy4.1 flash 客户端限免至 2027-01-31（12-24 公告）；原 Hy4 flash 限免至 2026-12-31。仅客户端限免，不提供通用免费 API；实际额度及积分扣费以客户端为准。免费档每月 500 积分、签到每日补 100（此前核验）。",
+   "deadline": "2027-01-31",
    "basis": "",
    "link_source": "https://token-fbi.com/table/",
    "link_vendor": "https://www.workbuddy.cn/events/",
@@ -3974,7 +3974,7 @@
    "kind": "res",
    "title": "BazaarLink",
    "cat": "长期免费",
-   "detail": "长期免费：10 RPM / 每天 150 次，不绑卡、无试用期；无截止时间。",
+   "detail": "免费档 5 款模型共享额度：无充值账号 10 RPM / 60 加权单位/日，有充值账号 20 RPM / 120 加权单位/日；UTC 0 点重置，无需绑卡、无试用期与截止时间，另有 IP 防护与每账号 2 并发。",
    "deadline": "",
    "basis": "",
    "link_source": "https://token-fbi.com/table/",
@@ -4499,14 +4499,15 @@
   {
    "key": "tokfbi:inceptionlabs（mercury3扩散式大模型）",
    "src": "tokfbi",
-   "kind": "res",
+   "kind": "deal",
    "title": "Inception Labs（Mercury 3 扩散式大模型）",
    "cat": "Inception Labs·注册赠送",
-   "detail": "每个新账户一次性赠送 1 亿 Tokens（全模型共享，不按模型分别发放），无需绑定支付方式；Mercury 3 上线 5 折：输入 $0.10 / 输出 $0.35 每百万 Tokens（原价 $0.20 / $0.70），缓存读取 $0.01。1M 上下文、单次最多 131,072 输出 Tokens。",
-   "deadline": "",
+   "detail": "每个新账户一次性赠送 1 亿 Tokens（全模型共享，不按模型分别发放），无需绑定支付方式；Mercury 3 上线 5 折：输入 $0.10 / 输出 $0.35 每百万 Tokens（原价 $0.20 / $0.70），缓存读取 $0.01。1M 上下文、单次最多 131,072 输出 Tokens。 Mercury API 将于 2026-12-28 关停，之后无法访问服务与已提交数据，免费额度须在此前用完。",
+   "deadline": "2026-12-28",
    "basis": "https://docs.inceptionlabs.ai/get-started",
    "link_source": "https://token-fbi.com/table/",
    "link_vendor": "https://platform.inceptionlabs.ai/",
+   "days_left": 2,
    "srcs": [
     "tokfbi"
    ],
@@ -4514,9 +4515,8 @@
     "tokfbi:inceptionlabs（mercury3扩散式大模型）"
    ],
    "is_new": false,
-   "notify": false,
-   "src_name": "Token FBI",
-   "days_left": null
+   "notify": true,
+   "src_name": "Token FBI"
   },
   {
    "key": "tokfbi:七牛云conatusfree（1024免费模型季）",
@@ -4570,7 +4570,7 @@
    "kind": "deal",
    "title": "腾讯云 TokenHub（大模型服务平台）",
    "cat": "限时活动",
-   "detail": "每个语言模型各 100 万 Tokens、有效期 1 年；生视频 50 积分、混元生3D 各 100 积分；领取截止 12-31。",
+   "detail": "每个语言及多模态理解模型各 100 万 Tokens（1 年）；生视频 50 积分、混元生3D 100–500 积分；领取截止 12-31。",
    "deadline": "2026-12-31",
    "basis": "",
    "link_source": "https://token-fbi.com/table/",
@@ -4787,8 +4787,8 @@
     "tokfbi:scaledown（5款任务型模型12月免费）",
     "tokentab:g-scaledown"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "Token FBI",
    "days_left": null
   },
@@ -4905,11 +4905,11 @@
   {
    "key": "tokfbi:jetbrainsjunielite（air/cli）",
    "src": "tokfbi",
-   "kind": "deal",
+   "kind": "res",
    "title": "JetBrains Junie Lite（Air / CLI）",
-   "cat": "JetBrains·限时活动",
-   "detail": "JetBrains 账号免费使用 Junie Lite 基础模型档（当前 GPT-6 Luna），无需绑卡；不消耗 AI 积分，官方未公布额度，offer 至 2026-12-31。",
-   "deadline": "2026-12-31",
+   "cat": "JetBrains·长期免费",
+   "detail": "JetBrains 账号免费使用 Junie Lite 常设基础模型档（当前 GPT-6 Luna，底层型号可能调整），无需绑卡、不消耗 AI 积分；官方 FAQ 明确非试用、不过期、无倒计时，未公布具体额度（正常用量近乎不限，受底层模型容量上限约束）。",
+   "deadline": "",
    "basis": "",
    "link_source": "https://token-fbi.com/table/",
    "link_vendor": "https://www.jetbrains.com/junie/",
@@ -4940,6 +4940,72 @@
    ],
    "keys": [
     "tokfbi:livekitcloud（build免费推理积分）"
+   ],
+   "is_new": false,
+   "notify": false,
+   "src_name": "Token FBI",
+   "days_left": null
+  },
+  {
+   "key": "tokfbi:munitoai（欧洲开放模型推理api）",
+   "src": "tokfbi",
+   "kind": "res",
+   "title": "Munito AI（欧洲开放模型推理 API）",
+   "cat": "Munito AI·免费层",
+   "detail": "免费档按组织与模型计每日额度：DeepSeek-V4.1-Flash-1214/1017、GLM-5.3-Flash、DeepSeek-V4-Flash 各 100 万 Tokens/日，其余聊天模型各 400 万 Tokens/日；UTC 0 点重置、单次请求上限 25.6 万 Tokens，手机验证激活、免绑卡。",
+   "deadline": "",
+   "basis": "",
+   "link_source": "https://token-fbi.com/table/",
+   "link_vendor": "https://console.munito.ai/",
+   "srcs": [
+    "tokfbi"
+   ],
+   "keys": [
+    "tokfbi:munitoai（欧洲开放模型推理api）"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "Token FBI",
+   "days_left": null
+  },
+  {
+   "key": "tokfbi:fishaudio（s3pro免费ttsapi）",
+   "src": "tokfbi",
+   "kind": "deal",
+   "title": "Fish Audio（S3 Pro 免费 TTS API）",
+   "cat": "Fish Audio·限时活动",
+   "detail": "旗舰 TTS 模型 s3-pro-free 按 $0 / 百万 UTF-8 字节免费调用（与付费 s3-pro 同一模型），限测试、原型与开发用途的合理使用范围，无需绑卡、按量付费档月费 $0、5 并发；官方博客写明可用至 2026-12-31。",
+   "deadline": "2026-12-31",
+   "basis": "",
+   "link_source": "https://token-fbi.com/table/",
+   "link_vendor": "https://fish.audio/blog/fish-audio-s3-pro",
+   "srcs": [
+    "tokfbi"
+   ],
+   "keys": [
+    "tokfbi:fishaudio（s3pro免费ttsapi）"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "Token FBI",
+   "days_left": null
+  },
+  {
+   "key": "tokfbi:capyfree（多智能体编程免费模型）",
+   "src": "tokfbi",
+   "kind": "res",
+   "title": "Capy Free（多智能体编程免费模型）",
+   "cat": "Scrapybara, Inc.·长期免费",
+   "detail": "免费档 $0/月免绑卡：4 款模型不限量（Particle-1 全球无广告；DeepSeek V4.1 Flash 1214/1017、GLM-5.3-Flash 限美加英澳并带广告卡）；每月 100 审查积分。",
+   "deadline": "",
+   "basis": "",
+   "link_source": "https://token-fbi.com/table/",
+   "link_vendor": "https://capy.ai/pricing",
+   "srcs": [
+    "tokfbi"
+   ],
+   "keys": [
+    "tokfbi:capyfree（多智能体编程免费模型）"
    ],
    "is_new": true,
    "notify": true,
@@ -5955,8 +6021,8 @@
    "keys": [
     "tokentab:g-sakana-code"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "TokenTab 次元塔",
    "days_left": null
   },
