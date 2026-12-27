@@ -1,35 +1,38 @@
-# AI 优惠雷达 · 2026-12-26（10:49）
-
-### 新活动 1 条
-
-- Fish Audio（S3 Pro 免费 TTS API）｜截止 2026-12-31
-  旗舰 TTS 模型 s3-pro-free 按 $0 / 百万 UTF-8 字节免费调用（与付费 s3-pro 同一模型），限测试、原型与开发用途的合理使用范围，无需绑卡、按量付费档月费 $0、5 并发；官方博客写明可用至 2026-12-31。
-  来源 https://token-fbi.com/table/
-  官方 https://fish.audio/blog/fish-audio-s3-pro
+# AI 优惠雷达 · 2026-12-27（10:21）
 
 ### 即将截止 1 条
 
-- Inception Labs（Mercury 3 扩散式大模型） — 2026-12-28（剩 2 天）
-  每个新账户一次性赠送 1 亿 Tokens（全模型共享，不按模型分别发放），无需绑定支付方式；Mercury 3 上线 5 折：输入 $0.10 / 输出 $0.35 每百万 Tokens（原价 $0.20 / $0.7
-  来源 https://token-fbi.com/table/
-  官方 https://platform.inceptionlabs.ai/
+- TRAE 内置 Seed-2.2-Turbo 全量 5 折 — 2026-12-30（剩 3 天）
+  全量 5 折、会员 2.5 折，至 12-30
+  来源 https://aitkradar.cn/deals/manual-trae-seed22-turbo/
+  官方 https://www.trae.cn/
 
-### 新增免费资源 2 条
+### 新增免费资源 3 条
 
-- Munito AI（欧洲开放模型推理 API）〔Munito AI·免费层〕
-  免费档按组织与模型计每日额度：DeepSeek-V4.1-Flash-1214/1017、GLM-5.3-Flash、DeepSeek-V4-Flash 各 100 万 Tokens/日，其余聊天模型各 400 万 Tokens/日；UTC 0 点重置、单次请求上限 25.6 万 Tokens，手机
-  来源 https://token-fbi.com/table/
-  官方 https://console.munito.ai/
+- LLMlux〔310 模型、低价按量、人民币计价、每日签到、Anthropic 兼容、OpenAI 兼容、Claude Code、Co〕
+  低价按量多模型中转站 · 在架 310 个模型（含绘图/视频/音乐），注册送 ¥0.5 + 每日签到 ¥0.1（累积不清零），原生 Anthropic + OpenAI 双协议｜额度：注册 0.5／签到 0.1（cny）
+  来源 https://github.com/panxunying/ai-coding-welfare
+  官方 https://llmlux.com/
 
-- Capy Free（多智能体编程免费模型）〔Scrapybara, Inc.·长期免费〕
-  免费档 $0/月免绑卡：4 款模型不限量（Particle-1 全球无广告；DeepSeek V4.1 Flash 1214/1017、GLM-5.3-Flash 限美加英澳并带广告卡）；每月 100 审查积分。
-  来源 https://token-fbi.com/table/
-  官方 https://capy.ai/pricing
+- 国家超算互联网（SCNet）〔免费额度〕
+  来源 https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub
+  官方 https://www.scnet.cn/sso/register?service=https%3A%2F%2Fwww.scnet.cn%2Fac%2Fapi%2Fauth%2FloginSsoRedirect.action%3ForiginalUrl%3Dhttps%253A%252F%252Fwww.scnet.cn%252Fhome%252Fsubject%252Ftjg%252Findex.html%253Fshow%253Dtrue%2526inviterId%253D11381845167%2526marketActivityId%253DGy0KImwg
 
-### 免费站状态变化 2 条
+- 国家超算互联网（SCNet）Token Plan〔免费额度〕
+  来源 https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub
+  官方 https://www.scnet.cn/ui/console/index.html#/llm/token-plan
 
-- 2026-12-25 21:25｜Claude Agent 恢复在线
-- 2026-12-25 13:51｜Claude Agent 探测不到了：注册页与公开接口都没响应
+### 免费站状态变化 9 条
+
+- 2026-12-26 13:12｜新收录 LLMlux：注册送 ¥0.5，每日签到 ¥0.1
+- 2026-12-26 13:09｜无限可能 API 恢复在线
+- 2026-12-26 13:09｜DoCode 恢复在线
+- 2026-12-26 13:09｜Mirasim 恢复在线
+- 2026-12-26 13:09｜Claude Agent 恢复在线
+- 2026-12-26 05:57｜无限可能 API 探测不到了：注册页与公开接口都没响应
+- 2026-12-26 05:57｜DoCode 探测不到了：注册页与公开接口都没响应
+- 2026-12-26 05:57｜Mirasim 探测不到了：注册页与公开接口都没响应
+- 2026-12-26 05:57｜Claude Agent 探测不到了：注册页与公开接口都没响应
 
 ### 来源异常
 

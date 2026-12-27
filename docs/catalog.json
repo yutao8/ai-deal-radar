@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T10:49:46+08:00",
- "total": 287,
+ "generated_at": "2026-12-27T10:21:58+08:00",
+ "total": 289,
  "items": [
   {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-trae-seed22-turbo/",
@@ -13,6 +13,7 @@
    "basis": "https://www.trae.cn/",
    "link_source": "https://aitkradar.cn/deals/manual-trae-seed22-turbo/",
    "link_vendor": "https://www.trae.cn/",
+   "days_left": 3,
    "srcs": [
     "aitkradar"
    ],
@@ -20,9 +21,8 @@
     "aitkradar:https://aitkradar.cn/deals/manual-trae-seed22-turbo/"
    ],
    "is_new": false,
-   "notify": false,
-   "src_name": "AI价格雷达",
-   "days_left": null
+   "notify": true,
+   "src_name": "AI价格雷达"
   },
   {
    "key": "aitkradar:https://aitkradar.cn/deals/manual-tencent-tokenhub-welcome/",
@@ -2059,6 +2059,28 @@
    "days_left": null
   },
   {
+   "key": "welfare:site:llmlux",
+   "src": "welfare",
+   "kind": "res",
+   "title": "LLMlux",
+   "cat": "310 模型、低价按量、人民币计价、每日签到、Anthropic 兼容、OpenAI 兼容、Claude Code、Co",
+   "detail": "低价按量多模型中转站 · 在架 310 个模型（含绘图/视频/音乐），注册送 ¥0.5 + 每日签到 ¥0.1（累积不清零），原生 Anthropic + OpenAI 双协议｜额度：注册 0.5／签到 0.1（cny）",
+   "deadline": "",
+   "basis": "https://llmlux.com",
+   "link_source": "https://github.com/panxunying/ai-coding-welfare",
+   "link_vendor": "https://llmlux.com/",
+   "srcs": [
+    "welfare"
+   ],
+   "keys": [
+    "welfare:site:llmlux"
+   ],
+   "is_new": true,
+   "notify": true,
+   "src_name": "ai-coding-welfare",
+   "days_left": null
+  },
+  {
    "key": "welfare:site:pirten",
    "src": "welfare",
    "kind": "res",
@@ -2722,24 +2744,25 @@
    "days_left": null
   },
   {
-   "key": "freehub:蚂蚁数科dtmaas（蚂蚁maas）",
+   "key": "freehub:国家超算互联网（scnet）",
    "src": "freehub",
    "kind": "res",
-   "title": "蚂蚁数科 DTMaaS（蚂蚁 MaaS）",
+   "title": "国家超算互联网（SCNet）Token Plan",
    "cat": "免费额度",
    "detail": "",
    "deadline": "",
    "basis": "",
    "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
-   "link_vendor": "https://maas.antdigital.com/",
+   "link_vendor": "https://www.scnet.cn/sso/register?service=https%3A%2F%2Fwww.scnet.cn%2Fac%2Fapi%2Fauth%2FloginSsoRedirect.action%3ForiginalUrl%3Dhttps%253A%252F%252Fwww.scnet.cn%252Fhome%252Fsubject%252Ftjg%252Findex.html%253Fshow%253Dtrue%2526inviterId%253D11381845167%2526marketActivityId%253DGy0KImwg",
    "srcs": [
     "freehub"
    ],
    "keys": [
-    "freehub:蚂蚁数科dtmaas（蚂蚁maas）"
+    "freehub:国家超算互联网（scnet）",
+    "freehub:国家超算互联网（scnet）tokenplan"
    ],
-   "is_new": false,
-   "notify": false,
+   "is_new": true,
+   "notify": true,
    "src_name": "FreeLLM-API-KeyHub",
    "days_left": null
   },
@@ -3136,6 +3159,28 @@
    ],
    "keys": [
     "freehub:云知声(山海/maas)"
+   ],
+   "is_new": false,
+   "notify": false,
+   "src_name": "FreeLLM-API-KeyHub",
+   "days_left": null
+  },
+  {
+   "key": "freehub:蚂蚁数科dtmaas（蚂蚁maas）",
+   "src": "freehub",
+   "kind": "res",
+   "title": "蚂蚁数科 DTMaaS（蚂蚁 MaaS）",
+   "cat": "免费额度",
+   "detail": "",
+   "deadline": "",
+   "basis": "",
+   "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
+   "link_vendor": "https://maas.antdigital.com/",
+   "srcs": [
+    "freehub"
+   ],
+   "keys": [
+    "freehub:蚂蚁数科dtmaas（蚂蚁maas）"
    ],
    "is_new": false,
    "notify": false,
@@ -4507,7 +4552,7 @@
    "basis": "https://docs.inceptionlabs.ai/get-started",
    "link_source": "https://token-fbi.com/table/",
    "link_vendor": "https://platform.inceptionlabs.ai/",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "tokfbi"
    ],
@@ -4515,7 +4560,7 @@
     "tokfbi:inceptionlabs（mercury3扩散式大模型）"
    ],
    "is_new": false,
-   "notify": true,
+   "notify": false,
    "src_name": "Token FBI"
   },
   {
@@ -4963,8 +5008,8 @@
    "keys": [
     "tokfbi:munitoai（欧洲开放模型推理api）"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "Token FBI",
    "days_left": null
   },
@@ -4985,8 +5030,8 @@
    "keys": [
     "tokfbi:fishaudio（s3pro免费ttsapi）"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "Token FBI",
    "days_left": null
   },
@@ -5007,8 +5052,8 @@
    "keys": [
     "tokfbi:capyfree（多智能体编程免费模型）"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "Token FBI",
    "days_left": null
   },

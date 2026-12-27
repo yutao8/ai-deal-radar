@@ -1,13 +1,10 @@
-【AI 优惠雷达】12-26 10:49
-
-■ 新活动
-Fish Audio（S3 Pro 免费 TTS API） ｜ https://fish.audio/blog/fish-audio-s3-pro
+【AI 优惠雷达】12-27 10:21
 
 ■ 即将截止
-Inception Labs（Mercury 3 扩散式大模型） ｜ 剩 2 天 ｜ https://platform.inceptionlabs.ai/
+TRAE 内置 Seed-2.2-Turbo 全量 5 折 ｜ 剩 3 天 ｜ https://www.trae.cn/
 
 ■ 新增免费资源
-Munito AI（欧洲开放模型推理 API） ｜ https://console.munito.ai/
-Capy Free（多智能体编程免费模型） ｜ https://capy.ai/pricing
+LLMlux ｜ https://llmlux.com/
+国家超算互联网（SCNet）Token Plan ｜ https://www.scnet.cn/sso/register?service=https%3A%2F%2Fwww.scnet.cn%2Fac%2Fapi%2Fauth%2FloginSsoRedirect.action%3ForiginalUrl%3Dhttps%253A%252F%252Fwww.scnet.cn%252Fhome%252Fsubject%252Ftjg%252Findex.html%253Fshow%253Dtrue%2526inviterId%253D11381845167%2526marketActivityId%253DGy0KImwg
 
 ⚠ 来源异常：DevTk.AI，本次结果可能不完整

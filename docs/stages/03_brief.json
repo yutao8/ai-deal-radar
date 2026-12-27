@@ -1,17 +1,16 @@
 {
  "stage": 3,
  "title": "文案：手机可读纯文本，推送端直接发送",
- "generated_at": "2026-12-26T10:49:46+08:00",
+ "generated_at": "2026-12-27T10:21:58+08:00",
  "meta": {
-  "chars": 325,
+  "chars": 470,
   "dropped": 0,
-  "items": 4,
+  "items": 3,
   "blocks": {
-   "新活动": 1,
    "即将截止": 1,
    "新增免费资源": 2
   },
   "limit": 1500
  },
- "brief": "【AI 优惠雷达】12-26 10:49\n\n■ 新活动\nFish Audio（S3 Pro 免费 TTS API） ｜ https://fish.audio/blog/fish-audio-s3-pro\n\n■ 即将截止\nInception Labs（Mercury 3 扩散式大模型） ｜ 剩 2 天 ｜ https://platform.inceptionlabs.ai/\n\n■ 新增免费资源\nMunito AI（欧洲开放模型推理 API） ｜ https://console.munito.ai/\nCapy Free（多智能体编程免费模型） ｜ https://capy.ai/pricing\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
+ "brief": "【AI 优惠雷达】12-27 10:21\n\n■ 即将截止\nTRAE 内置 Seed-2.2-Turbo 全量 5 折 ｜ 剩 3 天 ｜ https://www.trae.cn/\n\n■ 新增免费资源\nLLMlux ｜ https://llmlux.com/\n国家超算互联网（SCNet）Token Plan ｜ https://www.scnet.cn/sso/register?service=https%3A%2F%2Fwww.scnet.cn%2Fac%2Fapi%2Fauth%2FloginSsoRedirect.action%3ForiginalUrl%3Dhttps%253A%252F%252Fwww.scnet.cn%252Fhome%252Fsubject%252Ftjg%252Findex.html%253Fshow%253Dtrue%2526inviterId%253D11381845167%2526marketActivityId%253DGy0KImwg\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
 }
