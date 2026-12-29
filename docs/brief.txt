@@ -1,24 +1,12 @@
-【AI 优惠雷达】12-28 10:43
+【AI 优惠雷达】12-29 12:35
 
-■ 即将截止
-Inception Labs（Mercury 3 扩散式大模型） ｜ 今天截止 ｜ https://platform.inceptionlabs.ai/
-Fish Audio（S3 Pro 免费 TTS API） ｜ 剩 3 天 ｜ https://fish.audio/blog/fish-audio-s3-pro
-Gemini 3.8 Flash 推广价（到 12-31） ｜ 剩 3 天 ｜ https://ai.google.dev/gemini-api/docs/pricing
-Google 学生免费一年 ｜ 剩 3 天 ｜ https://gemini.google/students
-ScaleDown（5 款任务型模型 12 月免费） ｜ 剩 3 天 ｜ https://scaledown.ai/
-七牛云 Conatus 限时免费：每日 1 亿 Token ｜ 剩 3 天 ｜ https://www.qiniu.com/ai/free-models/conatus-2026
-中国电信 AI STORE 星辰体验月（万亿 Token） ｜ 剩 3 天 ｜ https://aistore.sh.189.cn/
-华为云码道 每日签到领积分（至 12-31） ｜ 剩 3 天 ｜ https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html
-微信 AI 小程序成长计划（云开发 CloudBase） ｜ 剩 3 天 ｜ https://cloud.tencent.com/developer/article/2705075
-文心快码 Auto-Free 通道 ｜ 剩 3 天 ｜ https://comate.baidu.com/zh/pricing
-百度千帆：千帆企业版 Token Plan 指定模型闲时 2 折 ｜ 剩 3 天 ｜ https://cloud.baidu.com/product/qianfan_home/token-plan-activity.html
-移动云 MoMA 2,500 万 Token ｜ 剩 3 天 ｜ https://ecloud.10086.cn/op-help-center/doc/article/92837
-腾讯云 TokenHub 新用户福利：54 款模型免费体验 ｜ 剩 3 天 ｜ https://cloud.tencent.com/product/tokenhub
-腾讯云 TokenHub（大模型服务平台） ｜ 剩 3 天 ｜ https://console.cloud.tencent.com/tokenhub/models
-超算互联网新人 1 亿 Token ｜ 剩 3 天 ｜ https://www.scnet.cn/home/subject/double11/index.html
-阿里·千问办公：千问办公 个人版首购首月 29.9 元 ｜ 剩 3 天 ｜ https://help.aliyun.com/document_detail/3047912.html
+■ 新活动
+Sybil（Manifold Labs） ｜ 剩 3 天 ｜ https://sybil.com/pricing
 
 ■ 新增免费资源
-Rime AI（语音模型免费档） ｜ https://www.rime.ai/pricing
+蚂蚁数科 DTMaaS（Token Plan 免费版） ｜ https://maas.antdigital.com/pricing
+Speechmatics（语音转文字 API 免费额度） ｜ https://www.speechmatics.com/
+Stability AI（Stable Image / Audio API） ｜ https://platform.stability.ai/
+Netlify AI Gateway（免费档 300 Credits/月） ｜ https://www.netlify.com/pricing/
 
 ⚠ 来源异常：DevTk.AI，本次结果可能不完整
