@@ -1,12 +1,6 @@
-【AI 优惠雷达】12-29 12:35
+【AI 优惠雷达】12-30 11:20
 
-■ 新活动
-Sybil（Manifold Labs） ｜ 剩 3 天 ｜ https://sybil.com/pricing
-
-■ 新增免费资源
-蚂蚁数科 DTMaaS（Token Plan 免费版） ｜ https://maas.antdigital.com/pricing
-Speechmatics（语音转文字 API 免费额度） ｜ https://www.speechmatics.com/
-Stability AI（Stable Image / Audio API） ｜ https://platform.stability.ai/
-Netlify AI Gateway（免费档 300 Credits/月） ｜ https://www.netlify.com/pricing/
+■ 即将截止
+TRAE 内置 Seed-2.2-Turbo 全量 5 折 ｜ 今天截止 ｜ https://www.trae.cn/
 
 ⚠ 来源异常：DevTk.AI，本次结果可能不完整

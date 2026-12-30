@@ -1,16 +1,15 @@
 {
  "stage": 3,
  "title": "文案：手机可读纯文本，推送端直接发送",
- "generated_at": "2026-12-29T12:35:31+08:00",
+ "generated_at": "2026-12-30T11:20:20+08:00",
  "meta": {
-  "chars": 393,
+  "chars": 115,
   "dropped": 0,
-  "items": 5,
+  "items": 1,
   "blocks": {
-   "新活动": 1,
-   "新增免费资源": 4
+   "即将截止": 1
   },
   "limit": 1500
  },
- "brief": "【AI 优惠雷达】12-29 12:35\n\n■ 新活动\nSybil（Manifold Labs） ｜ 剩 3 天 ｜ https://sybil.com/pricing\n\n■ 新增免费资源\n蚂蚁数科 DTMaaS（Token Plan 免费版） ｜ https://maas.antdigital.com/pricing\nSpeechmatics（语音转文字 API 免费额度） ｜ https://www.speechmatics.com/\nStability AI（Stable Image / Audio API） ｜ https://platform.stability.ai/\nNetlify AI Gateway（免费档 300 Credits/月） ｜ https://www.netlify.com/pricing/\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
+ "brief": "【AI 优惠雷达】12-30 11:20\n\n■ 即将截止\nTRAE 内置 Seed-2.2-Turbo 全量 5 折 ｜ 今天截止 ｜ https://www.trae.cn/\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
 }

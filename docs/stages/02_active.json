@@ -1,7 +1,7 @@
 {
  "stage": 2,
  "title": "筛选去重：剔除非当前有效条目，跨站同活动合并为一条",
- "generated_at": "2026-12-29T12:35:31+08:00",
+ "generated_at": "2026-12-30T11:20:20+08:00",
  "count": 292,
  "split": {
   "deal": 28,
@@ -19,7 +19,7 @@
    "basis": "https://www.trae.cn/",
    "link_source": "https://aitkradar.cn/deals/manual-trae-seed22-turbo/",
    "link_vendor": "https://www.trae.cn/",
-   "days_left": 1,
+   "days_left": 0,
    "srcs": [
     "aitkradar"
    ],
@@ -27,7 +27,7 @@
     "aitkradar:https://aitkradar.cn/deals/manual-trae-seed22-turbo/"
    ],
    "is_new": false,
-   "notify": false,
+   "notify": true,
    "src_name": "AI价格雷达"
   },
   {
@@ -41,7 +41,7 @@
    "basis": "https://cloud.tencent.com/product/tokenhub",
    "link_source": "https://aitkradar.cn/deals/manual-tencent-tokenhub-welcome/",
    "link_vendor": "https://cloud.tencent.com/product/tokenhub",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "aitkradar"
    ],
@@ -63,7 +63,7 @@
    "basis": "https://cloud.baidu.com/product/qianfan_home/token-plan-activity.html",
    "link_source": "https://aitkradar.cn/deals/manual-qianfan-ent-idle-2fold/",
    "link_vendor": "https://cloud.baidu.com/product/qianfan_home/token-plan-activity.html",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "aitkradar"
    ],
@@ -85,7 +85,7 @@
    "basis": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
    "link_source": "https://aitkradar.cn/deals/manual-huawei-codearts-checkin/",
    "link_vendor": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "aitkradar"
    ],
@@ -107,7 +107,7 @@
    "basis": "https://aistore.sh.189.cn/",
    "link_source": "https://aitkradar.cn/deals/manual-chinatelecom-aistore-month/",
    "link_vendor": "https://aistore.sh.189.cn/",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "aitkradar"
    ],
@@ -129,7 +129,7 @@
    "basis": "https://help.aliyun.com/document_detail/3047912.html",
    "link_source": "https://aitkradar.cn/deals/manual-qwenwork-first-month-299/",
    "link_vendor": "https://help.aliyun.com/document_detail/3047912.html",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "aitkradar"
    ],
@@ -151,7 +151,7 @@
    "basis": "https://www.qiniu.com/ai/free-models/conatus-2026",
    "link_source": "https://aitkradar.cn/deals/manual-qiniu-conatus-free/",
    "link_vendor": "https://www.qiniu.com/ai/free-models/conatus-2026",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "aitkradar"
    ],
@@ -1624,7 +1624,7 @@
    "basis": "https://ai.google.dev/gemini-api/docs/pricing",
    "link_source": "https://apiprice.app/zh/deals/#gemini-3-8-flash-promo",
    "link_vendor": "https://ai.google.dev/gemini-api/docs/pricing",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "apiprice"
    ],
@@ -4052,7 +4052,7 @@
    "basis": "",
    "link_source": "https://token-fbi.com/table/",
    "link_vendor": "https://cloud.tencent.com/developer/article/2705075",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "tokfbi"
    ],
@@ -4536,7 +4536,7 @@
    "basis": "https://www.qiniu.com/ai/free-models/conatus-2026",
    "link_source": "https://token-fbi.com/table/",
    "link_vendor": "https://www.qiniu.com/ai/free-models/conatus-2026",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "tokentab",
     "tokfbi"
@@ -4582,7 +4582,7 @@
    "basis": "",
    "link_source": "https://token-fbi.com/table/",
    "link_vendor": "https://console.cloud.tencent.com/tokenhub/models",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "tokentab",
     "tokfbi"
@@ -4630,7 +4630,7 @@
    "basis": "",
    "link_source": "https://token-fbi.com/table/",
    "link_vendor": "https://www.scnet.cn/",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "tokfbi"
    ],
@@ -4786,7 +4786,7 @@
    "basis": "https://scaledown.ai",
    "link_source": "https://token-fbi.com/table/",
    "link_vendor": "https://scaledown.ai/",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "tokentab",
     "tokfbi"
@@ -4986,7 +4986,7 @@
    "basis": "",
    "link_source": "https://token-fbi.com/table/",
    "link_vendor": "https://fish.audio/blog/fish-audio-s3-pro",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "tokfbi"
    ],
@@ -5052,15 +5052,15 @@
    "basis": "",
    "link_source": "https://token-fbi.com/table/",
    "link_vendor": "https://sybil.com/pricing",
-   "days_left": 3,
+   "days_left": 2,
    "srcs": [
     "tokfbi"
    ],
    "keys": [
     "tokfbi:sybil（manifoldlabs）"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "Token FBI"
   },
   {
@@ -5080,8 +5080,8 @@
    "keys": [
     "tokfbi:蚂蚁数科dtmaas（tokenplan免费版）"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "Token FBI",
    "days_left": null
   },
@@ -5102,8 +5102,8 @@
    "keys": [
     "tokfbi:speechmatics（语音转文字api免费额度）"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "Token FBI",
    "days_left": null
   },
@@ -5124,8 +5124,8 @@
    "keys": [
     "tokfbi:stabilityai（stableimage/audioapi）"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "Token FBI",
    "days_left": null
   },
@@ -5146,8 +5146,8 @@
    "keys": [
     "tokfbi:netlifyaigateway（免费档300credits/月）"
    ],
-   "is_new": true,
-   "notify": true,
+   "is_new": false,
+   "notify": false,
    "src_name": "Token FBI",
    "days_left": null
   },
@@ -5340,7 +5340,7 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://comate.baidu.com/zh/pricing",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "tokentab"
    ],
@@ -5538,7 +5538,7 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://cloud.tencent.com/document/buy-guide/1823/130055",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "tokentab"
    ],
@@ -5560,7 +5560,7 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://cloud.tencent.com/document/product/1823/140042",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "tokentab"
    ],
@@ -5780,7 +5780,7 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://ecloud.10086.cn/op-help-center/doc/article/92837",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "tokentab"
    ],
@@ -5934,7 +5934,7 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://www.scnet.cn/home/subject/double11/index.html",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "tokentab"
    ],
@@ -6440,7 +6440,7 @@
    "basis": "",
    "link_source": "https://www.tokentab.cn/deals.html",
    "link_vendor": "https://gemini.google/students",
-   "days_left": 2,
+   "days_left": 1,
    "srcs": [
     "tokentab"
    ],
