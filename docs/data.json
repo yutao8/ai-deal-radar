@@ -1,32 +1,31 @@
 {
  "schema": 2,
  "source": "docs/deals.xml",
- "generated_at": "2026-12-31T11:30:01+08:00",
- "generated_date": "2026-12-31",
+ "generated_at": "2027-01-01T11:38:35+08:00",
+ "generated_date": "2027-01-01",
  "near_days": 3,
  "has_changes": true,
  "counts": {
-  "total": 291,
-  "new": 2,
+  "total": 289,
+  "new": 3,
   "new_deals": 0,
-  "new_resources": 2,
-  "expiring": 19,
-  "expiring_new": 16,
+  "new_resources": 3,
+  "expiring": 2,
+  "expiring_new": 2,
   "failed_sources": 1
  },
  "new_deals": [],
  "new_resources": [
   {
-   "key": "freehub:openkylin（开放麒麟token中心）",
-   "title": "openKylin（开放麒麟 Token 中心）",
-   "detail": "安装 openKylin 3.0 后，在系统「Token 中心」申请 Key 并每日签到领取免费 Token；官方未写死每日数量，投稿人亲测约 100 万+/日、连续签到可达约 250 万/日（以客户端显示为准）。",
-   "cat": "免费额度",
-   "link": "https://www.openkylin.top/downloads/",
-   "link_source": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
-   "link_vendor": "https://www.openkylin.top/downloads/",
-   "src_name": "FreeLLM-API-KeyHub",
+   "key": "tokfbi:scaledown（约束解码模型）",
+   "title": "ScaleDown（约束解码模型）",
+   "detail": "新账号注册即送 5,000 万 tokens、免绑卡；Compress/Summarize/Extract/Classify 四款任务型模型按 $0.05/百万 tokens 计费。",
+   "cat": "ScaleDown·注册赠送",
+   "link": "https://scaledown.ai/",
+   "link_source": "https://token-fbi.com/table/",
+   "link_vendor": "https://scaledown.ai/",
+   "src_name": "Token FBI",
    "srcs": [
-    "freehub",
     "tokfbi"
    ],
    "deadline": "",
@@ -36,13 +35,31 @@
    "notify": true
   },
   {
-   "key": "tokfbi:adaptionlabs（新户1,000credits托管模型）",
-   "title": "Adaption Labs（新户 1,000 Credits 托管模型）",
-   "detail": "新账号免绑卡赠 1,000 Credits（1 Credit=1 美元、永不过期），可调用 9 款托管开源模型 API；Free 档 25 RPM/25 万 TPM，限非商用、导出公开。",
-   "cat": "Adaption Labs·注册赠送",
-   "link": "https://adaptionlabs.ai/",
+   "key": "tokfbi:coderabbit（个人开发者每月50美元评审额度）",
+   "title": "CodeRabbit（个人开发者每月 50 美元评审额度）",
+   "detail": "个人开发者免费档每月 50 Carrot 积分（1 Carrot=1 美元、即 $50/月），PR 评审、CLI 与 Coding Agent 共用；公开仓库评审另按独立限率免费。",
+   "cat": "CodeRabbit·免费层",
+   "link": "https://www.coderabbit.ai/pricing",
    "link_source": "https://token-fbi.com/table/",
-   "link_vendor": "https://adaptionlabs.ai/",
+   "link_vendor": "https://www.coderabbit.ai/pricing",
+   "src_name": "Token FBI",
+   "srcs": [
+    "tokfbi"
+   ],
+   "deadline": "",
+   "kind": "res",
+   "days_left": null,
+   "is_new": true,
+   "notify": true
+  },
+  {
+   "key": "tokfbi:unstructured（个人方案$150解析额度）",
+   "title": "Unstructured（个人方案 $150 解析额度）",
+   "detail": "Personal 个人方案注册一次性赠 $150 额度，免绑卡；文档、图片、音频、视频解析按页/分钟计费，Balanced 约 15,000 页，用完需最低充值 $50。",
+   "cat": "Unstructured·注册赠送",
+   "link": "https://www.unstructured.io/pricing/",
+   "link_source": "https://token-fbi.com/table/",
+   "link_vendor": "https://www.unstructured.io/pricing/",
    "src_name": "Token FBI",
    "srcs": [
     "tokfbi"
@@ -55,332 +72,6 @@
   }
  ],
  "expiring": [
-  {
-   "key": "tokfbi:fishaudio（s3pro免费ttsapi）",
-   "title": "Fish Audio（S3 Pro 免费 TTS API）",
-   "detail": "旗舰 TTS 模型 s3-pro-free 按 $0 / 百万 UTF-8 字节免费调用（与付费 s3-pro 同一模型），限测试、原型与开发用途的合理使用范围，无需绑卡、按量付费档月费 $0、5 并发；官方博客写明可用至 2026-12-31。",
-   "cat": "Fish Audio·限时活动",
-   "link": "https://fish.audio/blog/fish-audio-s3-pro",
-   "link_source": "https://token-fbi.com/table/",
-   "link_vendor": "https://fish.audio/blog/fish-audio-s3-pro",
-   "src_name": "Token FBI",
-   "srcs": [
-    "tokfbi"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "apiprice:https://apiprice.app/zh/deals/#gemini-3-8-flash-promo",
-   "title": "Gemini 3.8 Flash 推广价（到 12-31）",
-   "detail": "付费档每百万 token 输入 $0.75、输出 $3.75，到 2026-12-31；2027-01-01 起输入 $1.50、输出 $7.50。免费档输入、输出均为免费。",
-   "cat": "限时降价",
-   "link": "https://ai.google.dev/gemini-api/docs/pricing",
-   "link_source": "https://apiprice.app/zh/deals/#gemini-3-8-flash-promo",
-   "link_vendor": "https://ai.google.dev/gemini-api/docs/pricing",
-   "src_name": "apiprice",
-   "srcs": [
-    "apiprice"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "tokentab:g-google-student",
-   "title": "Google 学生免费一年",
-   "detail": "免费 12 个月 · 省 ¥1,727｜SheerID 认证，12-31 前兑换；大陆、港澳、加拿大不可领",
-   "cat": "海外",
-   "link": "https://gemini.google/students",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://gemini.google/students",
-   "src_name": "TokenTab 次元塔",
-   "srcs": [
-    "tokentab"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "tokfbi:scaledown（5款任务型模型12月免费）",
-   "title": "ScaleDown（5 款任务型模型 12 月免费）",
-   "detail": "5 款任务型模型（Classify/Extract/Toolcall/Summarize/Compress）2026 年 12 月全月免费；新账号另送 5,000 万 tokens、免绑卡。",
-   "cat": "ScaleDown·限时活动",
-   "link": "https://scaledown.ai/",
-   "link_source": "https://token-fbi.com/table/",
-   "link_vendor": "https://scaledown.ai/",
-   "src_name": "Token FBI",
-   "srcs": [
-    "tokentab",
-    "tokfbi"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qiniu-conatus-free/",
-   "title": "七牛云 Conatus 限时免费：每日 1 亿 Token",
-   "detail": "认证每日 1 亿；充值>100 后 10 亿",
-   "cat": "免费额度",
-   "link": "https://www.qiniu.com/ai/free-models/conatus-2026",
-   "link_source": "https://aitkradar.cn/deals/manual-qiniu-conatus-free/",
-   "link_vendor": "https://www.qiniu.com/ai/free-models/conatus-2026",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-chinatelecom-aistore-month/",
-   "title": "中国电信 AI STORE 星辰体验月（万亿 Token）",
-   "detail": "星辰系列模型共享万亿 Token 免费",
-   "cat": "免费额度",
-   "link": "https://aistore.sh.189.cn/",
-   "link_source": "https://aitkradar.cn/deals/manual-chinatelecom-aistore-month/",
-   "link_vendor": "https://aistore.sh.189.cn/",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-huawei-codearts-checkin/",
-   "title": "华为云码道 每日签到领积分（至 12-31）",
-   "detail": "签到 50/100/150 积分，每日可领",
-   "cat": "免费额度",
-   "link": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
-   "link_source": "https://aitkradar.cn/deals/manual-huawei-codearts-checkin/",
-   "link_vendor": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "tokfbi:国家超算互联网scnet（双11科研智能体）",
-   "title": "国家超算互联网 SCNet（双 11 科研智能体）",
-   "detail": "客户端每日登录领 3000 万 SCNet-Max Tokens（领后 7 天有效），新户另领 1 亿 GLM-5.3-Flash Tokens（30 天）；仅限客户端，至 12-31。",
-   "cat": "国家超算互联网·限时活动",
-   "link": "https://www.scnet.cn/",
-   "link_source": "https://token-fbi.com/table/",
-   "link_vendor": "https://www.scnet.cn/",
-   "src_name": "Token FBI",
-   "srcs": [
-    "tokfbi"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": false
-  },
-  {
-   "key": "tokfbi:微信ai小程序成长计划（云开发cloudbase）",
-   "title": "微信 AI 小程序成长计划（云开发 CloudBase）",
-   "detail": "10 亿文本 Token + 10 万张生图额度，申请成功后 6 个月有效。限小程序及云开发控制台，不是通用免费 API。",
-   "cat": "限时活动",
-   "link": "https://cloud.tencent.com/developer/article/2705075",
-   "link_source": "https://token-fbi.com/table/",
-   "link_vendor": "https://cloud.tencent.com/developer/article/2705075",
-   "src_name": "Token FBI",
-   "srcs": [
-    "tokfbi"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "tokentab:comate-autofree",
-   "title": "文心快码 Auto-Free 通道",
-   "detail": "Pro 150k / Max 500k tokens/h｜Max 档 500k tokens/h 限时到 12-31，Pro 档 150k 常设",
-   "cat": "Agent/编程助手",
-   "link": "https://comate.baidu.com/zh/pricing",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://comate.baidu.com/zh/pricing",
-   "src_name": "TokenTab 次元塔",
-   "srcs": [
-    "tokentab"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qianfan-ent-idle-2fold/",
-   "title": "百度千帆：千帆企业版 Token Plan 指定模型闲时 2 折",
-   "detail": "指定模型闲时（22:00-次日8:00）调用低至 2 折",
-   "cat": "限时特价",
-   "link": "https://cloud.baidu.com/product/qianfan_home/token-plan-activity.html",
-   "link_source": "https://aitkradar.cn/deals/manual-qianfan-ent-idle-2fold/",
-   "link_vendor": "https://cloud.baidu.com/product/qianfan_home/token-plan-activity.html",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "tokentab:yidong-moma",
-   "title": "移动云 MoMA 2,500 万 Token",
-   "detail": "2,500 万 Token · 30 天有效｜一人一次，领后 30 天有效；只抵自营模型，限流 3,000 tokens/分钟",
-   "cat": "大模型 API",
-   "link": "https://ecloud.10086.cn/op-help-center/doc/article/92837",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://ecloud.10086.cn/op-help-center/doc/article/92837",
-   "src_name": "TokenTab 次元塔",
-   "srcs": [
-    "tokentab"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "tokentab:tencent-hy4-half",
-   "title": "腾讯云 Hy4 按量五折",
-   "detail": "¥3 / ¥9 每百万｜按量价五折，缓存同折，只限 Hy4 标准版",
-   "cat": "大模型 API",
-   "link": "https://cloud.tencent.com/document/buy-guide/1823/130055",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://cloud.tencent.com/document/buy-guide/1823/130055",
-   "src_name": "TokenTab 次元塔",
-   "srcs": [
-    "tokentab"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": false
-  },
-  {
-   "key": "tokentab:tencent-tp-dec",
-   "title": "腾讯云 Token Plan 折扣季",
-   "detail": "Kimi K2.8 八折 · DeepSeek 三折｜积分抵扣价；活动1含Hy4五折至12-31 12:00，活动2/3仅通用套餐",
-   "cat": "大模型 API",
-   "link": "https://cloud.tencent.com/document/product/1823/140042",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://cloud.tencent.com/document/product/1823/140042",
-   "src_name": "TokenTab 次元塔",
-   "srcs": [
-    "tokentab"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-tencent-tokenhub-welcome/",
-   "title": "腾讯云 TokenHub 新用户福利：54 款模型免费体验",
-   "detail": "54 款模型免费体验，语言/多模态/向量每款赠 100 万 tokens",
-   "cat": "试用",
-   "link": "https://cloud.tencent.com/product/tokenhub",
-   "link_source": "https://aitkradar.cn/deals/manual-tencent-tokenhub-welcome/",
-   "link_vendor": "https://cloud.tencent.com/product/tokenhub",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "tokfbi:腾讯云tokenhub（大模型服务平台）",
-   "title": "腾讯云 TokenHub（大模型服务平台）",
-   "detail": "每个语言及多模态理解模型各 100 万 Tokens（1 年）；生视频 50 积分、混元生3D 100–500 积分；领取截止 12-31。",
-   "cat": "限时活动",
-   "link": "https://console.cloud.tencent.com/tokenhub/models",
-   "link_source": "https://token-fbi.com/table/",
-   "link_vendor": "https://console.cloud.tencent.com/tokenhub/models",
-   "src_name": "Token FBI",
-   "srcs": [
-    "tokentab",
-    "tokfbi"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "tokentab:scnet-new",
-   "title": "超算互联网新人 1 亿 Token",
-   "detail": "1 亿 Token · 30 天有效｜新注册号下载客户端，在「新人专享」里领；每日限量，到账后 30 天有效",
-   "cat": "大模型 API",
-   "link": "https://www.scnet.cn/home/subject/double11/index.html",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://www.scnet.cn/home/subject/double11/index.html",
-   "src_name": "TokenTab 次元塔",
-   "srcs": [
-    "tokentab"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qwenwork-first-month-299/",
-   "title": "阿里·千问办公：千问办公 个人版首购首月 29.9 元",
-   "detail": "标准版首月 29.9、高级版首月 69.9",
-   "cat": "限时特价",
-   "link": "https://help.aliyun.com/document_detail/3047912.html",
-   "link_source": "https://aitkradar.cn/deals/manual-qwenwork-first-month-299/",
-   "link_vendor": "https://help.aliyun.com/document_detail/3047912.html",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
   {
    "key": "tokfbi:sybil（manifoldlabs）",
    "title": "Sybil（Manifold Labs）",
@@ -395,299 +86,63 @@
    ],
    "deadline": "2027-01-01",
    "kind": "deal",
-   "days_left": 1,
+   "days_left": 0,
    "is_new": false,
-   "notify": false
+   "notify": true
+  },
+  {
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-newyear-2027/",
+   "title": "WorkBuddy 辞旧迎新：升级套餐加赠积分+必中盲盒（12.21-1.4）",
+   "detail": "升级套餐首月加赠 100/200/800 积分，再拆必中盲盒",
+   "cat": "赠送额度",
+   "link": "https://www.workbuddy.cn/act/new-year-promotion-2027",
+   "link_source": "https://aitkradar.cn/deals/manual-workbuddy-newyear-2027/",
+   "link_vendor": "https://www.workbuddy.cn/act/new-year-promotion-2027",
+   "src_name": "AI价格雷达",
+   "srcs": [
+    "aitkradar"
+   ],
+   "deadline": "2027-01-04",
+   "kind": "deal",
+   "days_left": 3,
+   "is_new": false,
+   "notify": true
   }
  ],
  "expiring_new": [
   {
-   "key": "tokfbi:fishaudio（s3pro免费ttsapi）",
-   "title": "Fish Audio（S3 Pro 免费 TTS API）",
-   "detail": "旗舰 TTS 模型 s3-pro-free 按 $0 / 百万 UTF-8 字节免费调用（与付费 s3-pro 同一模型），限测试、原型与开发用途的合理使用范围，无需绑卡、按量付费档月费 $0、5 并发；官方博客写明可用至 2026-12-31。",
-   "cat": "Fish Audio·限时活动",
-   "link": "https://fish.audio/blog/fish-audio-s3-pro",
+   "key": "tokfbi:sybil（manifoldlabs）",
+   "title": "Sybil（Manifold Labs）",
+   "detail": "全站开源权重模型网页对话与 OpenAI 兼容 API 全部免费，不扣 credits、不耗套餐额度；免绑卡，至太平洋时间 2027-01-01 09:00（北京时间 01-02 01:00），结束后无免费档。",
+   "cat": "Manifold Labs·限时活动",
+   "link": "https://sybil.com/pricing",
    "link_source": "https://token-fbi.com/table/",
-   "link_vendor": "https://fish.audio/blog/fish-audio-s3-pro",
+   "link_vendor": "https://sybil.com/pricing",
    "src_name": "Token FBI",
    "srcs": [
     "tokfbi"
    ],
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-01",
    "kind": "deal",
    "days_left": 0,
    "is_new": false,
    "notify": true
   },
   {
-   "key": "apiprice:https://apiprice.app/zh/deals/#gemini-3-8-flash-promo",
-   "title": "Gemini 3.8 Flash 推广价（到 12-31）",
-   "detail": "付费档每百万 token 输入 $0.75、输出 $3.75，到 2026-12-31；2027-01-01 起输入 $1.50、输出 $7.50。免费档输入、输出均为免费。",
-   "cat": "限时降价",
-   "link": "https://ai.google.dev/gemini-api/docs/pricing",
-   "link_source": "https://apiprice.app/zh/deals/#gemini-3-8-flash-promo",
-   "link_vendor": "https://ai.google.dev/gemini-api/docs/pricing",
-   "src_name": "apiprice",
-   "srcs": [
-    "apiprice"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "tokentab:g-google-student",
-   "title": "Google 学生免费一年",
-   "detail": "免费 12 个月 · 省 ¥1,727｜SheerID 认证，12-31 前兑换；大陆、港澳、加拿大不可领",
-   "cat": "海外",
-   "link": "https://gemini.google/students",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://gemini.google/students",
-   "src_name": "TokenTab 次元塔",
-   "srcs": [
-    "tokentab"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "tokfbi:scaledown（5款任务型模型12月免费）",
-   "title": "ScaleDown（5 款任务型模型 12 月免费）",
-   "detail": "5 款任务型模型（Classify/Extract/Toolcall/Summarize/Compress）2026 年 12 月全月免费；新账号另送 5,000 万 tokens、免绑卡。",
-   "cat": "ScaleDown·限时活动",
-   "link": "https://scaledown.ai/",
-   "link_source": "https://token-fbi.com/table/",
-   "link_vendor": "https://scaledown.ai/",
-   "src_name": "Token FBI",
-   "srcs": [
-    "tokentab",
-    "tokfbi"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qiniu-conatus-free/",
-   "title": "七牛云 Conatus 限时免费：每日 1 亿 Token",
-   "detail": "认证每日 1 亿；充值>100 后 10 亿",
-   "cat": "免费额度",
-   "link": "https://www.qiniu.com/ai/free-models/conatus-2026",
-   "link_source": "https://aitkradar.cn/deals/manual-qiniu-conatus-free/",
-   "link_vendor": "https://www.qiniu.com/ai/free-models/conatus-2026",
+   "key": "aitkradar:https://aitkradar.cn/deals/manual-workbuddy-newyear-2027/",
+   "title": "WorkBuddy 辞旧迎新：升级套餐加赠积分+必中盲盒（12.21-1.4）",
+   "detail": "升级套餐首月加赠 100/200/800 积分，再拆必中盲盒",
+   "cat": "赠送额度",
+   "link": "https://www.workbuddy.cn/act/new-year-promotion-2027",
+   "link_source": "https://aitkradar.cn/deals/manual-workbuddy-newyear-2027/",
+   "link_vendor": "https://www.workbuddy.cn/act/new-year-promotion-2027",
    "src_name": "AI价格雷达",
    "srcs": [
     "aitkradar"
    ],
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-04",
    "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-chinatelecom-aistore-month/",
-   "title": "中国电信 AI STORE 星辰体验月（万亿 Token）",
-   "detail": "星辰系列模型共享万亿 Token 免费",
-   "cat": "免费额度",
-   "link": "https://aistore.sh.189.cn/",
-   "link_source": "https://aitkradar.cn/deals/manual-chinatelecom-aistore-month/",
-   "link_vendor": "https://aistore.sh.189.cn/",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-huawei-codearts-checkin/",
-   "title": "华为云码道 每日签到领积分（至 12-31）",
-   "detail": "签到 50/100/150 积分，每日可领",
-   "cat": "免费额度",
-   "link": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
-   "link_source": "https://aitkradar.cn/deals/manual-huawei-codearts-checkin/",
-   "link_vendor": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "tokfbi:微信ai小程序成长计划（云开发cloudbase）",
-   "title": "微信 AI 小程序成长计划（云开发 CloudBase）",
-   "detail": "10 亿文本 Token + 10 万张生图额度，申请成功后 6 个月有效。限小程序及云开发控制台，不是通用免费 API。",
-   "cat": "限时活动",
-   "link": "https://cloud.tencent.com/developer/article/2705075",
-   "link_source": "https://token-fbi.com/table/",
-   "link_vendor": "https://cloud.tencent.com/developer/article/2705075",
-   "src_name": "Token FBI",
-   "srcs": [
-    "tokfbi"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "tokentab:comate-autofree",
-   "title": "文心快码 Auto-Free 通道",
-   "detail": "Pro 150k / Max 500k tokens/h｜Max 档 500k tokens/h 限时到 12-31，Pro 档 150k 常设",
-   "cat": "Agent/编程助手",
-   "link": "https://comate.baidu.com/zh/pricing",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://comate.baidu.com/zh/pricing",
-   "src_name": "TokenTab 次元塔",
-   "srcs": [
-    "tokentab"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qianfan-ent-idle-2fold/",
-   "title": "百度千帆：千帆企业版 Token Plan 指定模型闲时 2 折",
-   "detail": "指定模型闲时（22:00-次日8:00）调用低至 2 折",
-   "cat": "限时特价",
-   "link": "https://cloud.baidu.com/product/qianfan_home/token-plan-activity.html",
-   "link_source": "https://aitkradar.cn/deals/manual-qianfan-ent-idle-2fold/",
-   "link_vendor": "https://cloud.baidu.com/product/qianfan_home/token-plan-activity.html",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "tokentab:yidong-moma",
-   "title": "移动云 MoMA 2,500 万 Token",
-   "detail": "2,500 万 Token · 30 天有效｜一人一次，领后 30 天有效；只抵自营模型，限流 3,000 tokens/分钟",
-   "cat": "大模型 API",
-   "link": "https://ecloud.10086.cn/op-help-center/doc/article/92837",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://ecloud.10086.cn/op-help-center/doc/article/92837",
-   "src_name": "TokenTab 次元塔",
-   "srcs": [
-    "tokentab"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "tokentab:tencent-tp-dec",
-   "title": "腾讯云 Token Plan 折扣季",
-   "detail": "Kimi K2.8 八折 · DeepSeek 三折｜积分抵扣价；活动1含Hy4五折至12-31 12:00，活动2/3仅通用套餐",
-   "cat": "大模型 API",
-   "link": "https://cloud.tencent.com/document/product/1823/140042",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://cloud.tencent.com/document/product/1823/140042",
-   "src_name": "TokenTab 次元塔",
-   "srcs": [
-    "tokentab"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-tencent-tokenhub-welcome/",
-   "title": "腾讯云 TokenHub 新用户福利：54 款模型免费体验",
-   "detail": "54 款模型免费体验，语言/多模态/向量每款赠 100 万 tokens",
-   "cat": "试用",
-   "link": "https://cloud.tencent.com/product/tokenhub",
-   "link_source": "https://aitkradar.cn/deals/manual-tencent-tokenhub-welcome/",
-   "link_vendor": "https://cloud.tencent.com/product/tokenhub",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "tokfbi:腾讯云tokenhub（大模型服务平台）",
-   "title": "腾讯云 TokenHub（大模型服务平台）",
-   "detail": "每个语言及多模态理解模型各 100 万 Tokens（1 年）；生视频 50 积分、混元生3D 100–500 积分；领取截止 12-31。",
-   "cat": "限时活动",
-   "link": "https://console.cloud.tencent.com/tokenhub/models",
-   "link_source": "https://token-fbi.com/table/",
-   "link_vendor": "https://console.cloud.tencent.com/tokenhub/models",
-   "src_name": "Token FBI",
-   "srcs": [
-    "tokentab",
-    "tokfbi"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "tokentab:scnet-new",
-   "title": "超算互联网新人 1 亿 Token",
-   "detail": "1 亿 Token · 30 天有效｜新注册号下载客户端，在「新人专享」里领；每日限量，到账后 30 天有效",
-   "cat": "大模型 API",
-   "link": "https://www.scnet.cn/home/subject/double11/index.html",
-   "link_source": "https://www.tokentab.cn/deals.html",
-   "link_vendor": "https://www.scnet.cn/home/subject/double11/index.html",
-   "src_name": "TokenTab 次元塔",
-   "srcs": [
-    "tokentab"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
-   "is_new": false,
-   "notify": true
-  },
-  {
-   "key": "aitkradar:https://aitkradar.cn/deals/manual-qwenwork-first-month-299/",
-   "title": "阿里·千问办公：千问办公 个人版首购首月 29.9 元",
-   "detail": "标准版首月 29.9、高级版首月 69.9",
-   "cat": "限时特价",
-   "link": "https://help.aliyun.com/document_detail/3047912.html",
-   "link_source": "https://aitkradar.cn/deals/manual-qwenwork-first-month-299/",
-   "link_vendor": "https://help.aliyun.com/document_detail/3047912.html",
-   "src_name": "AI价格雷达",
-   "srcs": [
-    "aitkradar"
-   ],
-   "deadline": "2026-12-31",
-   "kind": "deal",
-   "days_left": 0,
+   "days_left": 3,
    "is_new": false,
    "notify": true
   }
@@ -700,17 +155,17 @@
    "reason": "解析到 0 条，疑似页面结构变动"
   }
  ],
- "brief": "【AI 优惠雷达】12-31 11:30\n\n■ 即将截止\nFish Audio（S3 Pro 免费 TTS API） ｜ 今天截止 ｜ https://fish.audio/blog/fish-audio-s3-pro\nGemini 3.8 Flash 推广价（到 12-31） ｜ 今天截止 ｜ https://ai.google.dev/gemini-api/docs/pricing\nGoogle 学生免费一年 ｜ 今天截止 ｜ https://gemini.google/students\nScaleDown（5 款任务型模型 12 月免费） ｜ 今天截止 ｜ https://scaledown.ai/\n七牛云 Conatus 限时免费：每日 1 亿 Token ｜ 今天截止 ｜ https://www.qiniu.com/ai/free-models/conatus-2026\n中国电信 AI STORE 星辰体验月（万亿 Token） ｜ 今天截止 ｜ https://aistore.sh.189.cn/\n华为云码道 每日签到领积分（至 12-31） ｜ 今天截止 ｜ https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html\n微信 AI 小程序成长计划（云开发 CloudBase） ｜ 今天截止 ｜ https://cloud.tencent.com/developer/article/2705075\n文心快码 Auto-Free 通道 ｜ 今天截止 ｜ https://comate.baidu.com/zh/pricing\n百度千帆：千帆企业版 Token Plan 指定模型闲时 2 折 ｜ 今天截止 ｜ https://cloud.baidu.com/product/qianfan_home/token-plan-activity.html\n移动云 MoMA 2,500 万 Token ｜ 今天截止 ｜ https://ecloud.10086.cn/op-help-center/doc/article/92837\n腾讯云 Token Plan 折扣季 ｜ 今天截止 ｜ https://cloud.tencent.com/document/product/1823/140042\n腾讯云 TokenHub 新用户福利：54 款模型免费体验 ｜ 今天截止 ｜ https://cloud.tencent.com/product/tokenhub\n腾讯云 TokenHub（大模型服务平台） ｜ 今天截止 ｜ https://console.cloud.tencent.com/tokenhub/models\n超算互联网新人 1 亿 Token ｜ 今天截止 ｜ https://www.scnet.cn/home/subject/double11/index.html\n阿里·千问办公：千问办公 个人版首购首月 29.9 元 ｜ 今天截止 ｜ https://help.aliyun.com/document_detail/3047912.html\n\n■ 新增免费资源\nopenKylin（开放麒麟 Token 中心） ｜ https://www.openkylin.top/downloads/\n\n另有 1 条略\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整",
+ "brief": "【AI 优惠雷达】01-01 11:38\n\n■ 即将截止\nSybil（Manifold Labs） ｜ 今天截止 ｜ https://sybil.com/pricing\nWorkBuddy 辞旧迎新：升级套餐加赠积分+必中盲盒（12.21-1.4） ｜ 剩 3 天 ｜ https://www.workbuddy.cn/act/new-year-promotion-2027\n\n■ 新增免费资源\nScaleDown（约束解码模型） ｜ https://scaledown.ai/\nCodeRabbit（个人开发者每月 50 美元评审额度） ｜ https://www.coderabbit.ai/pricing\nUnstructured（个人方案 $150 解析额度） ｜ https://www.unstructured.io/pricing/\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整",
  "brief_meta": {
-  "chars": 1458,
-  "dropped": 1,
-  "items": 17,
+  "chars": 400,
+  "dropped": 0,
+  "items": 5,
   "blocks": {
-   "即将截止": 16,
-   "新增免费资源": 1
+   "即将截止": 2,
+   "新增免费资源": 3
   },
   "limit": 1500
  },
  "should_push": true,
- "report_md": "# AI 优惠雷达 · 2026-12-31（11:30）\n\n### 即将截止 16 条\n\n- Fish Audio（S3 Pro 免费 TTS API） — 2026-12-31（今天截止）\n  旗舰 TTS 模型 s3-pro-free 按 $0 / 百万 UTF-8 字节免费调用（与付费 s3-pro 同一模型），限测试、原型与开发用途的合理使用范围，无需绑卡、按量付费档月费 $0、5 并发；官方博客写明可用\n  来源 https://token-fbi.com/table/\n  官方 https://fish.audio/blog/fish-audio-s3-pro\n- Gemini 3.8 Flash 推广价（到 12-31） — 2026-12-31（今天截止）\n  付费档每百万 token 输入 $0.75、输出 $3.75，到 2026-12-31；2027-01-01 起输入 $1.50、输出 $7.50。免费档输入、输出均为免费。\n  来源 https://apiprice.app/zh/deals/#gemini-3-8-flash-promo\n  官方 https://ai.google.dev/gemini-api/docs/pricing\n- Google 学生免费一年 — 2026-12-31（今天截止）\n  免费 12 个月 · 省 ¥1,727｜SheerID 认证，12-31 前兑换；大陆、港澳、加拿大不可领\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://gemini.google/students\n- ScaleDown（5 款任务型模型 12 月免费） — 2026-12-31（今天截止）\n  12 月不限量免费｜分类、抽取、摘要、压缩、工具调用 5 款任务模型，非通用聊天\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://www.scaledown.ai/pricing\n- 七牛云 Conatus 限时免费：每日 1 亿 Token — 2026-12-31（今天截止）\n  认证每日 1 亿；充值>100 后 10 亿\n  来源 https://aitkradar.cn/deals/manual-qiniu-conatus-free/\n  官方 https://www.qiniu.com/ai/free-models/conatus-2026\n- 中国电信 AI STORE 星辰体验月（万亿 Token） — 2026-12-31（今天截止）\n  星辰系列模型共享万亿 Token 免费\n  来源 https://aitkradar.cn/deals/manual-chinatelecom-aistore-month/\n  官方 https://aistore.sh.189.cn/\n- 华为云码道 每日签到领积分（至 12-31） — 2026-12-31（今天截止）\n  签到 50/100/150 积分，每日可领\n  来源 https://aitkradar.cn/deals/manual-huawei-codearts-checkin/\n  官方 https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html\n- 微信 AI 小程序成长计划（云开发 CloudBase） — 2026-12-31（今天截止）\n  10 亿文本 Token + 10 万张生图额度，申请成功后 6 个月有效。限小程序及云开发控制台，不是通用免费 API。\n  来源 https://token-fbi.com/table/\n  官方 https://cloud.tencent.com/developer/article/2705075\n- 文心快码 Auto-Free 通道 — 2026-12-31（今天截止）\n  Pro 150k / Max 500k tokens/h｜Max 档 500k tokens/h 限时到 12-31，Pro 档 150k 常设\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://comate.baidu.com/zh/pricing\n- 百度千帆：千帆企业版 Token Plan 指定模型闲时 2 折 — 2026-12-31（今天截止）\n  指定模型闲时（22:00-次日8:00）调用低至 2 折\n  来源 https://aitkradar.cn/deals/manual-qianfan-ent-idle-2fold/\n  官方 https://cloud.baidu.com/product/qianfan_home/token-plan-activity.html\n- 移动云 MoMA 2,500 万 Token — 2026-12-31（今天截止）\n  2,500 万 Token · 30 天有效｜一人一次，领后 30 天有效；只抵自营模型，限流 3,000 tokens/分钟\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://ecloud.10086.cn/op-help-center/doc/article/92837\n- 腾讯云 Token Plan 折扣季 — 2026-12-31（今天截止）\n  Kimi K2.8 八折 · DeepSeek 三折｜积分抵扣价；活动1含Hy4五折至12-31 12:00，活动2/3仅通用套餐\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://cloud.tencent.com/document/product/1823/140042\n- 腾讯云 TokenHub（大模型服务平台） — 2026-12-31（今天截止）\n  每模型 100 万 · 1 年有效｜3D 生成另送 100-500 积分；1 年有效\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://cloud.tencent.com/product/hunyuan\n- 腾讯云 TokenHub 新用户福利：54 款模型免费体验 — 2026-12-31（今天截止）\n  54 款模型免费体验，语言/多模态/向量每款赠 100 万 tokens\n  来源 https://aitkradar.cn/deals/manual-tencent-tokenhub-welcome/\n  官方 https://cloud.tencent.com/product/tokenhub\n- 超算互联网新人 1 亿 Token — 2026-12-31（今天截止）\n  1 亿 Token · 30 天有效｜新注册号下载客户端，在「新人专享」里领；每日限量，到账后 30 天有效\n  来源 https://www.tokentab.cn/deals.html\n  官方 https://www.scnet.cn/home/subject/double11/index.html\n- 阿里·千问办公：千问办公 个人版首购首月 29.9 元 — 2026-12-31（今天截止）\n  标准版首月 29.9、高级版首月 69.9\n  来源 https://aitkradar.cn/deals/manual-qwenwork-first-month-299/\n  官方 https://help.aliyun.com/document_detail/3047912.html\n\n### 新增免费资源 2 条\n\n- openKylin Token 中心（开放麒麟）〔openKylin 社区·每日签到〕\n  安装 openKylin 3.0 后，在系统「Token 中心」申请 Key 并每日签到领取免费 Token；官方未写死每日数量，投稿人亲测约 100 万+/日、连续签到可达约 250 万/日（以客户端显示为准）。\n  来源 https://token-fbi.com/table/\n  官方 https://www.openkylin.top/news/4131-cn.html\n\n- Adaption Labs（新户 1,000 Credits 托管模型）〔Adaption Labs·注册赠送〕\n  新账号免绑卡赠 1,000 Credits（1 Credit=1 美元、永不过期），可调用 9 款托管开源模型 API；Free 档 25 RPM/25 万 TPM，限非商用、导出公开。\n  来源 https://token-fbi.com/table/\n  官方 https://adaptionlabs.ai/\n\n### 来源异常\n\n- DevTk.AI：解析到 0 条，疑似页面结构变动\n\n"
+ "report_md": "# AI 优惠雷达 · 2027-01-01（11:38）\n\n### 即将截止 2 条\n\n- Sybil（Manifold Labs） — 2027-01-01（今天截止）\n  全站开源权重模型网页对话与 OpenAI 兼容 API 全部免费，不扣 credits、不耗套餐额度；免绑卡，至太平洋时间 2027-01-01 09:00（北京时间 01-02 01:00），结束后无免费档。\n  来源 https://token-fbi.com/table/\n  官方 https://sybil.com/pricing\n- WorkBuddy 辞旧迎新：升级套餐加赠积分+必中盲盒（12.21-1.4） — 2027-01-04（剩 3 天）\n  升级套餐首月加赠 100/200/800 积分，再拆必中盲盒\n  来源 https://aitkradar.cn/deals/manual-workbuddy-newyear-2027/\n  官方 https://www.workbuddy.cn/act/new-year-promotion-2027\n\n### 新增免费资源 3 条\n\n- ScaleDown（约束解码模型）〔ScaleDown·注册赠送〕\n  新账号注册即送 5,000 万 tokens、免绑卡；Compress/Summarize/Extract/Classify 四款任务型模型按 $0.05/百万 tokens 计费。\n  来源 https://token-fbi.com/table/\n  官方 https://scaledown.ai/\n\n- CodeRabbit（个人开发者每月 50 美元评审额度）〔CodeRabbit·免费层〕\n  个人开发者免费档每月 50 Carrot 积分（1 Carrot=1 美元、即 $50/月），PR 评审、CLI 与 Coding Agent 共用；公开仓库评审另按独立限率免费。\n  来源 https://token-fbi.com/table/\n  官方 https://www.coderabbit.ai/pricing\n\n- Unstructured（个人方案 $150 解析额度）〔Unstructured·注册赠送〕\n  Personal 个人方案注册一次性赠 $150 额度，免绑卡；文档、图片、音频、视频解析按页/分钟计费，Balanced 约 15,000 页，用完需最低充值 $50。\n  来源 https://token-fbi.com/table/\n  官方 https://www.unstructured.io/pricing/\n\n### 来源异常\n\n- DevTk.AI：解析到 0 条，疑似页面结构变动\n\n"
 }

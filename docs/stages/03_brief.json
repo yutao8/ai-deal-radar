@@ -1,16 +1,16 @@
 {
  "stage": 3,
  "title": "文案：手机可读纯文本，推送端直接发送",
- "generated_at": "2026-12-31T11:30:01+08:00",
+ "generated_at": "2027-01-01T11:38:35+08:00",
  "meta": {
-  "chars": 1458,
-  "dropped": 1,
-  "items": 17,
+  "chars": 400,
+  "dropped": 0,
+  "items": 5,
   "blocks": {
-   "即将截止": 16,
-   "新增免费资源": 1
+   "即将截止": 2,
+   "新增免费资源": 3
   },
   "limit": 1500
  },
- "brief": "【AI 优惠雷达】12-31 11:30\n\n■ 即将截止\nFish Audio（S3 Pro 免费 TTS API） ｜ 今天截止 ｜ https://fish.audio/blog/fish-audio-s3-pro\nGemini 3.8 Flash 推广价（到 12-31） ｜ 今天截止 ｜ https://ai.google.dev/gemini-api/docs/pricing\nGoogle 学生免费一年 ｜ 今天截止 ｜ https://gemini.google/students\nScaleDown（5 款任务型模型 12 月免费） ｜ 今天截止 ｜ https://scaledown.ai/\n七牛云 Conatus 限时免费：每日 1 亿 Token ｜ 今天截止 ｜ https://www.qiniu.com/ai/free-models/conatus-2026\n中国电信 AI STORE 星辰体验月（万亿 Token） ｜ 今天截止 ｜ https://aistore.sh.189.cn/\n华为云码道 每日签到领积分（至 12-31） ｜ 今天截止 ｜ https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html\n微信 AI 小程序成长计划（云开发 CloudBase） ｜ 今天截止 ｜ https://cloud.tencent.com/developer/article/2705075\n文心快码 Auto-Free 通道 ｜ 今天截止 ｜ https://comate.baidu.com/zh/pricing\n百度千帆：千帆企业版 Token Plan 指定模型闲时 2 折 ｜ 今天截止 ｜ https://cloud.baidu.com/product/qianfan_home/token-plan-activity.html\n移动云 MoMA 2,500 万 Token ｜ 今天截止 ｜ https://ecloud.10086.cn/op-help-center/doc/article/92837\n腾讯云 Token Plan 折扣季 ｜ 今天截止 ｜ https://cloud.tencent.com/document/product/1823/140042\n腾讯云 TokenHub 新用户福利：54 款模型免费体验 ｜ 今天截止 ｜ https://cloud.tencent.com/product/tokenhub\n腾讯云 TokenHub（大模型服务平台） ｜ 今天截止 ｜ https://console.cloud.tencent.com/tokenhub/models\n超算互联网新人 1 亿 Token ｜ 今天截止 ｜ https://www.scnet.cn/home/subject/double11/index.html\n阿里·千问办公：千问办公 个人版首购首月 29.9 元 ｜ 今天截止 ｜ https://help.aliyun.com/document_detail/3047912.html\n\n■ 新增免费资源\nopenKylin（开放麒麟 Token 中心） ｜ https://www.openkylin.top/downloads/\n\n另有 1 条略\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
+ "brief": "【AI 优惠雷达】01-01 11:38\n\n■ 即将截止\nSybil（Manifold Labs） ｜ 今天截止 ｜ https://sybil.com/pricing\nWorkBuddy 辞旧迎新：升级套餐加赠积分+必中盲盒（12.21-1.4） ｜ 剩 3 天 ｜ https://www.workbuddy.cn/act/new-year-promotion-2027\n\n■ 新增免费资源\nScaleDown（约束解码模型） ｜ https://scaledown.ai/\nCodeRabbit（个人开发者每月 50 美元评审额度） ｜ https://www.coderabbit.ai/pricing\nUnstructured（个人方案 $150 解析额度） ｜ https://www.unstructured.io/pricing/\n\n⚠ 来源异常：DevTk.AI，本次结果可能不完整"
 }
